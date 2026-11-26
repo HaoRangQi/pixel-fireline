@@ -1,0 +1,1364 @@
+✖ harbor: an existing clear navigation edge cannot alternate direct and repath forever (667.325834ms)
+✖ movement does not penetrate a narrow collider between two clear endpoints (616.541958ms)
+✖ independent tactics change lane assignments while preserving the selected gun difficulty (682.857417ms)
+✖ attackers keep advancing the objective during a prolonged distant side duel (477.667583ms)
+✖ teammates stopping around one site reserve different positions instead of one pile (467.304166ms)
+✖ snipers search without C4 (603.855167ms)
+✖ sniper deaths score once and respawn with the assigned sniper capacity and no stale relocation (589.085875ms)
+✖ sniper fire is a single shot followed by a real relocation before the next shot (583.905083ms)
+✖ harbor: the real 12v12 movement loop has no sustained route stalls or wall penetration (456.977292ms)
+✖ bot footsteps use travelled ground distance and reset on respawn (464.253166ms)
+✖ tiny back-and-forth correction cannot generate repeated running footsteps (1540.278875ms)
+✖ a dropped bomb does not collapse every other attacker out of its flank entry route (639.91175ms)
+✖ intermittent sightings cannot repeatedly reset the attack push commitment (533.644917ms)
+✖ a sniper keeps the selected relocation when the target disappears behind cover (697.197709ms)
+✖ player damage to an enemy bot never flashes the player injury overlay (488.0495ms)
+✖ a bot shot delegates the single player injury flash to hurtPlayer (496.661666ms)
+✖ dropped C4 retrieval remains assigned until its executor dies or the C4 state changes (552.069291ms)
+✔ 保卫者开局提示守住包点，不要求安放炸弹 (21.782166ms)
+✔ 新设置默认6v6、全员重生、调试关闭，并校验旧设置 (15.333834ms)
+✔ 队伍按比赛规则快照生成，最大23bot唯一姓名且不重叠 (43.372ms)
+✔ 重生资格覆盖全员、仅玩家、关闭三档 (22.714958ms)
+✔ 全员死亡不提前结算，3秒后复活保留统计且不重置C4 (27.102792ms)
+✔ 关闭重生仍全灭结算，仅玩家重生时敌方全灭可获胜 (33.187416ms)
+✔ 结束阶段不复活，暂停不能推进重生 (19.986958ms)
+✔ 阵亡只记录一次，携包者掉包，重生不重新分配炸弹 (27.695875ms)
+✔ 多人岗位与进攻路线分配不会全员重复原4人职责 (35.648708ms)
+✔ 新目标反应只触发一次，警觉也不直接免除首次反应 (22.573667ms)
+✔ 没有敌人时换弹照常完成 (16.89075ms)
+✔ 调试关闭时拒绝动作，开启后补给装备与无敌可以关闭 (18.406958ms)
+✔ 无限备弹仍消耗弹匣且可正常完成换弹 (18.131708ms)
+✔ 冻结人机及计时可逆，C4结束不受冻结计时破坏 (14.9945ms)
+✔ 玩家死亡只排队一次，同回合保留装备备弹，关闭模式丢失装备 (15.590542ms)
+✔ C4爆炸先锁定潜伏者胜利，不被全灭回调抢先或重复计分 (8.263166ms)
+✔ 回合结束立即取消待重生队列，新回合不继承 (20.155041ms)
+✔ 调试装备逐项立即切换，不能获取人机专用步枪 (21.124458ms)
+✔ 调试动作阶段校验、复活、重开与C4流程使用真实状态 (26.883666ms)
+✔ 调试冻结计时仍可重生，关闭模式清空全部开关 (23.687ms)
+✔ 调试模式下购买不受余额限制也不扣钱，普通模式仍检查资金 (20.984834ms)
+✔ 受击时寻找遮挡掩体并换位，而不是继续原地挨打 (14.589042ms)
+✔ 人机感知按周期刷新，首次反应结束后不再每帧重置 (15.679917ms)
+✔ 两翼守点朝向敌方进攻入口，而非背对来路 (15.603125ms)
+✔ 精英接敌会推进射程并换位，不能24m外永久站桩 (24.061375ms)
+✔ 敌人进墙后立即停火，保留最后目击位置而不跟踪隐藏坐标 (15.447334ms)
+✔ 失去目标后会追查最后可见位置，记忆到期才回归岗位 (20.255334ms)
+✔ 枪声引导转头观察，但不授予隔墙锁定与精确目标 (13.642625ms)
+✔ 非携包进攻者到达阶段点后继续推进，不永久停在预设坐标 (27.844625ms)
+✔ 重生清空目击和声源记忆，不沿用死前目标调查 (14.907125ms)
+✔ 连续枪声只改变观察方向，不让未接敌进攻队员停住路线 (17.142416ms)
+✔ 临近爆炸的拆包者不中断拆包，掩护队员继续处理敌人 (22.399625ms)
+✔ 躲进掩体换弹完成后恢复交战，空弹匣也能主动开始换弹 (18.586875ms)
+✔ debug equipment may be selected immediately in every phase and while dead without changing the match (7.992541ms)
+✔ new aim and match settings normalize legacy values and bound user inputs (17.336084ms)
+✔ sniper starts live with a rifle, no C4 and fixed respawn rules without changing saved bomb preferences (16.528875ms)
+✔ sniper kills score once for either team, respawn restores sniper ammo, and C4 debug is unavailable (20.196916ms)
+✔ sniper target score and time expiry finish directly, including a drawn game (31.34475ms)
+✔ sniper procurement is free in live play and rejects automatic weapons; bomb economy remains unchanged (31.642ms)
+✔ death recap captures applied health and armor damage with stable attacker identity (20.280334ms)
+✔ death recap distinguishes explosions and resets between rounds without changing damage (19.750625ms)
+✔ damage flash follows actual player damage including explosions and respects invulnerability (14.576333ms)
+✔ weather rules normalize old saves and apply on every new match including the same map (45.458542ms)
+✔ darkness and fog shorten bot discovery range without bypassing walls or changing close sight (21.947541ms)
+✔ snowline has an independent scene with safe tactical goals and no orphan navigation (569.199542ms)
+✔ snowline radome collision follows the round plinth and leaves diagonal approaches open (497.184458ms)
+✔ market arcades retain a 2.4m clear walking strip between shop walls and columns (458.834542ms)
+✔ hydrodam west playable edge exposes the spillway below its guardrail (422.196167ms)
+✔ botanical and street planters block their solid bases while foliage leaves bullets clear (1514.076292ms)
+✔ one map catalog preserves the three original maps and registers every completed expansion (7.83225ms)
+✔ saltcity stone arches render outward on both lane approaches (7.542334ms)
+✖ harbor: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (859.760875ms)
+✖ harbor: a C4 carrier can traverse all three lanes and plant at either actual site (463.445125ms)
+✖ harbor: dropped-C4 pickup retires entry routing (alive retriever) (434.402458ms)
+✖ harbor: dropped-C4 pickup retires entry routing (after respawn) (473.111625ms)
+✖ saltcity: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (2527.598708ms)
+✖ saltcity: a C4 carrier can traverse all three lanes and plant at either actual site (714.960459ms)
+✖ saltcity: dropped-C4 pickup retires entry routing (alive retriever) (587.268042ms)
+✖ saltcity: dropped-C4 pickup retires entry routing (after respawn) (623.823041ms)
+✖ railyard: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (1136.018041ms)
+✖ railyard: a C4 carrier can traverse all three lanes and plant at either actual site (274.602917ms)
+✖ railyard: dropped-C4 pickup retires entry routing (alive retriever) (288.119583ms)
+✖ railyard: dropped-C4 pickup retires entry routing (after respawn) (293.0065ms)
+✖ snowline: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (2919.231ms)
+✖ snowline: a C4 carrier can traverse all three lanes and plant at either actual site (377.247084ms)
+✖ snowline: dropped-C4 pickup retires entry routing (alive retriever) (378.133666ms)
+✖ snowline: dropped-C4 pickup retires entry routing (after respawn) (363.662209ms)
+✖ redcurtain: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (1667.820833ms)
+✖ redcurtain: a C4 carrier can traverse all three lanes and plant at either actual site (324.976417ms)
+✖ redcurtain: dropped-C4 pickup retires entry routing (alive retriever) (339.507917ms)
+✖ redcurtain: dropped-C4 pickup retires entry routing (after respawn) (321.32ms)
+✖ greenhouse: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (3018.749916ms)
+✖ greenhouse: a C4 carrier can traverse all three lanes and plant at either actual site (392.4065ms)
+✖ greenhouse: dropped-C4 pickup retires entry routing (alive retriever) (386.007042ms)
+✖ greenhouse: dropped-C4 pickup retires entry routing (after respawn) (370.146042ms)
+✖ hydrodam: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (1474.987417ms)
+✖ hydrodam: a C4 carrier can traverse all three lanes and plant at either actual site (357.818958ms)
+✖ hydrodam: dropped-C4 pickup retires entry routing (alive retriever) (322.179333ms)
+✖ hydrodam: dropped-C4 pickup retires entry routing (after respawn) (312.507875ms)
+✖ market: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (2148.578083ms)
+✖ market: a C4 carrier can traverse all three lanes and plant at either actual site (360.976958ms)
+✖ market: dropped-C4 pickup retires entry routing (alive retriever) (362.556417ms)
+✖ market: dropped-C4 pickup retires entry routing (after respawn) (363.0265ms)
+✖ snowline: a defender can retake both planted sites from the opposite room (382.121125ms)
+✔ snowline: scene meshes are finite, nondegenerate and use explicit material layers (506.240167ms)
+✔ snowline: room entrances are wide real openings, cover blocks shots and spawns cannot shoot each other (494.86925ms)
+✖ redcurtain: a defender can retake both planted sites from the opposite room (389.431666ms)
+✔ redcurtain: scene meshes are finite, nondegenerate and use explicit material layers (397.779875ms)
+✔ redcurtain: room entrances are wide real openings, cover blocks shots and spawns cannot shoot each other (535.710166ms)
+✖ greenhouse: a defender can retake both planted sites from the opposite room (701.530875ms)
+✔ greenhouse: scene meshes are finite, nondegenerate and use explicit material layers (897.960084ms)
+✔ greenhouse: room entrances are wide real openings, cover blocks shots and spawns cannot shoot each other (617.582125ms)
+✖ hydrodam: a defender can retake both planted sites from the opposite room (378.817125ms)
+✔ hydrodam: scene meshes are finite, nondegenerate and use explicit material layers (527.024584ms)
+✔ hydrodam: room entrances are wide real openings, cover blocks shots and spawns cannot shoot each other (491.816ms)
+✖ market: a defender can retake both planted sites from the opposite room (522.158791ms)
+✔ market: scene meshes are finite, nondegenerate and use explicit material layers (541.038458ms)
+✔ market: room entrances are wide real openings, cover blocks shots and spawns cannot shoot each other (463.080958ms)
+✔ map-owned materials are released once while shared materials and world-cover uniforms stay intact (904.178458ms)
+✔ greenhouse glass exists only above standing head height and is released when leaving the map (718.138083ms)
+✔ all eight maps switch through their own backdrops and release real local materials (3369.263125ms)
+✔ map changes replace one owned scene root, dispose old geometry and retain shared lights/materials (1783.050375ms)
+✖ selection takes effect at the next new match while the current round keeps its map (465.932458ms)
+✔ both menu settings expose saved map selection and boot reads settings before building world (2.076583ms)
+✖ pinefall: real map registers safe spawns, goals and a connected navigation graph (2636.033791ms)
+✖ pinefall: three C4 attack lanes reach either site and defenders can retake (525.131667ms)
+✔ pinefall: entrances are visible walkable openings and all geometry is finite (599.671084ms)
+✖ quarry: real map registers safe spawns, goals and a connected navigation graph (1774.580833ms)
+✖ quarry: three C4 attack lanes reach either site and defenders can retake (1387.6575ms)
+✔ quarry: entrances are visible walkable openings and all geometry is finite (802.259583ms)
+✖ tidal: real map registers safe spawns, goals and a connected navigation graph (2587.263083ms)
+✖ tidal: three C4 attack lanes reach either site and defenders can retake (579.111958ms)
+✔ tidal: entrances are visible walkable openings and all geometry is finite (541.814667ms)
+✔ pinefall: main sniper lines are 20–40m with short lateral escapes (519.246667ms)
+✔ quarry: main sniper lines are 20–40m with short lateral escapes (452.916666ms)
+✔ tidal: main sniper lines are 20–40m with short lateral escapes (529.534708ms)
+✔ outdoor map switching releases owned surfaces and geometry exactly once (1886.911792ms)
+✔ outdoor catalog appends to the eight existing IDs and persists all three selections (7.065125ms)
+✔ forest leaf geometry is visible without becoming bulletproof cover (507.386458ms)
+✔ pinefall: a reachable eye-level viewpoint sees the real terrain drop (528.833417ms)
+✔ quarry: a reachable eye-level viewpoint sees the real terrain drop (433.229292ms)
+✔ tidal: a reachable eye-level viewpoint sees the real terrain drop (516.137833ms)
+✔ pinefall: a short flank leads out of its main firing lane (520.502334ms)
+✔ quarry: a short flank leads out of its main firing lane (424.363041ms)
+✔ tidal: a short flank leads out of its main firing lane (505.092083ms)
+✖ pinefall: recovered C4 can be planted by its live carrier (496.033667ms)
+✖ pinefall: recovered C4 can be planted after respawn (504.021709ms)
+✖ quarry: recovered C4 can be planted by its live carrier (500.912666ms)
+✖ quarry: recovered C4 can be planted after respawn (721.992875ms)
+✖ tidal: recovered C4 can be planted by its live carrier (588.300542ms)
+✖ tidal: recovered C4 can be planted after respawn (542.584292ms)
+ℹ tests 148
+ℹ suites 0
+ℹ pass 81
+ℹ fail 67
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 43977.198667
+
+✖ failing tests:
+
+test at fireline/tools/ai-tactics.test.cjs:5:1
+✖ harbor: an existing clear navigation edge cannot alternate direct and repath forever (667.325834ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:6:15)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+
+test at fireline/tools/ai-tactics.test.cjs:16:1
+✖ movement does not penetrate a narrow collider between two clear endpoints (616.541958ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:17:15)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at fireline/tools/ai-tactics.test.cjs:26:1
+✖ independent tactics change lane assignments while preserving the selected gun difficulty (682.857417ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:27:15)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at fireline/tools/ai-tactics.test.cjs:42:1
+✖ attackers keep advancing the objective during a prolonged distant side duel (477.667583ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:43:15)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at fireline/tools/ai-tactics.test.cjs:57:1
+✖ teammates stopping around one site reserve different positions instead of one pile (467.304166ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:58:15)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at fireline/tools/ai-tactics.test.cjs:71:1
+✖ snipers search without C4 (603.855167ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:72:15)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at fireline/tools/ai-tactics.test.cjs:85:1
+✖ sniper deaths score once and respawn with the assigned sniper capacity and no stale relocation (589.085875ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:86:15)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at fireline/tools/ai-tactics.test.cjs:105:1
+✖ sniper fire is a single shot followed by a real relocation before the next shot (583.905083ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:106:15)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at fireline/tools/ai-tactics.test.cjs:121:1
+✖ harbor: the real 12v12 movement loop has no sustained route stalls or wall penetration (456.977292ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at simulate (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:44:15)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:122:18)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+
+test at fireline/tools/ai-tactics.test.cjs:130:1
+✖ bot footsteps use travelled ground distance and reset on respawn (464.253166ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:131:15)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at fireline/tools/ai-tactics.test.cjs:157:1
+✖ tiny back-and-forth correction cannot generate repeated running footsteps (1540.278875ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:158:15)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at fireline/tools/ai-tactics.test.cjs:162:1
+✖ a dropped bomb does not collapse every other attacker out of its flank entry route (639.91175ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:163:15)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at fireline/tools/ai-tactics.test.cjs:174:1
+✖ intermittent sightings cannot repeatedly reset the attack push commitment (533.644917ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:175:15)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at fireline/tools/ai-tactics.test.cjs:188:1
+✖ a sniper keeps the selected relocation when the target disappears behind cover (697.197709ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:189:15)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at fireline/tools/ai-tactics.test.cjs:204:1
+✖ player damage to an enemy bot never flashes the player injury overlay (488.0495ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:205:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at fireline/tools/ai-tactics.test.cjs:211:1
+✖ a bot shot delegates the single player injury flash to hurtPlayer (496.661666ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:212:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at fireline/tools/ai-tactics.test.cjs:220:1
+✖ dropped C4 retrieval remains assigned until its executor dies or the C4 state changes (552.069291ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:5:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:25:26)
+      at game (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-simulation.cjs:34:3)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:221:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+
+test at fireline/tools/maps.test.cjs:117:3
+✖ harbor: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (859.760875ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:65
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:139:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:155:3
+✖ harbor: a C4 carrier can traverse all three lanes and plant at either actual site (463.445125ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:83
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:156:25)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ harbor: dropped-C4 pickup retires entry routing (alive retriever) (434.402458ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:83
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ harbor: dropped-C4 pickup retires entry routing (after respawn) (473.111625ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:83
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:117:3
+✖ saltcity: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (2527.598708ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:67
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:139:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:155:3
+✖ saltcity: a C4 carrier can traverse all three lanes and plant at either actual site (714.960459ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:87
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:156:25)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ saltcity: dropped-C4 pickup retires entry routing (alive retriever) (587.268042ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:87
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ saltcity: dropped-C4 pickup retires entry routing (after respawn) (623.823041ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:87
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:117:3
+✖ railyard: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (1136.018041ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:67
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:139:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:155:3
+✖ railyard: a C4 carrier can traverse all three lanes and plant at either actual site (274.602917ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:87
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:156:25)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ railyard: dropped-C4 pickup retires entry routing (alive retriever) (288.119583ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:87
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ railyard: dropped-C4 pickup retires entry routing (after respawn) (293.0065ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:87
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:117:3
+✖ snowline: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (2919.231ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:67
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:139:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:155:3
+✖ snowline: a C4 carrier can traverse all three lanes and plant at either actual site (377.247084ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:87
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:156:25)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ snowline: dropped-C4 pickup retires entry routing (alive retriever) (378.133666ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:87
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ snowline: dropped-C4 pickup retires entry routing (after respawn) (363.662209ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:87
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:117:3
+✖ redcurtain: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (1667.820833ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:69
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:139:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:155:3
+✖ redcurtain: a C4 carrier can traverse all three lanes and plant at either actual site (324.976417ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:91
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:156:25)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ redcurtain: dropped-C4 pickup retires entry routing (alive retriever) (339.507917ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:91
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ redcurtain: dropped-C4 pickup retires entry routing (after respawn) (321.32ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:91
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:117:3
+✖ greenhouse: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (3018.749916ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:69
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:139:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:155:3
+✖ greenhouse: a C4 carrier can traverse all three lanes and plant at either actual site (392.4065ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:91
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:156:25)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ greenhouse: dropped-C4 pickup retires entry routing (alive retriever) (386.007042ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:91
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ greenhouse: dropped-C4 pickup retires entry routing (after respawn) (370.146042ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:91
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:117:3
+✖ hydrodam: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (1474.987417ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:67
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:139:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:155:3
+✖ hydrodam: a C4 carrier can traverse all three lanes and plant at either actual site (357.818958ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:87
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:156:25)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ hydrodam: dropped-C4 pickup retires entry routing (alive retriever) (322.179333ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:87
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ hydrodam: dropped-C4 pickup retires entry routing (after respawn) (312.507875ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:87
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:117:3
+✖ market: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (2148.578083ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:65
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:139:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:155:3
+✖ market: a C4 carrier can traverse all three lanes and plant at either actual site (360.976958ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:83
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:156:25)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ market: dropped-C4 pickup retires entry routing (alive retriever) (362.556417ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:83
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:170:42
+✖ market: dropped-C4 pickup retires entry routing (after respawn) (363.0265ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:83
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:172:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:204:3
+✖ snowline: a defender can retake both planted sites from the opposite room (382.121125ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:87
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:205:22)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:204:3
+✖ redcurtain: a defender can retake both planted sites from the opposite room (389.431666ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:91
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:205:22)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:204:3
+✖ greenhouse: a defender can retake both planted sites from the opposite room (701.530875ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:91
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:205:22)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:204:3
+✖ hydrodam: a defender can retake both planted sites from the opposite room (378.817125ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:87
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:205:22)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:204:3
+✖ market: a defender can retake both planted sites from the opposite room (522.158791ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:83
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:205:22)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/maps.test.cjs:313:1
+✖ selection takes effect at the next new match while the current round keeps its map (465.932458ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:21
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:30:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/maps.test.cjs:314:23)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/outdoor-maps.test.cjs:43:3
+✖ pinefall: real map registers safe spawns, goals and a connected navigation graph (2636.033791ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:88
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:28:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:53:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17)
+
+test at fireline/tools/outdoor-maps.test.cjs:60:3
+✖ pinefall: three C4 attack lanes reach either site and defenders can retake (525.131667ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:86
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:28:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:62:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/outdoor-maps.test.cjs:43:3
+✖ quarry: real map registers safe spawns, goals and a connected navigation graph (1774.580833ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:86
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:28:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:53:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/outdoor-maps.test.cjs:60:3
+✖ quarry: three C4 attack lanes reach either site and defenders can retake (1387.6575ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:84
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:28:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:62:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/outdoor-maps.test.cjs:43:3
+✖ tidal: real map registers safe spawns, goals and a connected navigation graph (2587.263083ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:85
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:28:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:53:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/outdoor-maps.test.cjs:60:3
+✖ tidal: three C4 attack lanes reach either site and defenders can retake (579.111958ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:83
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:28:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:62:5)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/outdoor-maps.test.cjs:121:65
+✖ pinefall: recovered C4 can be planted by its live carrier (496.033667ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:86
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:28:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:122:20)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/outdoor-maps.test.cjs:121:65
+✖ pinefall: recovered C4 can be planted after respawn (504.021709ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:86
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:28:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:122:20)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/outdoor-maps.test.cjs:121:65
+✖ quarry: recovered C4 can be planted by its live carrier (500.912666ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:84
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:28:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:122:20)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/outdoor-maps.test.cjs:121:65
+✖ quarry: recovered C4 can be planted after respawn (721.992875ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:84
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:28:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:122:20)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/outdoor-maps.test.cjs:121:65
+✖ tidal: recovered C4 can be planted by its live carrier (588.300542ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:83
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:28:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:122:20)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+
+test at fireline/tools/outdoor-maps.test.cjs:121:65
+✖ tidal: recovered C4 can be planted after respawn (542.584292ms)
+  61-match.js:49
+    applyBattleEnvironment(MATCH.rules);
+    ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at startMatch (61-match.js:49:3)
+      at evalmachine.<anonymous>:1:83
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:28:26)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:122:20)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)

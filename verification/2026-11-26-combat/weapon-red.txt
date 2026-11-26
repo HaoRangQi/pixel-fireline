@@ -1,0 +1,242 @@
+✖ a single AWM shot remains readable after one 60 Hz tick and then recovers gradually (16.68325ms)
+✖ light, rifle, precision and heavy weapons take distinct time to shoulder (83.604834ms)
+✖ all 15 guns repeat their first eight recoil impulses independently of spread randomness (25.306583ms)
+✖ manual counter-steering consumes the recovered portion instead of pulling the aim below the chosen point (8.428583ms)
+✖ looking with the recoil preserves the player turn while the kick settles (4.253875ms)
+✖ every automatic gun has a readable rise and a bounded full-magazine burst (10.783625ms)
+✔ recoil recovery is independent of frame rate and never reverses direction (78.8895ms)
+✖ vertical look limit only accrues the recoil angle actually applied (11.081458ms)
+✖ switching to knife or frag settles the fired weapon without resetting the camera or breaking ADS rules (3.505833ms)
+✖ a paused burst and a round reset restart the learnable pattern (5.52125ms)
+✔ weapon feel preserves existing damage, ammunition, spread, timing and headshot values (3.454417ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 2
+ℹ fail 9
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 397.087042
+
+✖ failing tests:
+
+test at tools/weapon-feel.test.cjs:34:1
+✖ a single AWM shot remains readable after one 60 Hz tick and then recovers gradually (16.68325ms)
+  AssertionError [ERR_ASSERTION]: one tick retained 0 rad of 0.075
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/weapon-feel.test.cjs:38:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tools/weapon-feel.test.cjs:45:1
+✖ light, rifle, precision and heavy weapons take distinct time to shoulder (83.604834ms)
+  AssertionError [ERR_ASSERTION]: {"pistol":0.81362602396059,"mp5":0.81362602396059,"m4":0.81362602396059,"g28":0.81362602396059,"evolys":0.81362602396059,"awm":0.81362602396059}
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/weapon-feel.test.cjs:51:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tools/weapon-feel.test.cjs:55:1
+✖ all 15 guns repeat their first eight recoil impulses independently of spread randomness (25.306583ms)
+  AssertionError [ERR_ASSERTION]: pistol can be learned without lucky horizontal rolls
+  + actual - expected
+  
+    [
+      [
+        0.013,
+  +     -0.0018928694166243077
+  -     0.0003941046204417944
+      ],
+      [
+        0.013,
+  +     0.003759388141334057
+  -     -0.0012166322432458402
+      ],
+      [
+        0.013,
+  +     -0.00015790455788373947
+  -     -0.0012558668851852417
+      ],
+      [
+        0.013,
+  +     -0.0038727776631712913
+  -     -0.003945203017443419
+      ],
+      [
+        0.013,
+  +     -0.000016464153304696083
+  -     0.0027717145793139937
+      ],
+      [
+        0.013,
+  +     0.003160910688340664
+  -     0.0035803163889795543
+      ],
+      [
+        0.013,
+  +     0.002483830723911524
+  -     0.0028030540179461243
+      ],
+      [
+        0.013,
+  +     -0.0016087894402444364
+  -     0.0034422483779489995
+      ]
+    ]
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/weapon-feel.test.cjs:69:32)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ [ 0.013, -0.0018928694166243077 ], [ 0.013, 0.003759388141334057 ], [ 0.013, -0.00015790455788373947 ], [ 0.013, -0.0038727776631712913 ], [ 0.013, -0.000016464153304696083 ], [ 0.013, 0.003160910688340664 ], [ 0.013, 0.002483830723911524 ], [ 0.013, -0.0016087894402444364 ] ],
+    expected: [ [ 0.013, 0.0003941046204417944 ], [ 0.013, -0.0012166322432458402 ], [ 0.013, -0.0012558668851852417 ], [ 0.013, -0.003945203017443419 ], [ 0.013, 0.0027717145793139937 ], [ 0.013, 0.0035803163889795543 ], [ 0.013, 0.0028030540179461243 ], [ 0.013, 0.0034422483779489995 ] ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tools/weapon-feel.test.cjs:72:1
+✖ manual counter-steering consumes the recovered portion instead of pulling the aim below the chosen point (8.428583ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'undefined'
+  - 'function'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/weapon-feel.test.cjs:74:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'undefined',
+    expected: 'function',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tools/weapon-feel.test.cjs:81:1
+✖ looking with the recoil preserves the player turn while the kick settles (4.253875ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'undefined'
+  - 'function'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/weapon-feel.test.cjs:83:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'undefined',
+    expected: 'function',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tools/weapon-feel.test.cjs:88:1
+✖ every automatic gun has a readable rise and a bounded full-magazine burst (10.783625ms)
+  AssertionError [ERR_ASSERTION]: mp5 sustained fire rises beyond one isolated impulse
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/weapon-feel.test.cjs:95:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tools/weapon-feel.test.cjs:114:1
+✖ vertical look limit only accrues the recoil angle actually applied (11.081458ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(run('PLAYER.pitch<=1.45 && PLAYER.recoilAcc<=.0100000001'))
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/weapon-feel.test.cjs:117:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tools/weapon-feel.test.cjs:122:1
+✖ switching to knife or frag settles the fired weapon without resetting the camera or breaking ADS rules (3.505833ms)
+  AssertionError [ERR_ASSERTION]: knife does not snap the previous gun recoil
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/weapon-feel.test.cjs:129:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tools/weapon-feel.test.cjs:135:1
+✖ a paused burst and a round reset restart the learnable pattern (5.52125ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(run('Math.abs(PLAYER.pitch-first[0])<1e-5 && Math.abs(PLAYER.yaw-first[1])<1e-5'))
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/weapon-feel.test.cjs:138:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

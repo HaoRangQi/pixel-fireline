@@ -1,0 +1,304 @@
+✖ pinefall: real map registers safe spawns, goals and a connected navigation graph (491.586584ms)
+✖ pinefall: three C4 attack lanes reach either site and defenders can retake (431.279917ms)
+✖ pinefall: entrances are visible walkable openings and all geometry is finite (424.638958ms)
+✖ quarry: real map registers safe spawns, goals and a connected navigation graph (394.615334ms)
+✖ quarry: three C4 attack lanes reach either site and defenders can retake (391.253875ms)
+✖ quarry: entrances are visible walkable openings and all geometry is finite (381.176292ms)
+✖ tidal: real map registers safe spawns, goals and a connected navigation graph (410.164959ms)
+✖ tidal: three C4 attack lanes reach either site and defenders can retake (392.956458ms)
+✖ tidal: entrances are visible walkable openings and all geometry is finite (408.24525ms)
+✖ pinefall: main sniper lines are 20–40m with short lateral escapes (378.769666ms)
+✖ quarry: main sniper lines are 20–40m with short lateral escapes (407.98ms)
+✖ tidal: main sniper lines are 20–40m with short lateral escapes (391.776125ms)
+✖ outdoor map switching releases owned surfaces and geometry exactly once (389.8375ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 0
+ℹ fail 13
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5392.318
+
+✖ failing tests:
+
+test at fireline/tools/outdoor-maps.test.cjs:43:3
+✖ pinefall: real map registers safe spawns, goals and a connected navigation graph (491.586584ms)
+  AssertionError [ERR_ASSERTION]: the requested map exists rather than falling back to harbor
+  + actual - expected
+  
+  + 'harbor'
+  - 'pinefall'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:45:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'harbor',
+    expected: 'pinefall',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at fireline/tools/outdoor-maps.test.cjs:60:3
+✖ pinefall: three C4 attack lanes reach either site and defenders can retake (431.279917ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'harbor'
+  - 'pinefall'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:61:56)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'harbor',
+    expected: 'pinefall',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at fireline/tools/outdoor-maps.test.cjs:74:3
+✖ pinefall: entrances are visible walkable openings and all geometry is finite (424.638958ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'harbor'
+  - 'pinefall'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:75:56)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'harbor',
+    expected: 'pinefall',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at fireline/tools/outdoor-maps.test.cjs:43:3
+✖ quarry: real map registers safe spawns, goals and a connected navigation graph (394.615334ms)
+  AssertionError [ERR_ASSERTION]: the requested map exists rather than falling back to harbor
+  
+  'harbor' !== 'quarry'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:45:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'harbor',
+    expected: 'quarry',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at fireline/tools/outdoor-maps.test.cjs:60:3
+✖ quarry: three C4 attack lanes reach either site and defenders can retake (391.253875ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  'harbor' !== 'quarry'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:61:56)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'harbor',
+    expected: 'quarry',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at fireline/tools/outdoor-maps.test.cjs:74:3
+✖ quarry: entrances are visible walkable openings and all geometry is finite (381.176292ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  'harbor' !== 'quarry'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:75:56)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'harbor',
+    expected: 'quarry',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at fireline/tools/outdoor-maps.test.cjs:43:3
+✖ tidal: real map registers safe spawns, goals and a connected navigation graph (410.164959ms)
+  AssertionError [ERR_ASSERTION]: the requested map exists rather than falling back to harbor
+  
+  'harbor' !== 'tidal'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:45:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'harbor',
+    expected: 'tidal',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at fireline/tools/outdoor-maps.test.cjs:60:3
+✖ tidal: three C4 attack lanes reach either site and defenders can retake (392.956458ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  'harbor' !== 'tidal'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:61:56)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'harbor',
+    expected: 'tidal',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at fireline/tools/outdoor-maps.test.cjs:74:3
+✖ tidal: entrances are visible walkable openings and all geometry is finite (408.24525ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  'harbor' !== 'tidal'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:75:56)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'harbor',
+    expected: 'tidal',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at fireline/tools/outdoor-maps.test.cjs:86:51
+✖ pinefall: main sniper lines are 20–40m with short lateral escapes (378.769666ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'harbor'
+  - 'pinefall'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:87:54)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'harbor',
+    expected: 'pinefall',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at fireline/tools/outdoor-maps.test.cjs:86:51
+✖ quarry: main sniper lines are 20–40m with short lateral escapes (407.98ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  'harbor' !== 'quarry'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:87:54)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'harbor',
+    expected: 'quarry',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at fireline/tools/outdoor-maps.test.cjs:86:51
+✖ tidal: main sniper lines are 20–40m with short lateral escapes (391.776125ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  'harbor' !== 'tidal'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:87:54)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'harbor',
+    expected: 'tidal',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at fireline/tools/outdoor-maps.test.cjs:92:1
+✖ outdoor map switching releases owned surfaces and geometry exactly once (389.8375ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'harbor'
+  - 'pinefall'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/outdoor-maps.test.cjs:94:80)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'harbor',
+    expected: 'pinefall',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

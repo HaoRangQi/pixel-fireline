@@ -1,0 +1,146 @@
+[
+  {
+    "id": "pistol",
+    "mode": "hip",
+    "ads": 0,
+    "visible": true,
+    "blocked": false,
+    "fov": 66
+  },
+  {
+    "id": "pistol",
+    "mode": "ads",
+    "ads": 0.9999986746049606,
+    "visible": true,
+    "blocked": false,
+    "fov": 54.01380542911284
+  },
+  {
+    "id": "deagle",
+    "mode": "hip",
+    "ads": 0.0000026727535484973482,
+    "visible": true,
+    "blocked": false,
+    "fov": 65.98615587986677
+  },
+  {
+    "id": "deagle",
+    "mode": "ads",
+    "ads": 0.9999978844646835,
+    "visible": true,
+    "blocked": false,
+    "fov": 54.01382473329903
+  },
+  {
+    "id": "m4",
+    "mode": "hip",
+    "ads": 0.000002118500320618654,
+    "visible": true,
+    "blocked": false,
+    "fov": 65.98617525899755
+  },
+  {
+    "id": "m4",
+    "mode": "ads",
+    "ads": 0.9999973309878052,
+    "visible": true,
+    "blocked": false,
+    "fov": 54.01380539986603
+  },
+  {
+    "id": "ak",
+    "mode": "hip",
+    "ads": 0.0000016744887401914706,
+    "visible": true,
+    "blocked": false,
+    "fov": 65.98619460773402
+  },
+  {
+    "id": "ak",
+    "mode": "ads",
+    "ads": 0.9999983231636662,
+    "visible": true,
+    "blocked": false,
+    "fov": 54.01382474709981
+  },
+  {
+    "id": "mp5",
+    "mode": "hip",
+    "ads": 0.000002115537423417079,
+    "visible": true,
+    "blocked": false,
+    "fov": 65.98617525293264
+  },
+  {
+    "id": "mp5",
+    "mode": "ads",
+    "ads": 0.9999978844635047,
+    "visible": true,
+    "blocked": false,
+    "fov": 54.013824741002416
+  },
+  {
+    "id": "famas",
+    "mode": "hip",
+    "ads": 0.0000026690133798662772,
+    "visible": true,
+    "blocked": false,
+    "fov": 65.9861752529002
+  },
+  {
+    "id": "famas",
+    "mode": "ads",
+    "ads": 0.9999993409079752,
+    "visible": true,
+    "blocked": false,
+    "fov": 54.01384410153199
+  },
+  {
+    "id": "aug",
+    "mode": "hip",
+    "ads": 0.0000026727553293634556,
+    "visible": true,
+    "blocked": false,
+    "fov": 65.98617523886256
+  },
+  {
+    "id": "aug",
+    "mode": "ads",
+    "ads": 0.9999914210812546,
+    "visible": false,
+    "blocked": false,
+    "fov": 36.00507878238403
+  },
+  {
+    "id": "scout",
+    "mode": "hip",
+    "ads": 0.0000016768247562301098,
+    "visible": true,
+    "blocked": false,
+    "fov": 65.98617534835235
+  },
+  {
+    "id": "scout",
+    "mode": "ads",
+    "ads": 0.9999914330748054,
+    "visible": false,
+    "blocked": false,
+    "fov": 26.004956526995155
+  },
+  {
+    "id": "awm",
+    "mode": "hip",
+    "ads": 0.0000026727341936462773,
+    "visible": true,
+    "blocked": false,
+    "fov": 65.98617534818653
+  },
+  {
+    "id": "awm",
+    "mode": "ads",
+    "ads": 0.9999932096133416,
+    "visible": false,
+    "blocked": false,
+    "fov": 20.00377598135845
+  }
+]

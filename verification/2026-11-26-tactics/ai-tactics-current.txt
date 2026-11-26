@@ -1,0 +1,21 @@
+✔ harbor: an existing clear navigation edge cannot alternate direct and repath forever (1789.228417ms)
+✔ movement does not penetrate a narrow collider between two clear endpoints (3046.714417ms)
+✔ independent tactics change lane assignments while preserving the selected gun difficulty (2020.800916ms)
+✔ attackers keep advancing the objective during a prolonged distant side duel (1171.85025ms)
+✔ teammates stopping around one site reserve different positions instead of one pile (1162.5175ms)
+✔ snipers search without C4 (1909.681458ms)
+✔ sniper deaths score once and respawn with the assigned sniper capacity and no stale relocation (3129.610917ms)
+✔ sniper fire is a single shot followed by a real relocation before the next shot (1530.907542ms)
+✔ harbor: the real 12v12 movement loop has no sustained route stalls or wall penetration (4813.346417ms)
+✔ bot footsteps use travelled ground distance and reset on respawn (544.838583ms)
+✔ tiny back-and-forth correction cannot generate repeated running footsteps (731.543834ms)
+✔ a dropped bomb does not collapse every other attacker out of its flank entry route (549.441125ms)
+✔ intermittent sightings cannot repeatedly reset the attack push commitment (472.385375ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 23203.814125

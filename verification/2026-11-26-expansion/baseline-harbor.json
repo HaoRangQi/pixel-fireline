@@ -1,0 +1,20 @@
+[
+  {
+    "mapId": "harbor",
+    "mapRoots": 1,
+    "mapObjects": 62,
+    "lamps": 8,
+    "navOrphans": [],
+    "nodes": 75,
+    "edges": 260,
+    "colliders": 93,
+    "meshes": 30,
+    "chunks": 49,
+    "calls": 82,
+    "tris": 78376
+  },
+  {
+    "waited": 800
+  },
+  "/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/verification/2026-11-26-expansion/baseline-harbor.png"
+]

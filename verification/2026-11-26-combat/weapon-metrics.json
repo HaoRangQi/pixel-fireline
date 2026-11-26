@@ -1,0 +1,389 @@
+[
+  {
+    "id": "pistol",
+    "adsIn90ms": 129,
+    "adsOut90ms": 108,
+    "singleHipDegrees": 0.7448451336700701,
+    "at60HzDegrees": 0.7448451336700701,
+    "at200msDegrees": 0.10919948230494357,
+    "return95ms": 290,
+    "maxPitchDegrees": 2.0626480624709633,
+    "handling": {
+      "adsIn": 18,
+      "adsOut": 22,
+      "recover": 12,
+      "recoverDelay": 0.04,
+      "maxPitch": 0.036,
+      "yawPattern": [
+        0.12,
+        0.2,
+        -0.1,
+        -0.2
+      ]
+    }
+  },
+  {
+    "id": "deagle",
+    "adsIn90ms": 150,
+    "adsOut90ms": 117,
+    "singleHipDegrees": 1.7188733853924696,
+    "at60HzDegrees": 1.7188733853924696,
+    "at200msDegrees": 0.523964716276102,
+    "return95ms": 405,
+    "maxPitchDegrees": 3.724225668350351,
+    "handling": {
+      "adsIn": 15.5,
+      "adsOut": 20,
+      "recover": 8.8,
+      "recoverDelay": 0.065,
+      "maxPitch": 0.065,
+      "yawPattern": [
+        0.16,
+        0.3,
+        -0.12,
+        -0.26
+      ]
+    }
+  },
+  {
+    "id": "mp5",
+    "adsIn90ms": 138,
+    "adsOut90ms": 112,
+    "singleHipDegrees": 0.2578310078088704,
+    "at60HzDegrees": 0.2578310078088704,
+    "at200msDegrees": 0.04013723117603849,
+    "return95ms": 295,
+    "maxPitchDegrees": 1.260507149287811,
+    "handling": {
+      "adsIn": 17,
+      "adsOut": 21,
+      "recover": 12,
+      "recoverDelay": 0.045,
+      "maxPitch": 0.022,
+      "yawPattern": [
+        0.08,
+        0.12,
+        0.2,
+        -0.12,
+        -0.2,
+        -0.08
+      ]
+    },
+    "fullMagazineDegrees": 0.8391184410498832,
+    "fullMagazineYawDegrees": 0.04935341392516415
+  },
+  {
+    "id": "apc9",
+    "adsIn90ms": 133,
+    "adsOut90ms": 108,
+    "singleHipDegrees": 0.26356058576017866,
+    "at60HzDegrees": 0.26356058576017866,
+    "at200msDegrees": 0.035669046523861346,
+    "return95ms": 280,
+    "maxPitchDegrees": 1.2032113697747289,
+    "handling": {
+      "adsIn": 17.5,
+      "adsOut": 22,
+      "recover": 12.5,
+      "recoverDelay": 0.04,
+      "maxPitch": 0.021,
+      "yawPattern": [
+        -0.06,
+        -0.12,
+        -0.18,
+        0.1,
+        0.18,
+        0.08
+      ]
+    },
+    "fullMagazineDegrees": 0.8925367358910479,
+    "fullMagazineYawDegrees": 0.04208219248466742
+  },
+  {
+    "id": "m4",
+    "adsIn90ms": 179,
+    "adsOut90ms": 129,
+    "singleHipDegrees": 0.38961130068895977,
+    "at60HzDegrees": 0.38961130068895977,
+    "at200msDegrees": 0.09139123504720853,
+    "return95ms": 355,
+    "maxPitchDegrees": 1.8334649444186342,
+    "handling": {
+      "adsIn": 13,
+      "adsOut": 18,
+      "recover": 10,
+      "recoverDelay": 0.055,
+      "maxPitch": 0.032,
+      "yawPattern": [
+        0.1,
+        0.16,
+        0.24,
+        0.34,
+        -0.18,
+        -0.3,
+        -0.24,
+        -0.12
+      ]
+    },
+    "fullMagazineDegrees": 1.2902010140588405,
+    "fullMagazineYawDegrees": 0.11711376210235486
+  },
+  {
+    "id": "ak",
+    "adsIn90ms": 196,
+    "adsOut90ms": 138,
+    "singleHipDegrees": 0.6302535746439055,
+    "at60HzDegrees": 0.6302535746439055,
+    "at200msDegrees": 0.20006098355382385,
+    "return95ms": 417,
+    "maxPitchDegrees": 2.521014298575622,
+    "handling": {
+      "adsIn": 12,
+      "adsOut": 17,
+      "recover": 8.5,
+      "recoverDelay": 0.065,
+      "maxPitch": 0.044,
+      "yawPattern": [
+        0.16,
+        0.24,
+        0.36,
+        0.46,
+        0.18,
+        -0.28,
+        -0.4,
+        -0.3
+      ]
+    },
+    "fullMagazineDegrees": 2.454574088357489,
+    "fullMagazineYawDegrees": 0.3014775190557836
+  },
+  {
+    "id": "famas",
+    "adsIn90ms": 171,
+    "adsOut90ms": 129,
+    "singleHipDegrees": 0.3666929888837269,
+    "at60HzDegrees": 0.3666929888837269,
+    "at200msDegrees": 0.0759082182141574,
+    "return95ms": 335,
+    "maxPitchDegrees": 1.7188733853924696,
+    "handling": {
+      "adsIn": 13.5,
+      "adsOut": 18,
+      "recover": 10.5,
+      "recoverDelay": 0.05,
+      "maxPitch": 0.03,
+      "yawPattern": [
+        -0.1,
+        -0.18,
+        -0.28,
+        0.12,
+        0.28,
+        0.18
+      ]
+    },
+    "fullMagazineDegrees": 1.2417593175220676,
+    "fullMagazineYawDegrees": 0.10537795846646444
+  },
+  {
+    "id": "aug",
+    "adsIn90ms": 204,
+    "adsOut90ms": 142,
+    "singleHipDegrees": 0.45836623610465854,
+    "at60HzDegrees": 0.45836623610465854,
+    "at200msDegrees": 0.12122744679726859,
+    "return95ms": 375,
+    "maxPitchDegrees": 1.948056503444799,
+    "handling": {
+      "adsIn": 11.5,
+      "adsOut": 16.5,
+      "recover": 9.5,
+      "recoverDelay": 0.06,
+      "maxPitch": 0.034,
+      "yawPattern": [
+        0.08,
+        0.16,
+        0.24,
+        0.28,
+        -0.16,
+        -0.24,
+        -0.2,
+        -0.12
+      ]
+    },
+    "fullMagazineDegrees": 1.4938983810048192,
+    "fullMagazineYawDegrees": 0.11227599167618729
+  },
+  {
+    "id": "bren3",
+    "adsIn90ms": 175,
+    "adsOut90ms": 129,
+    "singleHipDegrees": 0.395340878640268,
+    "at60HzDegrees": 0.395340878640268,
+    "at200msDegrees": 0.09008452323327804,
+    "return95ms": 349,
+    "maxPitchDegrees": 1.8334649444186342,
+    "handling": {
+      "adsIn": 13.2,
+      "adsOut": 18,
+      "recover": 10.2,
+      "recoverDelay": 0.055,
+      "maxPitch": 0.032,
+      "yawPattern": [
+        0.08,
+        0.14,
+        0.22,
+        0.3,
+        -0.14,
+        -0.28,
+        -0.2,
+        -0.12
+      ]
+    },
+    "fullMagazineDegrees": 1.2888559843412501,
+    "fullMagazineYawDegrees": 0.10329819684631272
+  },
+  {
+    "id": "g28",
+    "adsIn90ms": 233,
+    "adsOut90ms": 154,
+    "singleHipDegrees": 1.0313240312354817,
+    "at60HzDegrees": 1.0313240312354817,
+    "at200msDegrees": 0.37003541709550813,
+    "return95ms": 440,
+    "maxPitchDegrees": 2.9793805346802804,
+    "handling": {
+      "adsIn": 10,
+      "adsOut": 15,
+      "recover": 8.2,
+      "recoverDelay": 0.075,
+      "maxPitch": 0.052,
+      "yawPattern": [
+        0.1,
+        0.18,
+        -0.12,
+        -0.2
+      ]
+    }
+  },
+  {
+    "id": "beretta1301",
+    "adsIn90ms": 204,
+    "adsOut90ms": 146,
+    "singleHipDegrees": 1.3750987083139758,
+    "at60HzDegrees": 1.3750987083139758,
+    "at200msDegrees": 0.4752213974738524,
+    "return95ms": 427,
+    "maxPitchDegrees": 3.3231552117587753,
+    "handling": {
+      "adsIn": 11.5,
+      "adsOut": 16,
+      "recover": 8.5,
+      "recoverDelay": 0.075,
+      "maxPitch": 0.058,
+      "yawPattern": [
+        0.12,
+        -0.16,
+        0.18,
+        -0.12
+      ]
+    }
+  },
+  {
+    "id": "evolys",
+    "adsIn90ms": 275,
+    "adsOut90ms": 171,
+    "singleHipDegrees": 0.4640958140559668,
+    "at60HzDegrees": 0.4640958140559668,
+    "at200msDegrees": 0.16835772426242285,
+    "return95ms": 454,
+    "maxPitchDegrees": 2.291831180523293,
+    "handling": {
+      "adsIn": 8.5,
+      "adsOut": 13.5,
+      "recover": 7.8,
+      "recoverDelay": 0.07,
+      "maxPitch": 0.04,
+      "yawPattern": [
+        0.1,
+        0.16,
+        0.22,
+        0.32,
+        0.18,
+        -0.18,
+        -0.32,
+        -0.24
+      ]
+    },
+    "fullMagazineDegrees": 2.291831180523293,
+    "fullMagazineYawDegrees": 0.17778113353041292
+  },
+  {
+    "id": "scout",
+    "adsIn90ms": 221,
+    "adsOut90ms": 146,
+    "singleHipDegrees": 2.864788975654116,
+    "at60HzDegrees": 2.864788975654116,
+    "at200msDegrees": 0.9728695180490863,
+    "return95ms": 439,
+    "maxPitchDegrees": 5.156620156177409,
+    "handling": {
+      "adsIn": 10.5,
+      "adsOut": 16,
+      "recover": 8,
+      "recoverDelay": 0.065,
+      "maxPitch": 0.09,
+      "yawPattern": [
+        -0.1,
+        0.12,
+        -0.14,
+        0.1
+      ]
+    }
+  },
+  {
+    "id": "awm",
+    "adsIn90ms": 292,
+    "adsOut90ms": 179,
+    "singleHipDegrees": 4.297183463481174,
+    "at60HzDegrees": 4.297183463481174,
+    "at200msDegrees": 1.9698547313411707,
+    "return95ms": 541,
+    "maxPitchDegrees": 6.875493541569878,
+    "handling": {
+      "adsIn": 8,
+      "adsOut": 13,
+      "recover": 6.5,
+      "recoverDelay": 0.08,
+      "maxPitch": 0.12,
+      "yawPattern": [
+        0.12,
+        -0.1,
+        0.16,
+        -0.14
+      ]
+    }
+  },
+  {
+    "id": "mrad",
+    "adsIn90ms": 263,
+    "adsOut90ms": 167,
+    "singleHipDegrees": 3.151267873219528,
+    "at60HzDegrees": 3.151267873219528,
+    "at200msDegrees": 1.3136438901782899,
+    "return95ms": 503,
+    "maxPitchDegrees": 5.729577951308232,
+    "handling": {
+      "adsIn": 8.8,
+      "adsOut": 14,
+      "recover": 7,
+      "recoverDelay": 0.075,
+      "maxPitch": 0.1,
+      "yawPattern": [
+        0.1,
+        -0.08,
+        0.14,
+        -0.12
+      ]
+    }
+  }
+]

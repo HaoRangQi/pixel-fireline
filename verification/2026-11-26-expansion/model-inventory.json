@@ -1,0 +1,606 @@
+{
+  "bren3": {
+    "triangles": 8268,
+    "parts": [
+      "magazine",
+      "spareMagazine",
+      "bolt",
+      "handL",
+      "handR"
+    ],
+    "meshes": {
+      "bren3": 5384,
+      "bren3-magazine": 380,
+      "bren3-spareMagazine": 380,
+      "bren3-bolt": 56,
+      "bren3-handL": 1020,
+      "bren3-handR": 1048
+    },
+    "sightY": 0.205,
+    "scale": 0.79,
+    "eyeOffset": 0.16195,
+    "muzzle": [
+      0,
+      0.08,
+      0.794
+    ],
+    "bind": {
+      "magazine": {
+        "position": [
+          0,
+          -0.079,
+          0.13
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "spareMagazine": {
+        "position": [
+          0,
+          -0.079,
+          0.13
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": false
+      },
+      "bolt": {
+        "position": [
+          -0.025,
+          0.097,
+          0.012
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "handL": {
+        "position": [
+          0.004,
+          -0.022,
+          0.4
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "handR": {
+        "position": [
+          0.023,
+          -0.12,
+          -0.105
+        ],
+        "quaternion": [
+          0.10977830083717481,
+          0,
+          0,
+          0.9939560979566968
+        ],
+        "visible": true
+      }
+    }
+  },
+  "apc9": {
+    "triangles": 6480,
+    "parts": [
+      "magazine",
+      "spareMagazine",
+      "bolt",
+      "handL",
+      "handR"
+    ],
+    "meshes": {
+      "apc9": 3684,
+      "apc9-magazine": 336,
+      "apc9-spareMagazine": 336,
+      "apc9-bolt": 56,
+      "apc9-handL": 1020,
+      "apc9-handR": 1048
+    },
+    "sightY": 0.212,
+    "scale": 0.87,
+    "eyeOffset": 0.18444,
+    "muzzle": [
+      0,
+      0.076,
+      0.39
+    ],
+    "bind": {
+      "magazine": {
+        "position": [
+          0,
+          -0.071,
+          0.103
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "spareMagazine": {
+        "position": [
+          0,
+          -0.071,
+          0.103
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": false
+      },
+      "bolt": {
+        "position": [
+          0,
+          0.098,
+          0.15
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "handL": {
+        "position": [
+          0.003,
+          -0.025,
+          0.237
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "handR": {
+        "position": [
+          0.024,
+          -0.117,
+          -0.121
+        ],
+        "quaternion": [
+          0.10977830083717481,
+          0,
+          0,
+          0.9939560979566968
+        ],
+        "visible": true
+      }
+    }
+  },
+  "g28": {
+    "triangles": 12164,
+    "parts": [
+      "magazine",
+      "spareMagazine",
+      "bolt",
+      "handL",
+      "handR"
+    ],
+    "meshes": {
+      "g28": 9508,
+      "g28-magazine": 280,
+      "g28-spareMagazine": 280,
+      "g28-bolt": 28,
+      "g28-handL": 1020,
+      "g28-handR": 1048
+    },
+    "sightY": 0.245,
+    "scale": 0.74,
+    "eyeOffset": 0.1813,
+    "muzzle": [
+      0,
+      0.082,
+      0.96
+    ],
+    "bind": {
+      "magazine": {
+        "position": [
+          0,
+          -0.075,
+          0.116
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "spareMagazine": {
+        "position": [
+          0,
+          -0.075,
+          0.116
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": false
+      },
+      "bolt": {
+        "position": [
+          0,
+          0.11,
+          -0.173
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "handL": {
+        "position": [
+          0.006,
+          -0.034,
+          0.39
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "handR": {
+        "position": [
+          0.027,
+          -0.118,
+          -0.12
+        ],
+        "quaternion": [
+          0.10977830083717481,
+          0,
+          0,
+          0.9939560979566968
+        ],
+        "visible": true
+      }
+    }
+  },
+  "beretta1301": {
+    "triangles": 6444,
+    "parts": [
+      "bolt",
+      "handL",
+      "handR",
+      "shell"
+    ],
+    "meshes": {
+      "beretta1301": 3976,
+      "beretta1301-bolt": 272,
+      "beretta1301-handL": 1020,
+      "beretta1301-handR": 1048,
+      "beretta1301-shell": 128
+    },
+    "sightY": 0.194,
+    "scale": 0.78,
+    "eyeOffset": 0.15132,
+    "muzzle": [
+      0,
+      0.077,
+      0.818
+    ],
+    "bind": {
+      "bolt": {
+        "position": [
+          0.034,
+          0.063,
+          0.069
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "handL": {
+        "position": [
+          0.004,
+          -0.061,
+          0.43
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "handR": {
+        "position": [
+          0.025,
+          -0.123,
+          -0.199
+        ],
+        "quaternion": [
+          0.10977830083717481,
+          0,
+          0,
+          0.9939560979566968
+        ],
+        "visible": true
+      },
+      "shell": {
+        "position": [
+          0,
+          -0.035,
+          0.023
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": false
+      }
+    }
+  },
+  "evolys": {
+    "triangles": 11188,
+    "parts": [
+      "ammoBox",
+      "spareAmmoBox",
+      "feedCover",
+      "belt",
+      "bolt",
+      "handL",
+      "handR"
+    ],
+    "meshes": {
+      "evolys": 7856,
+      "evolys-ammoBox": 140,
+      "evolys-spareAmmoBox": 140,
+      "evolys-feedCover": 208,
+      "evolys-belt": 700,
+      "evolys-bolt": 76,
+      "evolys-handL": 1020,
+      "evolys-handR": 1048
+    },
+    "sightY": 0.232,
+    "scale": 0.77,
+    "eyeOffset": 0.17864000000000002,
+    "muzzle": [
+      0,
+      0.08,
+      0.818
+    ],
+    "bind": {
+      "ammoBox": {
+        "position": [
+          0.094,
+          -0.059,
+          0.045
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "spareAmmoBox": {
+        "position": [
+          0.094,
+          -0.059,
+          0.045
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": false
+      },
+      "feedCover": {
+        "position": [
+          0.058,
+          0.116,
+          0.032
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "belt": {
+        "position": [
+          0.058,
+          0.041,
+          0.042
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "bolt": {
+        "position": [
+          -0.053,
+          0.081,
+          0.07
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "handL": {
+        "position": [
+          0.004,
+          -0.059,
+          0.445
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "handR": {
+        "position": [
+          0.028,
+          -0.171,
+          -0.151
+        ],
+        "quaternion": [
+          0.10977830083717481,
+          0,
+          0,
+          0.9939560979566968
+        ],
+        "visible": true
+      }
+    }
+  },
+  "mrad": {
+    "triangles": 12204,
+    "parts": [
+      "magazine",
+      "spareMagazine",
+      "bolt",
+      "handL",
+      "handR"
+    ],
+    "meshes": {
+      "mrad": 8936,
+      "mrad-magazine": 392,
+      "mrad-spareMagazine": 392,
+      "mrad-bolt": 416,
+      "mrad-handL": 1020,
+      "mrad-handR": 1048
+    },
+    "sightY": 0.256,
+    "scale": 0.73,
+    "eyeOffset": 0.18688,
+    "muzzle": [
+      0,
+      0.078,
+      1.14
+    ],
+    "bind": {
+      "magazine": {
+        "position": [
+          0,
+          -0.066,
+          0.137
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "spareMagazine": {
+        "position": [
+          0,
+          -0.066,
+          0.137
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": false
+      },
+      "bolt": {
+        "position": [
+          0.018,
+          0.079,
+          -0.151
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "handL": {
+        "position": [
+          0.005,
+          -0.023,
+          0.491
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "visible": true
+      },
+      "handR": {
+        "position": [
+          0.025,
+          -0.131,
+          -0.146
+        ],
+        "quaternion": [
+          0.10977830083717481,
+          0,
+          0,
+          0.9939560979566968
+        ],
+        "visible": true
+      }
+    }
+  }
+}

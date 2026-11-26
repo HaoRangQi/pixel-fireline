@@ -1,0 +1,327 @@
+{
+  "map": "market",
+  "colliders": 75,
+  "navNodes": 220,
+  "navEdges": 2532,
+  "orphans": 0,
+  "portals": [
+    {
+      "id": "grocer-north",
+      "width": 3.8,
+      "from": [
+        -17,
+        -17.09
+      ],
+      "to": [
+        -17,
+        -14.91
+      ]
+    },
+    {
+      "id": "grocer-south",
+      "width": 3.8,
+      "from": [
+        -17,
+        -7.09
+      ],
+      "to": [
+        -17,
+        -4.91
+      ]
+    },
+    {
+      "id": "grocer-east",
+      "width": 3.8,
+      "from": [
+        -10.09,
+        -10
+      ],
+      "to": [
+        -7.91,
+        -10
+      ]
+    },
+    {
+      "id": "bookshop-north",
+      "width": 3.8,
+      "from": [
+        16,
+        -18.09
+      ],
+      "to": [
+        16,
+        -15.91
+      ]
+    },
+    {
+      "id": "bookshop-south",
+      "width": 3.8,
+      "from": [
+        16,
+        -6.09
+      ],
+      "to": [
+        16,
+        -3.91
+      ]
+    },
+    {
+      "id": "bookshop-west",
+      "width": 3.8,
+      "from": [
+        7.91,
+        -10
+      ],
+      "to": [
+        10.09,
+        -10
+      ]
+    },
+    {
+      "id": "tea-passage-north",
+      "width": 3.6,
+      "from": [
+        -9,
+        -3.09
+      ],
+      "to": [
+        -9,
+        -0.9099999999999999
+      ]
+    },
+    {
+      "id": "tea-passage-south",
+      "width": 3.6,
+      "from": [
+        -9,
+        9.91
+      ],
+      "to": [
+        -9,
+        12.09
+      ]
+    },
+    {
+      "id": "market-power-north",
+      "width": 4,
+      "from": [
+        16,
+        1.91
+      ],
+      "to": [
+        16,
+        4.09
+      ]
+    },
+    {
+      "id": "market-power-south",
+      "width": 4,
+      "from": [
+        16,
+        15.91
+      ],
+      "to": [
+        16,
+        18.09
+      ]
+    },
+    {
+      "id": "market-power-west",
+      "width": 4,
+      "from": [
+        8.91,
+        10
+      ],
+      "to": [
+        11.09,
+        10
+      ]
+    },
+    {
+      "id": "cafe-passage-north",
+      "width": 3.6,
+      "from": [
+        -18,
+        14.91
+      ],
+      "to": [
+        -18,
+        17.09
+      ]
+    },
+    {
+      "id": "cafe-passage-south",
+      "width": 3.6,
+      "from": [
+        -18,
+        18.91
+      ],
+      "to": [
+        -18,
+        21.09
+      ]
+    }
+  ],
+  "meshes": 52,
+  "triangles": 23154,
+  "assets": [
+    {
+      "id": "arcade",
+      "x": -8.1,
+      "z": -11,
+      "triangles": 84
+    },
+    {
+      "id": "arcade",
+      "x": 8.1,
+      "z": -11,
+      "triangles": 84
+    },
+    {
+      "id": "arcade",
+      "x": 8.9,
+      "z": 10,
+      "triangles": 84
+    },
+    {
+      "id": "shop-awning",
+      "x": -17,
+      "z": -16.65,
+      "triangles": 156
+    },
+    {
+      "id": "shop-awning",
+      "x": 16,
+      "z": -17.65,
+      "triangles": 156
+    },
+    {
+      "id": "shop-awning",
+      "x": -18,
+      "z": 15.5,
+      "triangles": 156
+    },
+    {
+      "id": "shop-awning",
+      "x": 16,
+      "z": 2.4,
+      "triangles": 156
+    },
+    {
+      "id": "communication-van",
+      "x": -20,
+      "z": 8,
+      "triangles": 1416
+    },
+    {
+      "id": "shop-shelf",
+      "x": -21,
+      "z": -12,
+      "triangles": 312
+    },
+    {
+      "id": "shop-shelf",
+      "x": -12,
+      "z": -13,
+      "triangles": 672
+    },
+    {
+      "id": "shop-shelf",
+      "x": 21,
+      "z": -13,
+      "triangles": 312
+    },
+    {
+      "id": "shop-shelf",
+      "x": 12,
+      "z": -13,
+      "triangles": 312
+    },
+    {
+      "id": "shop-shelf",
+      "x": -10.8,
+      "z": 5,
+      "triangles": 672
+    },
+    {
+      "id": "distribution-cabinet",
+      "x": 22.4,
+      "z": 6,
+      "triangles": 288
+    },
+    {
+      "id": "distribution-cabinet",
+      "x": 22.4,
+      "z": 10,
+      "triangles": 288
+    },
+    {
+      "id": "distribution-cabinet",
+      "x": 22.4,
+      "z": 14,
+      "triangles": 288
+    },
+    {
+      "id": "delivery-cage",
+      "x": -24,
+      "z": 12.5,
+      "triangles": 412
+    },
+    {
+      "id": "cafe-counter",
+      "x": -22,
+      "z": 18,
+      "triangles": 116
+    },
+    {
+      "id": "street-planter",
+      "x": 0,
+      "z": -6,
+      "triangles": 1140
+    },
+    {
+      "id": "street-planter",
+      "x": 0,
+      "z": 13.5,
+      "triangles": 1140
+    }
+  ],
+  "routes": [
+    {
+      "site": "A",
+      "lane": -1,
+      "elapsed": 14,
+      "state": "planted"
+    },
+    {
+      "site": "A",
+      "lane": 0,
+      "elapsed": 22.9,
+      "state": "planted"
+    },
+    {
+      "site": "A",
+      "lane": 1,
+      "elapsed": 24.85,
+      "state": "planted"
+    },
+    {
+      "site": "B",
+      "lane": -1,
+      "elapsed": 22.85,
+      "state": "planted"
+    },
+    {
+      "site": "B",
+      "lane": 0,
+      "elapsed": 22.35,
+      "state": "planted"
+    },
+    {
+      "site": "B",
+      "lane": 1,
+      "elapsed": 17.6,
+      "state": "planted"
+    }
+  ]
+}

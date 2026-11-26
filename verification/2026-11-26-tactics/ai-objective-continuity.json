@@ -1,0 +1,182 @@
+[
+  {
+    "map": "harbor",
+    "plants": 0,
+    "attempts": 0,
+    "interruptions": 0,
+    "pickupSwitches": 36,
+    "carried": 33.300000000000246,
+    "dropped": 76.69999999999779,
+    "plantPotential": 0,
+    "timeline": [
+      {
+        "t": 0,
+        "bomb": "carried",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 20,
+        "bomb": "dropped",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 40,
+        "bomb": "dropped",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 60,
+        "bomb": "dropped",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 80,
+        "bomb": "dropped",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 100,
+        "bomb": "dropped",
+        "score": [
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "map": "saltcity",
+    "plants": 0,
+    "attempts": 0,
+    "interruptions": 0,
+    "pickupSwitches": 34,
+    "carried": 28.300000000000267,
+    "dropped": 81.6999999999975,
+    "plantPotential": 0,
+    "timeline": [
+      {
+        "t": 0,
+        "bomb": "carried",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 20,
+        "bomb": "dropped",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 40,
+        "bomb": "dropped",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 60,
+        "bomb": "dropped",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 80,
+        "bomb": "dropped",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 100,
+        "bomb": "dropped",
+        "score": [
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "map": "railyard",
+    "plants": 0,
+    "attempts": 0,
+    "interruptions": 0,
+    "pickupSwitches": 41,
+    "carried": 17.95000000000012,
+    "dropped": 92.04999999999691,
+    "plantPotential": 0,
+    "timeline": [
+      {
+        "t": 0,
+        "bomb": "carried",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 20,
+        "bomb": "dropped",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 40,
+        "bomb": "dropped",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 60,
+        "bomb": "dropped",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 80,
+        "bomb": "dropped",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 100,
+        "bomb": "dropped",
+        "score": [
+          1,
+          0
+        ]
+      }
+    ]
+  }
+]

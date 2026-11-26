@@ -1,0 +1,37 @@
+[
+  {
+    "id": "apc9",
+    "progress": 0.05,
+    "phase": "magazine",
+    "mag": 3,
+    "reloadT": 1.9474999999999998
+  },
+  {
+    "id": "apc9",
+    "progress": 0.35,
+    "phase": "magazine",
+    "mag": 3,
+    "reloadT": 1.3325
+  },
+  {
+    "id": "apc9",
+    "progress": 0.55,
+    "phase": "magazine",
+    "mag": 3,
+    "reloadT": 0.9224999999999999
+  },
+  {
+    "id": "apc9",
+    "progress": 0.82,
+    "phase": "magazine",
+    "mag": 3,
+    "reloadT": 0.36900000000000005
+  },
+  {
+    "id": "apc9",
+    "progress": 0.98,
+    "phase": "magazine",
+    "mag": 3,
+    "reloadT": 0.04100000000000003
+  }
+]

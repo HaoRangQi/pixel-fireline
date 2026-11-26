@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "taskId": "2026-11-26-maps-modern-arsenal",
+  "lastCheckpointRef": "docs/aegis/work/2026-11-26-maps-modern-arsenal/todo-checkpoint-draft.json",
+  "resumeInstruction": "读统一REPORT和COMMIT_PREP，保留8194，不操作其他游戏，不提交推送",
+  "knownPartialWork": [
+    "T0-T8地图枪械与追加模式/操控实现及308项回归"
+  ],
+  "mustReadBeforeContinuing": [
+    "docs/aegis/work/2026-11-26-maps-modern-arsenal/10-intent.md",
+    "docs/aegis/work/2026-11-26-maps-modern-arsenal/20-checkpoint.md",
+    "docs/aegis/work/2026-11-26-maps-modern-arsenal/todo-checkpoint-draft.json"
+  ],
+  "unsafeToAssume": [
+    "旧检查点的全部关闭状态已失效；尚不能将声学波形当作耳机听验"
+  ]
+}

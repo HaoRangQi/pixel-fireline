@@ -1,0 +1,35 @@
+✔ pinefall: real map registers safe spawns, goals and a connected navigation graph (500.860291ms)
+✔ pinefall: three C4 attack lanes reach either site and defenders can retake (2110.157625ms)
+✔ pinefall: entrances are visible walkable openings and all geometry is finite (317.023667ms)
+✔ quarry: real map registers safe spawns, goals and a connected navigation graph (387.099583ms)
+✔ quarry: three C4 attack lanes reach either site and defenders can retake (1694.72575ms)
+✔ quarry: entrances are visible walkable openings and all geometry is finite (232.432875ms)
+✔ tidal: real map registers safe spawns, goals and a connected navigation graph (508.129542ms)
+✔ tidal: three C4 attack lanes reach either site and defenders can retake (2191.855042ms)
+✔ tidal: entrances are visible walkable openings and all geometry is finite (269.232375ms)
+✔ pinefall: main sniper lines are 20–40m with short lateral escapes (276.296208ms)
+✔ quarry: main sniper lines are 20–40m with short lateral escapes (208.519042ms)
+✔ tidal: main sniper lines are 20–40m with short lateral escapes (247.016875ms)
+✔ outdoor map switching releases owned surfaces and geometry exactly once (1057.290458ms)
+✔ outdoor catalog appends to the eight existing IDs and persists all three selections (7.125ms)
+✔ forest leaf geometry is visible without becoming bulletproof cover (278.46875ms)
+✔ pinefall: a reachable eye-level viewpoint sees the real terrain drop (288.360708ms)
+✔ quarry: a reachable eye-level viewpoint sees the real terrain drop (212.849ms)
+✔ tidal: a reachable eye-level viewpoint sees the real terrain drop (243.058875ms)
+✔ pinefall: a short flank leads out of its main firing lane (278.064209ms)
+✔ quarry: a short flank leads out of its main firing lane (218.573791ms)
+✔ tidal: a short flank leads out of its main firing lane (236.671417ms)
+✔ pinefall: recovered C4 can be planted by its live carrier (280.081375ms)
+✔ pinefall: recovered C4 can be planted after respawn (623.765625ms)
+✔ quarry: recovered C4 can be planted by its live carrier (213.250291ms)
+✔ quarry: recovered C4 can be planted after respawn (486.367458ms)
+✔ tidal: recovered C4 can be planted by its live carrier (280.484084ms)
+✔ tidal: recovered C4 can be planted after respawn (610.10275ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14337.528667

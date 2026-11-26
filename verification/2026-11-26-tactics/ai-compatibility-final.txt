@@ -1,0 +1,153 @@
+✔ 保卫者开局提示守住包点，不要求安放炸弹 (19.947375ms)
+✔ 新设置默认6v6、全员重生、调试关闭，并校验旧设置 (8.796209ms)
+✔ 队伍按比赛规则快照生成，最大23bot唯一姓名且不重叠 (24.223041ms)
+✔ 重生资格覆盖全员、仅玩家、关闭三档 (13.19125ms)
+✔ 全员死亡不提前结算，3秒后复活保留统计且不重置C4 (16.776584ms)
+✔ 关闭重生仍全灭结算，仅玩家重生时敌方全灭可获胜 (26.515791ms)
+✔ 结束阶段不复活，暂停不能推进重生 (22.842125ms)
+✔ 阵亡只记录一次，携包者掉包，重生不重新分配炸弹 (15.256625ms)
+✔ 多人岗位与进攻路线分配不会全员重复原4人职责 (30.966791ms)
+✔ 新目标反应只触发一次，警觉也不直接免除首次反应 (13.583208ms)
+✔ 没有敌人时换弹照常完成 (12.589291ms)
+✔ 调试关闭时拒绝动作，开启后补给装备与无敌可以关闭 (14.131417ms)
+✔ 无限备弹仍消耗弹匣且可正常完成换弹 (13.059417ms)
+✔ 冻结人机及计时可逆，C4结束不受冻结计时破坏 (13.666625ms)
+✔ 玩家死亡只排队一次，同回合保留装备备弹，关闭模式丢失装备 (13.81425ms)
+✔ C4爆炸先锁定潜伏者胜利，不被全灭回调抢先或重复计分 (7.65675ms)
+✔ 回合结束立即取消待重生队列，新回合不继承 (15.151625ms)
+✔ 调试装备逐项立即切换，不能获取人机专用步枪 (11.578708ms)
+✔ 调试动作阶段校验、复活、重开与C4流程使用真实状态 (14.649ms)
+✔ 调试冻结计时仍可重生，关闭模式清空全部开关 (13.737084ms)
+✔ 调试模式下购买不受余额限制也不扣钱，普通模式仍检查资金 (12.220709ms)
+✔ 受击时寻找遮挡掩体并换位，而不是继续原地挨打 (14.878708ms)
+✔ 人机感知按周期刷新，首次反应结束后不再每帧重置 (14.701584ms)
+✔ 两翼守点朝向敌方进攻入口，而非背对来路 (12.52725ms)
+✔ 精英接敌会推进射程并换位，不能24m外永久站桩 (18.446916ms)
+✔ 敌人进墙后立即停火，保留最后目击位置而不跟踪隐藏坐标 (12.725834ms)
+✔ 失去目标后会追查最后可见位置，记忆到期才回归岗位 (15.399333ms)
+✔ 枪声引导转头观察，但不授予隔墙锁定与精确目标 (14.990875ms)
+✔ 非携包进攻者到达阶段点后继续推进，不永久停在预设坐标 (14.448333ms)
+✔ 重生清空目击和声源记忆，不沿用死前目标调查 (16.506917ms)
+✔ 连续枪声只改变观察方向，不让未接敌进攻队员停住路线 (13.845625ms)
+✔ 临近爆炸的拆包者不中断拆包，掩护队员继续处理敌人 (13.905708ms)
+✔ 躲进掩体换弹完成后恢复交战，空弹匣也能主动开始换弹 (12.489959ms)
+✔ debug equipment may be selected immediately in every phase and while dead without changing the match (8.846333ms)
+✔ new aim and match settings normalize legacy values and bound user inputs (7.655041ms)
+✔ sniper starts live with a rifle, no C4 and fixed respawn rules without changing saved bomb preferences (18.513708ms)
+✔ sniper kills score once for either team, respawn restores sniper ammo, and C4 debug is unavailable (13.711709ms)
+✔ sniper target score and time expiry finish directly, including a drawn game (22.869459ms)
+✔ sniper procurement is free in live play and rejects automatic weapons; bomb economy remains unchanged (16.557417ms)
+✖ death recap captures applied health and armor damage with stable attacker identity (23.029583ms)
+✖ death recap distinguishes explosions and resets between rounds without changing damage (13.832458ms)
+✔ snowline has an independent scene with safe tactical goals and no orphan navigation (224.561292ms)
+✔ snowline radome collision follows the round plinth and leaves diagonal approaches open (198.843458ms)
+✔ market arcades retain a 2.4m clear walking strip between shop walls and columns (208.811208ms)
+✔ hydrodam west playable edge exposes the spillway below its guardrail (158.122958ms)
+✔ botanical and street planters block their solid bases while foliage leaves bullets clear (642.467709ms)
+✔ one map catalog preserves the three original maps and registers every completed expansion (8.371166ms)
+✔ saltcity stone arches render outward on both lane approaches (8.539625ms)
+✔ harbor: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (702.255292ms)
+✔ harbor: a C4 carrier can traverse all three lanes and plant at either actual site (551.506ms)
+✔ harbor: dropped-C4 pickup retires entry routing (alive retriever) (419.095709ms)
+✔ harbor: dropped-C4 pickup retires entry routing (after respawn) (491.618542ms)
+✔ saltcity: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (496.465541ms)
+✔ saltcity: a C4 carrier can traverse all three lanes and plant at either actual site (486.225792ms)
+✔ saltcity: dropped-C4 pickup retires entry routing (alive retriever) (433.585708ms)
+✔ saltcity: dropped-C4 pickup retires entry routing (after respawn) (470.2085ms)
+✔ railyard: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (225.498833ms)
+✔ railyard: a C4 carrier can traverse all three lanes and plant at either actual site (208.668083ms)
+✔ railyard: dropped-C4 pickup retires entry routing (alive retriever) (167.799125ms)
+✔ railyard: dropped-C4 pickup retires entry routing (after respawn) (173.923125ms)
+✔ snowline: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (346.472042ms)
+✔ snowline: a C4 carrier can traverse all three lanes and plant at either actual site (272.142583ms)
+✔ snowline: dropped-C4 pickup retires entry routing (alive retriever) (178.537208ms)
+✔ snowline: dropped-C4 pickup retires entry routing (after respawn) (212.131208ms)
+✔ redcurtain: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (282.056167ms)
+✔ redcurtain: a C4 carrier can traverse all three lanes and plant at either actual site (241.258042ms)
+✔ redcurtain: dropped-C4 pickup retires entry routing (alive retriever) (185.9875ms)
+✔ redcurtain: dropped-C4 pickup retires entry routing (after respawn) (210.56775ms)
+✔ greenhouse: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (348.973417ms)
+✔ greenhouse: a C4 carrier can traverse all three lanes and plant at either actual site (317.750625ms)
+✔ greenhouse: dropped-C4 pickup retires entry routing (alive retriever) (184.270334ms)
+✔ greenhouse: dropped-C4 pickup retires entry routing (after respawn) (214.544917ms)
+✔ hydrodam: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (266.769042ms)
+✔ hydrodam: a C4 carrier can traverse all three lanes and plant at either actual site (256.190041ms)
+✔ hydrodam: dropped-C4 pickup retires entry routing (alive retriever) (153.6955ms)
+✔ hydrodam: dropped-C4 pickup retires entry routing (after respawn) (173.434208ms)
+✔ market: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (324.089917ms)
+✔ market: a C4 carrier can traverse all three lanes and plant at either actual site (278.679584ms)
+✔ market: dropped-C4 pickup retires entry routing (alive retriever) (190.312958ms)
+✔ market: dropped-C4 pickup retires entry routing (after respawn) (212.798708ms)
+✔ snowline: a defender can retake both planted sites from the opposite room (210.179708ms)
+✔ snowline: scene meshes are finite, nondegenerate and use explicit material layers (203.266292ms)
+✔ snowline: room entrances are wide real openings, cover blocks shots and spawns cannot shoot each other (233.0145ms)
+✔ redcurtain: a defender can retake both planted sites from the opposite room (216.37375ms)
+✔ redcurtain: scene meshes are finite, nondegenerate and use explicit material layers (206.0515ms)
+✔ redcurtain: room entrances are wide real openings, cover blocks shots and spawns cannot shoot each other (223.932917ms)
+✔ greenhouse: a defender can retake both planted sites from the opposite room (216.608375ms)
+✔ greenhouse: scene meshes are finite, nondegenerate and use explicit material layers (209.394166ms)
+✔ greenhouse: room entrances are wide real openings, cover blocks shots and spawns cannot shoot each other (219.996334ms)
+✔ hydrodam: a defender can retake both planted sites from the opposite room (194.309791ms)
+✔ hydrodam: scene meshes are finite, nondegenerate and use explicit material layers (166.902583ms)
+✔ hydrodam: room entrances are wide real openings, cover blocks shots and spawns cannot shoot each other (172.165916ms)
+✔ market: a defender can retake both planted sites from the opposite room (203.599042ms)
+✔ market: scene meshes are finite, nondegenerate and use explicit material layers (205.606417ms)
+✔ market: room entrances are wide real openings, cover blocks shots and spawns cannot shoot each other (192.198041ms)
+✔ map-owned materials are released once while shared materials and world-cover uniforms stay intact (550.16725ms)
+✔ greenhouse glass exists only above standing head height and is released when leaving the map (368.7985ms)
+✔ all eight maps switch through their own backdrops and release real local materials (2122.087833ms)
+✔ map changes replace one owned scene root, dispose old geometry and retain shared lights/materials (1353.267125ms)
+✔ selection takes effect at the next new match while the current round keeps its map (843.554083ms)
+✔ both menu settings expose saved map selection and boot reads settings before building world (1.47425ms)
+ℹ tests 101
+ℹ suites 0
+ℹ pass 99
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 19557.992833
+
+✖ failing tests:
+
+test at fireline/tools/gameplay.test.cjs:427:1
+✖ death recap captures applied health and armor damage with stable attacker identity (23.029583ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(run('MATCH.deathRecap'))
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/gameplay.test.cjs:430:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at fireline/tools/gameplay.test.cjs:437:1
+✖ death recap distinguishes explosions and resets between rounds without changing damage (13.832458ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(run('MATCH.deathRecap'))
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/gameplay.test.cjs:439:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

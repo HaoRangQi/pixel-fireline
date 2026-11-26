@@ -1,0 +1,123 @@
+{
+  "selectionMethod": "DOM select change events through production UI handlers; start button clicked with native CDP mouse. Earlier native select key attempts left values unchanged and are not counted as acceptance.",
+  "selection": {
+    "weather": "rain",
+    "time": "night",
+    "map": "saltcity"
+  },
+  "bomb": {
+    "url": "http://127.0.0.1:8194/",
+    "qaExport": "undefined",
+    "phase": "buy",
+    "rules": {
+      "sens": 1,
+      "volume": 0.8,
+      "quality": 1,
+      "difficulty": "veteran",
+      "crosshair": "#a8ff8a",
+      "defSize": 6,
+      "atkSize": 6,
+      "respawnMode": "all",
+      "debugMode": false,
+      "mode": "bomb",
+      "weather": "rain",
+      "timeOfDay": "night",
+      "botTactics": "balanced",
+      "crosshairSize": 1,
+      "crosshairThickness": 2,
+      "crosshairGap": 6,
+      "crosshairOutline": true,
+      "crosshairGlow": true,
+      "crosshairDot": true,
+      "crosshairDynamic": false,
+      "mapId": "saltcity",
+      "uiScale": 1,
+      "showHints": true
+    },
+    "tag": "夜战 · 雨天 · F 手电开",
+    "menuOpen": false,
+    "scan": {
+      "mapId": "saltcity",
+      "mapRoots": 1,
+      "mapObjects": 57,
+      "lamps": 6,
+      "navOrphans": [],
+      "nodes": 202,
+      "edges": 2473,
+      "colliders": 73,
+      "meshes": 31,
+      "chunks": 49,
+      "calls": 72,
+      "tris": 51072
+    }
+  },
+  "nativeFlashlightKeyResult": "夜战 · 雨天 · F 手电关",
+  "errors": [],
+  "shots": [
+    "browser/production-menu.png",
+    "browser/production-menu-environment.png",
+    "browser/production-rain-night.png"
+  ],
+  "nextMatchSnapshot": {
+    "rules": {
+      "weather": "rain",
+      "time": "night",
+      "mode": "bomb"
+    },
+    "settings": {
+      "weather": "fog",
+      "time": "day",
+      "mode": "sniper"
+    },
+    "menuSync": {
+      "weather": "fog",
+      "time": "day",
+      "mode": "sniper"
+    }
+  },
+  "sniperSameMapRestart": {
+    "url": "http://127.0.0.1:8194/",
+    "phase": "live",
+    "rules": {
+      "sens": 1,
+      "volume": 0.8,
+      "quality": 1,
+      "difficulty": "veteran",
+      "crosshair": "#a8ff8a",
+      "defSize": 6,
+      "atkSize": 6,
+      "respawnMode": "all",
+      "debugMode": false,
+      "mode": "sniper",
+      "weather": "fog",
+      "timeOfDay": "day",
+      "botTactics": "balanced",
+      "crosshairSize": 1,
+      "crosshairThickness": 2,
+      "crosshairGap": 6,
+      "crosshairOutline": true,
+      "crosshairGlow": true,
+      "crosshairDot": true,
+      "crosshairDynamic": false,
+      "mapId": "saltcity",
+      "uiScale": 1,
+      "showHints": true
+    },
+    "tag": "日间 · 薄雾",
+    "weapon": "scout",
+    "scan": {
+      "mapId": "saltcity",
+      "mapRoots": 1,
+      "mapObjects": 57,
+      "lamps": 6,
+      "navOrphans": [],
+      "nodes": 202,
+      "edges": 2473,
+      "colliders": 73,
+      "meshes": 31,
+      "chunks": 49,
+      "calls": 122,
+      "tris": 92908
+    }
+  }
+}

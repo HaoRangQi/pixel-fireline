@@ -1,0 +1,379 @@
+{
+  "map": "snowline",
+  "frames": 300,
+  "mean": 16.66566666666651,
+  "p95": 16.79999999993015,
+  "internal": [
+    1440,
+    900
+  ],
+  "scan": {
+    "mapId": "snowline",
+    "mapRoots": 1,
+    "mapObjects": 57,
+    "lamps": 6,
+    "navOrphans": [],
+    "nodes": 202,
+    "edges": 2198,
+    "colliders": 114,
+    "meshes": 30,
+    "chunks": 49,
+    "calls": 71,
+    "tris": 54569
+  },
+  "state": {
+    "map": {
+      "id": "snowline",
+      "name": "雪线 · 山顶雷达站",
+      "sites": {
+        "A": {
+          "x": -16,
+          "z": 8,
+          "r": 3.1,
+          "label": "A"
+        },
+        "B": {
+          "x": 16,
+          "z": 8,
+          "r": 3.1,
+          "label": "B"
+        }
+      }
+    },
+    "settings": {
+      "sens": 1,
+      "volume": 0.8,
+      "quality": 1,
+      "difficulty": "elite",
+      "crosshair": "#e8dfc4",
+      "defSize": 12,
+      "atkSize": 12,
+      "respawnMode": "all",
+      "debugMode": true,
+      "mapId": "snowline",
+      "uiScale": 1,
+      "showHints": true
+    },
+    "rules": {
+      "sens": 1,
+      "volume": 0.8,
+      "quality": 1,
+      "difficulty": "elite",
+      "crosshair": "#e8dfc4",
+      "defSize": 12,
+      "atkSize": 12,
+      "respawnMode": "all",
+      "debugMode": true,
+      "mapId": "snowline",
+      "uiScale": 1,
+      "showHints": true
+    },
+    "debug": {
+      "god": true,
+      "infiniteAmmo": false,
+      "freezeBots": false,
+      "freezeTimer": true
+    },
+    "debugOpen": false,
+    "ui": {
+      "settingsOpen": false,
+      "helpOpen": false,
+      "lockFailed": false,
+      "menuOpen": false,
+      "paused": false,
+      "shopOpen": false,
+      "scoreOpen": false,
+      "debugOpen": false
+    },
+    "phase": "live",
+    "round": 1,
+    "def": 0,
+    "atk": 0,
+    "timer": 100,
+    "buy": 0,
+    "player": {
+      "x": 0,
+      "y": 0,
+      "z": 22,
+      "hp": 100,
+      "armor": 0,
+      "alive": true,
+      "respawnT": 0,
+      "cur": "bren3",
+      "mag": 30,
+      "res": 90,
+      "scoped": false,
+      "ads": 0,
+      "cash": 1200,
+      "kills": 0,
+      "deaths": 0,
+      "defuse": 0,
+      "yaw": 0,
+      "pitch": 0
+    },
+    "bomb": {
+      "state": "carried",
+      "x": 0,
+      "z": 0,
+      "timer": 0
+    },
+    "bots": [
+      {
+        "name": "阿岚",
+        "team": "def",
+        "alive": true,
+        "hp": 62,
+        "respawnT": 0,
+        "x": -12.5,
+        "z": 11.4,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "老徐",
+        "team": "def",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": 3.7,
+        "z": 9.8,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "小满",
+        "team": "def",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": -5.5,
+        "z": 2,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "阿岚·2",
+        "team": "def",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": -15.4,
+        "z": 15.9,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "老徐·2",
+        "team": "def",
+        "alive": true,
+        "hp": 55,
+        "respawnT": 0,
+        "x": 12.8,
+        "z": 9.2,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "小满·2",
+        "team": "def",
+        "alive": false,
+        "hp": -12,
+        "respawnT": 2.42,
+        "x": 6.8,
+        "z": 11.2,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "阿岚·3",
+        "team": "def",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": -7.9,
+        "z": -1,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "老徐·3",
+        "team": "def",
+        "alive": true,
+        "hp": 89,
+        "respawnT": 0,
+        "x": 2.3,
+        "z": 9.9,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "小满·3",
+        "team": "def",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": -1.7,
+        "z": 8.9,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "阿岚·4",
+        "team": "def",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": -7.4,
+        "z": 4,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "老徐·4",
+        "team": "def",
+        "alive": true,
+        "hp": 68,
+        "respawnT": 0,
+        "x": 14.3,
+        "z": 3.6,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "黑鲨",
+        "team": "atk",
+        "alive": true,
+        "hp": 28,
+        "respawnT": 0,
+        "x": -23.2,
+        "z": -11.8,
+        "carrier": true,
+        "role": "carrier"
+      },
+      {
+        "name": "灰鸦",
+        "team": "atk",
+        "alive": true,
+        "hp": 78,
+        "respawnT": 0,
+        "x": 11.3,
+        "z": -19.4,
+        "carrier": false,
+        "role": "site"
+      },
+      {
+        "name": "铁锤",
+        "team": "atk",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": 18.2,
+        "z": -14.8,
+        "carrier": false,
+        "role": "flank"
+      },
+      {
+        "name": "夜蜂",
+        "team": "atk",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": -11.9,
+        "z": -13.9,
+        "carrier": false,
+        "role": "flank"
+      },
+      {
+        "name": "黑鲨·2",
+        "team": "atk",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": 9.9,
+        "z": -21,
+        "carrier": false,
+        "role": "site"
+      },
+      {
+        "name": "灰鸦·2",
+        "team": "atk",
+        "alive": true,
+        "hp": 89,
+        "respawnT": 0,
+        "x": 12.5,
+        "z": -15.6,
+        "carrier": false,
+        "role": "flank"
+      },
+      {
+        "name": "铁锤·2",
+        "team": "atk",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": -12.1,
+        "z": -10.5,
+        "carrier": false,
+        "role": "flank"
+      },
+      {
+        "name": "夜蜂·2",
+        "team": "atk",
+        "alive": true,
+        "hp": 78,
+        "respawnT": 0,
+        "x": 8.8,
+        "z": -16.6,
+        "carrier": false,
+        "role": "site"
+      },
+      {
+        "name": "黑鲨·3",
+        "team": "atk",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": 16.5,
+        "z": -16.3,
+        "carrier": false,
+        "role": "flank"
+      },
+      {
+        "name": "灰鸦·3",
+        "team": "atk",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": -15.5,
+        "z": -17,
+        "carrier": false,
+        "role": "flank"
+      },
+      {
+        "name": "铁锤·3",
+        "team": "atk",
+        "alive": true,
+        "hp": 78,
+        "respawnT": 0,
+        "x": 9.6,
+        "z": -19.9,
+        "carrier": false,
+        "role": "site"
+      },
+      {
+        "name": "夜蜂·3",
+        "team": "atk",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": 17.9,
+        "z": -14.2,
+        "carrier": false,
+        "role": "flank"
+      }
+    ],
+    "navOrphans": [],
+    "colliders": 114,
+    "feed": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "baselineRefs": [
+    "DESIGN.md",
+    "docs/aegis/plans/2026-11-26-weather-night.md"
+  ],
+  "impactStatement": "docs/aegis/work/2026-11-26-weather-night/impact-statement-draft.json",
+  "compatPlan": "本轮只同步既有实现文档和构建，不新增行为/API或并行状态；8194复用原服务",
+  "retirementPlan": "旧生产页已替换，本机恢复副本保留；本次QA与Chrome已清理，正式8194服务沿用",
+  "evidenceBundle": [
+    "docs/aegis/work/2026-11-26-weather-night/evidence-bundle-draft-final-delivery.json"
+  ]
+}

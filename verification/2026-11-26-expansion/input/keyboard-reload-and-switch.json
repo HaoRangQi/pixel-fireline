@@ -1,0 +1,107 @@
+{
+  "method": "Real CDP keys/buttons. Starting ammunition explicitly staged; no pointer lock override.",
+  "before": {
+    "x": 0,
+    "y": 0,
+    "z": 25,
+    "hp": 100,
+    "armor": 0,
+    "alive": true,
+    "respawnT": 0,
+    "cur": "pistol",
+    "mag": 12,
+    "res": 48,
+    "scoped": false,
+    "ads": 0,
+    "cash": 1200,
+    "kills": 0,
+    "deaths": 0,
+    "defuse": 0,
+    "yaw": 0,
+    "pitch": 0
+  },
+  "result": [
+    {},
+    {
+      "waited": 650
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+      "player": {
+        "x": 0,
+        "y": 0,
+        "z": 22.48,
+        "hp": 100,
+        "armor": 0,
+        "alive": true,
+        "respawnT": 0,
+        "cur": "beretta1301",
+        "mag": 2,
+        "res": 4,
+        "scoped": false,
+        "ads": 0,
+        "cash": 1200,
+        "kills": 0,
+        "deaths": 0,
+        "defuse": 0,
+        "yaw": 0,
+        "pitch": 0
+      }
+    },
+    {},
+    {
+      "waited": 1200
+    },
+    {
+      "player": {
+        "x": 0,
+        "y": 0,
+        "z": 22.34,
+        "hp": 100,
+        "armor": 0,
+        "alive": true,
+        "respawnT": 0,
+        "cur": "beretta1301",
+        "mag": 3,
+        "res": 3,
+        "scoped": false,
+        "ads": 0,
+        "cash": 1200,
+        "kills": 0,
+        "deaths": 0,
+        "defuse": 0,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "phase": "insert"
+    },
+    {},
+    {
+      "player": {
+        "x": 0,
+        "y": 0,
+        "z": 22.34,
+        "hp": 100,
+        "armor": 0,
+        "alive": true,
+        "respawnT": 0,
+        "cur": "pistol",
+        "mag": 12,
+        "res": 48,
+        "scoped": false,
+        "ads": 0,
+        "cash": 1200,
+        "kills": 0,
+        "deaths": 0,
+        "defuse": 0,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "phase": null,
+      "committed": 3
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "artifactKey": "final-delivery",
+  "type": "build-and-live-preview",
+  "source": "verification/2026-11-26-environment/REPORT.md",
+  "summary": "当前源码对应335/335通过；2498186字节正式build与源码和8194实体一致；内嵌许可1/1、脚本语法和实际雨夜爆破/F手电/同图薄雾狙击/快照验证通过；文档和COMMIT_PREP齐全，QA关闭。",
+  "verifier": "root：直接读取完整已有输出、字节比较、真实生产页面与新构建检查"
+}

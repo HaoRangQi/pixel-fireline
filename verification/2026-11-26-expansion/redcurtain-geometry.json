@@ -1,0 +1,315 @@
+{
+  "map": "redcurtain",
+  "colliders": 63,
+  "navNodes": 203,
+  "navEdges": 2234,
+  "orphans": 0,
+  "portals": [
+    {
+      "id": "auditorium-north",
+      "width": 4,
+      "from": [
+        -7,
+        -13.09
+      ],
+      "to": [
+        -7,
+        -10.91
+      ]
+    },
+    {
+      "id": "auditorium-south",
+      "width": 4,
+      "from": [
+        -9,
+        16.91
+      ],
+      "to": [
+        -9,
+        19.09
+      ]
+    },
+    {
+      "id": "auditorium-west",
+      "width": 3.6,
+      "from": [
+        -19.09,
+        -3
+      ],
+      "to": [
+        -16.91,
+        -3
+      ]
+    },
+    {
+      "id": "auditorium-west",
+      "width": 3.6,
+      "from": [
+        -19.09,
+        12
+      ],
+      "to": [
+        -16.91,
+        12
+      ]
+    },
+    {
+      "id": "auditorium-east",
+      "width": 3.6,
+      "from": [
+        2.91,
+        -5
+      ],
+      "to": [
+        5.09,
+        -5
+      ]
+    },
+    {
+      "id": "auditorium-east",
+      "width": 3.6,
+      "from": [
+        2.91,
+        9
+      ],
+      "to": [
+        5.09,
+        9
+      ]
+    },
+    {
+      "id": "backstage-north",
+      "width": 4,
+      "from": [
+        17,
+        -5.09
+      ],
+      "to": [
+        17,
+        -2.91
+      ]
+    },
+    {
+      "id": "backstage-south",
+      "width": 4,
+      "from": [
+        17,
+        13.91
+      ],
+      "to": [
+        17,
+        16.09
+      ]
+    },
+    {
+      "id": "backstage-west",
+      "width": 3.6,
+      "from": [
+        9.91,
+        5
+      ],
+      "to": [
+        12.09,
+        5
+      ]
+    },
+    {
+      "id": "rehearsal-north",
+      "width": 3.6,
+      "from": [
+        17,
+        -18.09
+      ],
+      "to": [
+        17,
+        -15.91
+      ]
+    },
+    {
+      "id": "rehearsal-south",
+      "width": 3.6,
+      "from": [
+        17,
+        -11.09
+      ],
+      "to": [
+        17,
+        -8.91
+      ]
+    },
+    {
+      "id": "proscenium",
+      "width": 18,
+      "from": [
+        -7,
+        3.1500000000000004
+      ],
+      "to": [
+        -7,
+        5.65
+      ]
+    }
+  ],
+  "meshes": 51,
+  "triangles": 23956,
+  "assets": [
+    {
+      "id": "layered-curtain",
+      "x": -16.9,
+      "z": 3.94,
+      "triangles": 232
+    },
+    {
+      "id": "layered-curtain",
+      "x": 2.9,
+      "z": 3.94,
+      "triangles": 232
+    },
+    {
+      "id": "layered-curtain",
+      "x": -14.4,
+      "z": 17.62,
+      "triangles": 584
+    },
+    {
+      "id": "layered-curtain",
+      "x": -1.6,
+      "z": 17.62,
+      "triangles": 760
+    },
+    {
+      "id": "seat-row",
+      "x": -14,
+      "z": -8,
+      "triangles": 528
+    },
+    {
+      "id": "seat-row",
+      "x": -14,
+      "z": -4,
+      "triangles": 528
+    },
+    {
+      "id": "seat-row",
+      "x": -14,
+      "z": 0,
+      "triangles": 528
+    },
+    {
+      "id": "seat-row",
+      "x": -1,
+      "z": -8,
+      "triangles": 528
+    },
+    {
+      "id": "seat-row",
+      "x": -1,
+      "z": -4,
+      "triangles": 528
+    },
+    {
+      "id": "seat-row",
+      "x": -1,
+      "z": 0,
+      "triangles": 528
+    },
+    {
+      "id": "lighting-truss",
+      "x": -7,
+      "z": 3.8,
+      "triangles": 2468
+    },
+    {
+      "id": "lighting-truss",
+      "x": -7,
+      "z": 13.7,
+      "triangles": 2288
+    },
+    {
+      "id": "stage-console",
+      "x": -14,
+      "z": 13.5,
+      "triangles": 920
+    },
+    {
+      "id": "audio-console",
+      "x": 1,
+      "z": -8,
+      "triangles": 920
+    },
+    {
+      "id": "scenery-case",
+      "x": 14,
+      "z": 11.5,
+      "triangles": 460
+    },
+    {
+      "id": "scenery-case",
+      "x": 21,
+      "z": 0,
+      "triangles": 460
+    },
+    {
+      "id": "scenery-case",
+      "x": 22,
+      "z": 10.8,
+      "triangles": 460
+    },
+    {
+      "id": "scenery-case",
+      "x": -22,
+      "z": 17,
+      "triangles": 460
+    },
+    {
+      "id": "backstage-power",
+      "x": 22,
+      "z": 5,
+      "triangles": 288
+    },
+    {
+      "id": "dressing-table",
+      "x": 13.2,
+      "z": 1,
+      "triangles": 612
+    }
+  ],
+  "routes": [
+    {
+      "site": "A",
+      "lane": -1,
+      "elapsed": 15.95,
+      "state": "planted"
+    },
+    {
+      "site": "A",
+      "lane": 0,
+      "elapsed": 12.5,
+      "state": "planted"
+    },
+    {
+      "site": "A",
+      "lane": 1,
+      "elapsed": 21.65,
+      "state": "planted"
+    },
+    {
+      "site": "B",
+      "lane": -1,
+      "elapsed": 22.35,
+      "state": "planted"
+    },
+    {
+      "site": "B",
+      "lane": 0,
+      "elapsed": 16.65,
+      "state": "planted"
+    },
+    {
+      "site": "B",
+      "lane": 1,
+      "elapsed": 15.6,
+      "state": "planted"
+    }
+  ]
+}

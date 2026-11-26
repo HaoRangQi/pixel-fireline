@@ -1,0 +1,18 @@
+✔ market arcades retain a 2.4m clear walking strip between shop walls and columns (2172.359834ms)
+✔ hydrodam west playable edge exposes the spillway below its guardrail (946.926208ms)
+✔ hydrodam: real geometry has safe 12-player spawns, connected navigation and reachable tactical points (1425.474708ms)
+✔ hydrodam: a C4 carrier can traverse all three lanes and plant at either actual site (834.769917ms)
+✔ hydrodam: dropped-C4 pickup retires entry routing (alive retriever) (611.978125ms)
+✔ hydrodam: dropped-C4 pickup retires entry routing (after respawn) (1467.364709ms)
+✔ hydrodam: a defender can retake both planted sites from the opposite room (2181.34025ms)
+✔ hydrodam: scene meshes are finite, nondegenerate and use explicit material layers (2511.54975ms)
+✔ hydrodam: room entrances are wide real openings, cover blocks shots and spawns cannot shoot each other (1389.814458ms)
+✔ all eight maps switch through their own backdrops and release real local materials (16743.658666ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 31351.59125

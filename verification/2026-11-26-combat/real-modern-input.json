@@ -1,0 +1,33 @@
+{
+  "shellLoaded": {
+    "phase": "insert",
+    "mag": 3,
+    "res": 31
+  },
+  "shellInterrupted": {
+    "phase": null,
+    "mag": 2,
+    "res": 31
+  },
+  "beltCancelled": {
+    "cur": "pistol",
+    "reload": 0,
+    "parts": [
+      0,
+      0,
+      0,
+      "XYZ"
+    ]
+  },
+  "bolt": {
+    "cur": "mrad",
+    "mag": 9,
+    "fireCd": 1.0334000000000234,
+    "ads": 0.9602871314906456
+  },
+  "boltSettled": {
+    "fireCd": 0,
+    "pitch": 0.018893176293530118,
+    "locked": true
+  }
+}

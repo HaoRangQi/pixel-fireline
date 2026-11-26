@@ -1,0 +1,118 @@
+✔ harbor: an existing clear navigation edge cannot alternate direct and repath forever (717.137958ms)
+✔ movement does not penetrate a narrow collider between two clear endpoints (480.929708ms)
+✖ independent tactics change lane assignments while preserving the selected gun difficulty (501.845916ms)
+✔ attackers keep advancing the objective during a prolonged distant side duel (465.2795ms)
+✖ teammates stopping around one site reserve different positions instead of one pile (465.435667ms)
+✖ snipers search without C4 and respawn with their own weapon capacity (473.402ms)
+✖ sniper fire is a single shot followed by a real relocation before the next shot (476.218042ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 3
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3791.137334
+
+✖ failing tests:
+
+test at fireline/tools/ai-tactics.test.cjs:26:1
+✖ independent tactics change lane assignments while preserving the selected gun difficulty (501.845916ms)
+  AssertionError [ERR_ASSERTION]: Expected "actual" not to be strictly deep-equal to:
+  
+  [
+    -1,
+    0,
+    1,
+    -1,
+    0,
+    1,
+    -1,
+    0,
+    1,
+    -1,
+    0,
+    1
+  ]
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:35:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [
+      -1,  0, 1, -1,  0,
+       1, -1, 0,  1, -1,
+       0,  1
+    ],
+    expected: [
+      -1,  0, 1, -1,  0,
+       1, -1, 0,  1, -1,
+       0,  1
+    ],
+    operator: 'notDeepStrictEqual',
+    diff: 'simple'
+  }
+
+test at fireline/tools/ai-tactics.test.cjs:55:1
+✖ teammates stopping around one site reserve different positions instead of one pile (465.435667ms)
+  AssertionError [ERR_ASSERTION]: {"min":0.29014806563444756,"positions":[[-1.8321813995371234,0.6969434122807294],[-0.13004026524765888,-4.9127140585449744],[-1.601169911341318,0.521388314624834],[2.107053238729395,-3.569290064150522],[-2.0370114642488306,-0.9859164516507795],[-1.9228468475030145,-1.700348905214688]]}
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:66:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at fireline/tools/ai-tactics.test.cjs:69:1
+✖ snipers search without C4 and respawn with their own weapon capacity (473.402ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'undefined'
+  - 'function'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:71:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'undefined',
+    expected: 'function',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at fireline/tools/ai-tactics.test.cjs:83:1
+✖ sniper fire is a single shot followed by a real relocation before the next shot (476.218042ms)
+  AssertionError [ERR_ASSERTION]: {"spent":1,"cooldown":0.18,"remainingAmmo":29,"distance":1.9600000000000004}
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/ai-tactics.test.cjs:95:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

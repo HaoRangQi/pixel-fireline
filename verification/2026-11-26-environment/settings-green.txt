@@ -1,0 +1,12 @@
+✔ weather rules normalize old saves and apply on every new match including the same map (34.773042ms)
+✔ darkness and fog shorten bot discovery range without bypassing walls or changing close sight (14.876917ms)
+✔ weather and time selectors persist for the next match without changing current combat (31.594583ms)
+✔ night flashlight key updates visible state and is suppressed by overlays (7.431042ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 124.083167

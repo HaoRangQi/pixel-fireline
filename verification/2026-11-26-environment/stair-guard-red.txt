@@ -1,0 +1,30 @@
+✖ stair side guards block sideways steps between the visible rail posts (2816.944375ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2924.104709
+
+✖ failing tests:
+
+test at tools/vertical-routes.test.cjs:41:1
+✖ stair side guards block sideways steps between the visible rail posts (2816.944375ms)
+  AssertionError [ERR_ASSERTION]: a circle touching the tread cannot climb through its side guard
+  
+  1.5 !== null
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/vertical-routes.test.cjs:44:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 1.5,
+    expected: null,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

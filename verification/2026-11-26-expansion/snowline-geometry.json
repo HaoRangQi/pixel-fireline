@@ -1,0 +1,291 @@
+{
+  "map": "snowline",
+  "colliders": 114,
+  "navNodes": 202,
+  "navEdges": 2198,
+  "orphans": 0,
+  "portals": [
+    {
+      "id": "west-service-north",
+      "width": 3,
+      "from": [
+        -13,
+        -16.09
+      ],
+      "to": [
+        -13,
+        -13.91
+      ]
+    },
+    {
+      "id": "west-service-south",
+      "width": 3,
+      "from": [
+        -13,
+        -7.09
+      ],
+      "to": [
+        -13,
+        -4.91
+      ]
+    },
+    {
+      "id": "east-service-north",
+      "width": 3,
+      "from": [
+        13,
+        -16.09
+      ],
+      "to": [
+        13,
+        -13.91
+      ]
+    },
+    {
+      "id": "east-service-south",
+      "width": 3,
+      "from": [
+        13,
+        -7.09
+      ],
+      "to": [
+        13,
+        -4.91
+      ]
+    },
+    {
+      "id": "generator-north",
+      "width": 4,
+      "from": [
+        -16,
+        0.9099999999999999
+      ],
+      "to": [
+        -16,
+        3.09
+      ]
+    },
+    {
+      "id": "generator-south",
+      "width": 4,
+      "from": [
+        -16,
+        13.91
+      ],
+      "to": [
+        -16,
+        16.09
+      ]
+    },
+    {
+      "id": "generator-east",
+      "width": 4,
+      "from": [
+        -11.09,
+        8
+      ],
+      "to": [
+        -8.91,
+        8
+      ]
+    },
+    {
+      "id": "data-north",
+      "width": 4,
+      "from": [
+        16,
+        0.9099999999999999
+      ],
+      "to": [
+        16,
+        3.09
+      ]
+    },
+    {
+      "id": "data-south",
+      "width": 4,
+      "from": [
+        16,
+        13.91
+      ],
+      "to": [
+        16,
+        16.09
+      ]
+    },
+    {
+      "id": "data-west",
+      "width": 4,
+      "from": [
+        8.91,
+        8
+      ],
+      "to": [
+        11.09,
+        8
+      ]
+    }
+  ],
+  "meshes": 51,
+  "triangles": 21361,
+  "assets": [
+    {
+      "id": "radar-dome",
+      "x": 0,
+      "z": -1,
+      "triangles": 4764
+    },
+    {
+      "id": "communication-tower",
+      "x": -23,
+      "z": -21,
+      "triangles": 2864
+    },
+    {
+      "id": "generator",
+      "x": -20,
+      "z": 10,
+      "triangles": 1780
+    },
+    {
+      "id": "data-rack",
+      "x": 20.8,
+      "z": 6,
+      "triangles": 288
+    },
+    {
+      "id": "data-rack",
+      "x": 20.8,
+      "z": 9,
+      "triangles": 288
+    },
+    {
+      "id": "data-rack",
+      "x": 20.8,
+      "z": 12,
+      "triangles": 288
+    },
+    {
+      "id": "battery-cabinet",
+      "x": -14,
+      "z": -10,
+      "triangles": 288
+    },
+    {
+      "id": "battery-cabinet",
+      "x": 14,
+      "z": -10,
+      "triangles": 288
+    },
+    {
+      "id": "snow-baffle",
+      "x": -24,
+      "z": -8,
+      "triangles": 156
+    },
+    {
+      "id": "snow-baffle",
+      "x": 24,
+      "z": -10,
+      "triangles": 156
+    },
+    {
+      "id": "snow-baffle",
+      "x": -10.8,
+      "z": -0.6,
+      "triangles": 132
+    },
+    {
+      "id": "snow-baffle",
+      "x": 10.8,
+      "z": -0.6,
+      "triangles": 132
+    },
+    {
+      "id": "snow-baffle",
+      "x": 0,
+      "z": 15.8,
+      "triangles": 156
+    },
+    {
+      "id": "snow-maintenance",
+      "x": -21,
+      "z": 13.7,
+      "triangles": 444
+    },
+    {
+      "id": "snow-rocks",
+      "x": -25,
+      "z": 20,
+      "triangles": 230
+    },
+    {
+      "id": "snow-rocks",
+      "x": 25,
+      "z": 20,
+      "triangles": 230
+    },
+    {
+      "id": "snow-rocks",
+      "x": -25,
+      "z": 0,
+      "triangles": 230
+    },
+    {
+      "id": "snow-rocks",
+      "x": 25,
+      "z": 0,
+      "triangles": 230
+    },
+    {
+      "id": "snow-rocks",
+      "x": -19,
+      "z": -17,
+      "triangles": 230
+    },
+    {
+      "id": "snow-rocks",
+      "x": 19,
+      "z": -17,
+      "triangles": 230
+    }
+  ],
+  "routes": [
+    {
+      "site": "A",
+      "lane": -1,
+      "elapsed": 13.2,
+      "state": "planted"
+    },
+    {
+      "site": "A",
+      "lane": 0,
+      "elapsed": 18.45,
+      "state": "planted"
+    },
+    {
+      "site": "A",
+      "lane": 1,
+      "elapsed": 22.25,
+      "state": "planted"
+    },
+    {
+      "site": "B",
+      "lane": -1,
+      "elapsed": 19.85,
+      "state": "planted"
+    },
+    {
+      "site": "B",
+      "lane": 0,
+      "elapsed": 18.05,
+      "state": "planted"
+    },
+    {
+      "site": "B",
+      "lane": 1,
+      "elapsed": 15.6,
+      "state": "planted"
+    }
+  ]
+}

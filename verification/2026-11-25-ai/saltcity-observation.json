@@ -1,0 +1,3575 @@
+[
+  {
+    "t": 62.163500000001605,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": true,
+        "x": -9.338477631085016,
+        "z": 22.66152236891498,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": true,
+        "x": -2.2801299429355018,
+        "z": 23.14642069691187,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": true,
+        "x": -1.6994108971003146,
+        "z": 21.907658337695903,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -0.7892248597976556,
+        "z": 23.267340460108965,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": true,
+        "x": 6.490832648452995,
+        "z": 22.827700575299495,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": true,
+        "x": 6.815894744940516,
+        "z": 21.991614064781857,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -8.621784292990402,
+        "z": 19.154451023747324,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": true,
+        "x": 7.216591664394315,
+        "z": -25.837915516771233,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": 8.374371934911998,
+        "z": -25.534222869618763,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 12.383473682393257,
+        "z": -25.098572105618917,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": true,
+        "x": 11.544057266583534,
+        "z": -25.878880833697195,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": 6.5,
+        "z": -26,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 5.134072974936093,
+        "z": -25.949722634398963,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": true,
+        "x": 3.5,
+        "z": -26,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": 9.5,
+        "z": -24.5,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "carried",
+      "x": 0,
+      "z": 0,
+      "timer": 0
+    }
+  },
+  {
+    "t": 63.14670000000168,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": true,
+        "x": -12.11938718013547,
+        "z": 19.880612819864517,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": true,
+        "x": 0.8079742677208495,
+        "z": 20.91909673642648,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": true,
+        "x": -2.001042887914207,
+        "z": 17.98644245711526,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -3.951530380594732,
+        "z": 21.619757696840168,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": true,
+        "x": 9.502196740697595,
+        "z": 20.298154737814023,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": true,
+        "x": 5.7811066114413,
+        "z": 18.197390908618054,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -10.318612472787576,
+        "z": 15.606537556898665,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": true,
+        "x": 3.874304292644763,
+        "z": -25.155928294215542,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": 4.7763433994321565,
+        "z": -23.740450922231428,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 16.021971299182166,
+        "z": -22.945599808950583,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": true,
+        "x": 7.383634151538468,
+        "z": -25.127326363682684,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": 3.246399163008193,
+        "z": -24.502454972249538,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 8.325051353819566,
+        "z": -24.411758910441108,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": true,
+        "x": 0.2982349678826036,
+        "z": -25.21589427784881,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": 6.967762048941426,
+        "z": -23.71413304967146,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "carried",
+      "x": 0,
+      "z": 0,
+      "timer": 0
+    }
+  },
+  {
+    "t": 64.14680000000173,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": true,
+        "x": -14.948097147594138,
+        "z": 17.05190285240586,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": true,
+        "x": 4.25778030374876,
+        "z": 18.8937477606237,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": true,
+        "x": -2.307859562052714,
+        "z": 13.997825693314741,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -7.46798332139344,
+        "z": 19.71246671873849,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": true,
+        "x": 12.565322481801935,
+        "z": 17.725129115286375,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": true,
+        "x": 4.728531741310543,
+        "z": 14.337949718138617,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -12.044607044202513,
+        "z": 11.997639816667432,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": true,
+        "x": -0.042831366449830044,
+        "z": -24.34398717058062,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": 0.7598529882515124,
+        "z": -22.20373267811707,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 19.723010219595725,
+        "z": -20.755620563732936,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": true,
+        "x": 3.151698474812928,
+        "z": -24.36285359571936,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": -0.5280786835028974,
+        "z": -22.44162621393485,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 12.386487276735366,
+        "z": -22.99809826200059,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": true,
+        "x": -3.878761129978872,
+        "z": -24.19295645796438,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": 2.8605755830742727,
+        "z": -22.43948897405752,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "carried",
+      "x": 0,
+      "z": 0,
+      "timer": 0
+    }
+  },
+  {
+    "t": 65.04670000000185,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": true,
+        "x": -16.91537317962802,
+        "z": 14.062727396502908,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": true,
+        "x": 7.361950338566778,
+        "z": 17.071318460228827,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": true,
+        "x": -1.99181119897215,
+        "z": 10.963456374247261,
+        "target": "bot13",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -10.632122908859442,
+        "z": 17.99626718749792,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": true,
+        "x": 14.80367625977043,
+        "z": 15.44099298407571,
+        "target": null,
+        "memory": 5.883400000000007,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": true,
+        "x": 3.781414327421274,
+        "z": 10.86518586721132,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -12.332128987605904,
+        "z": 11.396457571369446,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": true,
+        "x": -3.567509278277858,
+        "z": -23.613394412697343,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": -2.8542253249386116,
+        "z": -20.82097820568582,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 20.374095912383144,
+        "z": -17.4673748179404,
+        "target": null,
+        "memory": 5.86670000000001,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": true,
+        "x": -0.6562396468602046,
+        "z": -23.674973339854787,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": -3.729931829861732,
+        "z": -20.55887313513611,
+        "target": "bot2",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 16.041008011693766,
+        "z": -21.72607224707047,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": true,
+        "x": -7.637264068150572,
+        "z": -23.27250675882031,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": -0.8351119488063622,
+        "z": -21.292551464163537,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "carried",
+      "x": 0,
+      "z": 0,
+      "timer": 0
+    }
+  },
+  {
+    "t": 66.01330000000208,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": true,
+        "x": -18.851046105486024,
+        "z": 10.715755737808944,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": true,
+        "x": 10.696199428082423,
+        "z": 15.113811890874791,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": true,
+        "x": -3.2123255022172343,
+        "z": 9.012507766347495,
+        "target": "bot11",
+        "memory": 6,
+        "cover": null,
+        "ammo": 29,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -14.030786455080891,
+        "z": 16.152864068376722,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": true,
+        "x": 15.969939746078637,
+        "z": 12.590381687467337,
+        "target": null,
+        "memory": 5.949999999999999,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": true,
+        "x": 2.148412703316583,
+        "z": 8.440192060135427,
+        "target": "bot7",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -12.332128987605904,
+        "z": 11.396457571369446,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": true,
+        "x": -7.353434013885175,
+        "z": -22.828650596973393,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": -4.32700449997108,
+        "z": -18.391835615794772,
+        "target": "bot2",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 20.07184886057615,
+        "z": -14.097803282911928,
+        "target": null,
+        "memory": 4.900099999999991,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": true,
+        "x": -4.746419653982432,
+        "z": -22.936107848890586,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": -5.219154989111213,
+        "z": -18.549888598567847,
+        "target": "bot5",
+        "memory": 6,
+        "cover": [
+          -8,
+          -20
+        ],
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 19.906951818843208,
+        "z": -20.312049914481253,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": true,
+        "x": -11.674344788271496,
+        "z": -22.28383392940296,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": -4.063971784544478,
+        "z": -19.6756684478168,
+        "target": "bot2",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "carried",
+      "x": 0,
+      "z": 0,
+      "timer": 0
+    }
+  },
+  {
+    "t": 66.91330000000228,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": true,
+        "x": -20.219594499373194,
+        "z": 8.349398990911137,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": true,
+        "x": 12.521387747881066,
+        "z": 12.93182468771113,
+        "target": "bot9",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": true,
+        "x": -0.8782299119727782,
+        "z": 7.352002390820157,
+        "target": "bot14",
+        "memory": 6,
+        "cover": [
+          4,
+          4
+        ],
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -16.60949517099107,
+        "z": 14.754196731770618,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": true,
+        "x": 16.71349990385574,
+        "z": 9.529398464421797,
+        "target": null,
+        "memory": 5.049999999999988,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": true,
+        "x": 1.127028307163903,
+        "z": 6.822123263769274,
+        "target": "bot8",
+        "memory": 6,
+        "cover": null,
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -12.332128987605904,
+        "z": 11.396457571369446,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": true,
+        "x": -10.878503600111687,
+        "z": -22.097976653096357,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": -4.168117435570693,
+        "z": -18.28896776820455,
+        "target": "bot2",
+        "memory": 6,
+        "cover": [
+          -4,
+          -20
+        ],
+        "ammo": 27,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 19.994807182192435,
+        "z": -11.292993747451321,
+        "target": "bot1",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": true,
+        "x": -8.554780926908135,
+        "z": -22.248151153393195,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": -7.524890045010035,
+        "z": -19.752247119142872,
+        "target": "bot5",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 20.358114877217236,
+        "z": -16.468438085126145,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": true,
+        "x": -15.43326538428723,
+        "z": -21.363281946705232,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": -4.69474629158565,
+        "z": -18.616171142289197,
+        "target": "bot2",
+        "memory": 6,
+        "cover": null,
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "carried",
+      "x": 0,
+      "z": 0,
+      "timer": 0
+    }
+  },
+  {
+    "t": 67.8299000000025,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": true,
+        "x": -20.997188221816945,
+        "z": 6.704185059163642,
+        "target": "bot13",
+        "memory": 6,
+        "cover": null,
+        "ammo": 29,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": true,
+        "x": 12.948428799959885,
+        "z": 9.68731370192564,
+        "target": null,
+        "memory": 5.916699999999997,
+        "cover": [
+          13,
+          9
+        ],
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": true,
+        "x": 0.4379913080144276,
+        "z": 5.831576450983946,
+        "target": "bot14",
+        "memory": 6,
+        "cover": null,
+        "ammo": 26,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -17.077043290912933,
+        "z": 12.739478701172327,
+        "target": null,
+        "memory": 5.6999999999999975,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": true,
+        "x": 17.577325153792586,
+        "z": 6.545631517120477,
+        "target": "bot9",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": true,
+        "x": -2.11738212765002,
+        "z": 5.324897932025569,
+        "target": "bot8",
+        "memory": 6,
+        "cover": [
+          -3,
+          5
+        ],
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -12.332128987605904,
+        "z": 11.396457571369446,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": true,
+        "x": -14.468591136484175,
+        "z": -21.35382583425448,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": -4.244621804874349,
+        "z": -19.03788490917281,
+        "target": "bot5",
+        "memory": 6,
+        "cover": null,
+        "ammo": 27,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 20.11180285467493,
+        "z": -10.14425851090377,
+        "target": "bot4",
+        "memory": 6,
+        "cover": null,
+        "ammo": 27,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": true,
+        "x": -12.43338530775668,
+        "z": -21.54750547884548,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": -6.714515049778397,
+        "z": -18.631804034903194,
+        "target": "bot5",
+        "memory": 6,
+        "cover": null,
+        "ammo": 27,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 19.974557693934376,
+        "z": -13.298003227284468,
+        "target": null,
+        "memory": 5.483399999999989,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": true,
+        "x": -17.765995784478964,
+        "z": -20.5443268088387,
+        "target": "bot0",
+        "memory": 6,
+        "cover": [
+          -12,
+          -20
+        ],
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": -5.659958095442179,
+        "z": -18.697631670956003,
+        "target": "bot2",
+        "memory": 6,
+        "cover": [
+          -8,
+          -20
+        ],
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "carried",
+      "x": 0,
+      "z": 0,
+      "timer": 0
+    }
+  },
+  {
+    "t": 68.7299000000027,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": true,
+        "x": -21.217198902828304,
+        "z": 5.137297655796501,
+        "target": "bot10",
+        "memory": 6,
+        "cover": null,
+        "ammo": 27,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": true,
+        "x": 12.875456763829593,
+        "z": 9.14236468549755,
+        "target": "bot9",
+        "memory": 6,
+        "cover": null,
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": true,
+        "x": 0.910380024576316,
+        "z": 4.714079158788105,
+        "target": "bot14",
+        "memory": 6,
+        "cover": null,
+        "ammo": 22,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -16.848907858288623,
+        "z": 10.503547739375195,
+        "target": "bot7",
+        "memory": 6,
+        "cover": null,
+        "ammo": 29,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": true,
+        "x": 18.64225576566503,
+        "z": 4.980700609909495,
+        "target": "bot9",
+        "memory": 6,
+        "cover": [
+          18,
+          2
+        ],
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": false,
+        "x": -2.356422986218163,
+        "z": 4.942152836696795,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 26,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -12.332128987605904,
+        "z": 11.396457571369446,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": true,
+        "x": -17.993660722710718,
+        "z": -20.623151890377468,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": -4.907954209188817,
+        "z": -17.05268561298454,
+        "target": "bot2",
+        "memory": 6,
+        "cover": null,
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 20.370153586826792,
+        "z": -8.427930912157645,
+        "target": "bot4",
+        "memory": 6,
+        "cover": [
+          20,
+          -8
+        ],
+        "ammo": 27,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": true,
+        "x": -16.24174658068236,
+        "z": -20.85954878334806,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": -6.254166088756159,
+        "z": -17.178120530773377,
+        "target": "bot2",
+        "memory": 6,
+        "cover": null,
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 20.626588437836677,
+        "z": -11.119382854803902,
+        "target": "bot4",
+        "memory": 6,
+        "cover": null,
+        "ammo": 29,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": true,
+        "x": -14.678456403505017,
+        "z": -20.196689317207206,
+        "target": null,
+        "memory": 5.68339999999999,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": -7.495331702613581,
+        "z": -19.698668784676155,
+        "target": "bot2",
+        "memory": 6,
+        "cover": null,
+        "ammo": 23,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "carried",
+      "x": 0,
+      "z": 0,
+      "timer": 0
+    }
+  },
+  {
+    "t": 69.61310000000289,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": true,
+        "x": -21.101966526971744,
+        "z": 2.7862595963695194,
+        "target": "bot13",
+        "memory": 6,
+        "cover": null,
+        "ammo": 27,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": true,
+        "x": 14.231638968874066,
+        "z": 7.411846583144897,
+        "target": "bot9",
+        "memory": 6,
+        "cover": null,
+        "ammo": 27,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": false,
+        "x": 0.9221673469223032,
+        "z": 4.6691186268527565,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 21,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -16.824943896388046,
+        "z": 7.795067304531367,
+        "target": null,
+        "memory": 5.68339999999999,
+        "cover": null,
+        "ammo": 29,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": true,
+        "x": 18.122656015180723,
+        "z": 2.5692449625262386,
+        "target": "bot9",
+        "memory": 6,
+        "cover": [
+          18,
+          2
+        ],
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": false,
+        "x": -2.356422986218163,
+        "z": 4.942152836696795,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 26,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -12.923316333954965,
+        "z": 10.445526238455857,
+        "target": "bot7",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": true,
+        "x": -20.078171643460273,
+        "z": -18.642690151345914,
+        "target": "bot0",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": -4.728806915350016,
+        "z": -14.52878324430946,
+        "target": "bot4",
+        "memory": 6,
+        "cover": null,
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 20.46123101530458,
+        "z": -8.409317378858898,
+        "target": "bot4",
+        "memory": 6,
+        "cover": null,
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": true,
+        "x": -19.85603142288045,
+        "z": -20.067824394971243,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": -5.581353717913907,
+        "z": -14.91178557633083,
+        "target": "bot4",
+        "memory": 6,
+        "cover": null,
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 21.022358519018983,
+        "z": -10.378777885038645,
+        "target": "bot4",
+        "memory": 6,
+        "cover": null,
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": true,
+        "x": -15.839727793489395,
+        "z": -18.742226719461506,
+        "target": "bot0",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": -5.913563439206692,
+        "z": -18.017032557320967,
+        "target": null,
+        "memory": 5.366799999999995,
+        "cover": null,
+        "ammo": 21,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "carried",
+      "x": 0,
+      "z": 0,
+      "timer": 0
+    }
+  },
+  {
+    "t": 70.54650000000309,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": true,
+        "x": -20.37094162963202,
+        "z": 3.56679162264834,
+        "target": "bot10",
+        "memory": 6,
+        "cover": [
+          -20,
+          4
+        ],
+        "ammo": 27,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": true,
+        "x": 15.44140448476965,
+        "z": 5.294905259444863,
+        "target": null,
+        "memory": 5.9834000000000085,
+        "cover": null,
+        "ammo": 26,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": false,
+        "x": 0.9221673469223032,
+        "z": 4.6691186268527565,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 21,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -17.02112899130401,
+        "z": 4.940997577967445,
+        "target": "bot13",
+        "memory": 6,
+        "cover": null,
+        "ammo": 29,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": false,
+        "x": 18.122656015180723,
+        "z": 2.5692449625262386,
+        "target": null,
+        "memory": 6,
+        "cover": [
+          18,
+          2
+        ],
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": false,
+        "x": -2.356422986218163,
+        "z": 4.942152836696795,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 26,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -13.366668920844877,
+        "z": 9.642232277542396,
+        "target": "bot10",
+        "memory": 6,
+        "cover": null,
+        "ammo": 26,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": true,
+        "x": -22.872267707281203,
+        "z": -19.407149689169167,
+        "target": "bot0",
+        "memory": 6,
+        "cover": [
+          -24,
+          -20
+        ],
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": -2.307113613790783,
+        "z": -12.552133257235232,
+        "target": null,
+        "memory": 5.183399999999999,
+        "cover": null,
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 19.370091476789334,
+        "z": -5.948941778340236,
+        "target": null,
+        "memory": 5.36669999999999,
+        "cover": null,
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": true,
+        "x": -20.05574547538658,
+        "z": -18.110843828369916,
+        "target": "bot6",
+        "memory": 6,
+        "cover": null,
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": -3.1201504322935043,
+        "z": -12.957850314033841,
+        "target": null,
+        "memory": 5.166699999999987,
+        "cover": null,
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 20.93796135838198,
+        "z": -7.35791455558759,
+        "target": null,
+        "memory": 5.300099999999998,
+        "cover": null,
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": true,
+        "x": -15.98711082364218,
+        "z": -18.36166942755529,
+        "target": "bot3",
+        "memory": 6,
+        "cover": null,
+        "ammo": 27,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": -4.4245270574836075,
+        "z": -15.327465529174951,
+        "target": null,
+        "memory": 4.43339999999999,
+        "cover": null,
+        "ammo": 21,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "carried",
+      "x": 0,
+      "z": 0,
+      "timer": 0
+    }
+  },
+  {
+    "t": 71.4298000000033,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": true,
+        "x": -20.124646329935445,
+        "z": 2.861817067825711,
+        "target": "bot10",
+        "memory": 6,
+        "cover": null,
+        "ammo": 23,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": true,
+        "x": 17.224143464856372,
+        "z": 3.6509738907602953,
+        "target": "bot12",
+        "memory": 6,
+        "cover": [
+          18,
+          2
+        ],
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": false,
+        "x": 0.9221673469223032,
+        "z": 4.6691186268527565,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 21,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -16.51877814962783,
+        "z": 4.246296403879271,
+        "target": "bot13",
+        "memory": 6,
+        "cover": [
+          -16,
+          4
+        ],
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": false,
+        "x": 18.122656015180723,
+        "z": 2.5692449625262386,
+        "target": null,
+        "memory": 6,
+        "cover": [
+          18,
+          2
+        ],
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": true,
+        "x": -12.542998818703476,
+        "z": 24.51443624487244,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -12.382004532515712,
+        "z": 8.380436432217937,
+        "target": "bot7",
+        "memory": 6,
+        "cover": [
+          -12,
+          8
+        ],
+        "ammo": 26,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": true,
+        "x": -22.819741635619437,
+        "z": -17.314193923887217,
+        "target": "bot0",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": 0.14551831432037313,
+        "z": -10.950631929322833,
+        "target": "bot1",
+        "memory": 6,
+        "cover": null,
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 17.81984426652402,
+        "z": -4.693275937138855,
+        "target": null,
+        "memory": 5.633399999999989,
+        "cover": null,
+        "ammo": 23,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": true,
+        "x": -17.143192228835478,
+        "z": -18.765028615891783,
+        "target": "bot0",
+        "memory": 6,
+        "cover": [
+          -12,
+          -20
+        ],
+        "ammo": 27,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": -0.8114235693893848,
+        "z": -11.11324750122474,
+        "target": "bot1",
+        "memory": 6,
+        "cover": null,
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 21.58661992888046,
+        "z": -5.284144633839425,
+        "target": "bot1",
+        "memory": 6,
+        "cover": null,
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": true,
+        "x": -15.990324107491515,
+        "z": -18.77010678787741,
+        "target": "bot3",
+        "memory": 6,
+        "cover": null,
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": -4.23585687421532,
+        "z": -12.2976834000526,
+        "target": "bot1",
+        "memory": 6,
+        "cover": null,
+        "ammo": 21,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "carried",
+      "x": 0,
+      "z": 0,
+      "timer": 0
+    }
+  },
+  {
+    "t": 72.34650000000349,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": true,
+        "x": -19.641173447062226,
+        "z": 1.2720376387986991,
+        "target": null,
+        "memory": 5.933199999999997,
+        "cover": null,
+        "ammo": 20,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": false,
+        "x": 17.762763271168808,
+        "z": 2.504824832283168,
+        "target": null,
+        "memory": 6,
+        "cover": [
+          18,
+          2
+        ],
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": true,
+        "x": -12.164855119060165,
+        "z": 23.793679616420228,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -15.215128270412114,
+        "z": 3.3979649395810494,
+        "target": "bot8",
+        "memory": 6,
+        "cover": null,
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": false,
+        "x": 18.122656015180723,
+        "z": 2.5692449625262386,
+        "target": null,
+        "memory": 6,
+        "cover": [
+          18,
+          2
+        ],
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": true,
+        "x": -10.029903540391974,
+        "z": 21.844272511666453,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -12.45129200815306,
+        "z": 7.3554556381931135,
+        "target": "bot7",
+        "memory": 6,
+        "cover": null,
+        "ammo": 23,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": true,
+        "x": -21.804304368266163,
+        "z": -13.79079933967299,
+        "target": "bot0",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": 0.39094320853818565,
+        "z": -8.926744938363557,
+        "target": "bot3",
+        "memory": 6,
+        "cover": null,
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 17.053196344606043,
+        "z": -1.6142077251206273,
+        "target": null,
+        "memory": 4.716699999999983,
+        "cover": null,
+        "ammo": 23,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": false,
+        "x": -16.87843297367753,
+        "z": -18.716827930516097,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": -1.582814047167508,
+        "z": -9.179743448961434,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 22,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 21.499248194078216,
+        "z": -4.4426280944902174,
+        "target": null,
+        "memory": 5.766600000000004,
+        "cover": null,
+        "ammo": 20,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": true,
+        "x": -16.713421603029683,
+        "z": -18.013948309282107,
+        "target": "bot0",
+        "memory": 6,
+        "cover": null,
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": -2.4269947507417555,
+        "z": -10.309005748362134,
+        "target": null,
+        "memory": 5.7499000000000065,
+        "cover": null,
+        "ammo": 21,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "carried",
+      "x": 0,
+      "z": 0,
+      "timer": 0
+    }
+  },
+  {
+    "t": 73.22980000000366,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": false,
+        "x": -19.951917665701263,
+        "z": 0.8804766651516801,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 20,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": false,
+        "x": 17.762763271168808,
+        "z": 2.504824832283168,
+        "target": null,
+        "memory": 6,
+        "cover": [
+          18,
+          2
+        ],
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": true,
+        "x": -10.933478432666586,
+        "z": 21.043280433665135,
+        "target": "bot7",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -14.253315414758296,
+        "z": 2.947247788477157,
+        "target": "bot11",
+        "memory": 6,
+        "cover": null,
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": true,
+        "x": -11.121871817700404,
+        "z": 24.311352999823463,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": true,
+        "x": -7.608372985867534,
+        "z": 19.271396297484245,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -12.526792506271928,
+        "z": 6.2385646012589735,
+        "target": "bot7",
+        "memory": 6,
+        "cover": null,
+        "ammo": 20,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": true,
+        "x": -21.325043038264035,
+        "z": -11.062030308826618,
+        "target": "bot6",
+        "memory": 6,
+        "cover": null,
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": 0.06523855333103111,
+        "z": -10.783294841912996,
+        "target": "bot3",
+        "memory": 6,
+        "cover": [
+          0,
+          -12
+        ],
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 16.841379831155972,
+        "z": 1.4700774703711752,
+        "target": null,
+        "memory": 3.833399999999973,
+        "cover": null,
+        "ammo": 23,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": false,
+        "x": -16.87843297367753,
+        "z": -18.716827930516097,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": -3.0748456751632713,
+        "z": -7.7728004395891,
+        "target": "bot3",
+        "memory": 6,
+        "cover": [
+          -4,
+          -8
+        ],
+        "ammo": 22,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 20.118518083060053,
+        "z": -1.6887980557480047,
+        "target": null,
+        "memory": 4.883299999999992,
+        "cover": null,
+        "ammo": 20,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": true,
+        "x": -17.488272843683205,
+        "z": -16.441654317532308,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 22,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": -2.380352721697839,
+        "z": -8.56967789886583,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 21,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "carried",
+      "x": 0,
+      "z": 0,
+      "timer": 0
+    }
+  },
+  {
+    "t": 74.17970000000385,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": false,
+        "x": -19.951917665701263,
+        "z": 0.8804766651516801,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 20,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": false,
+        "x": 17.762763271168808,
+        "z": 2.504824832283168,
+        "target": null,
+        "memory": 6,
+        "cover": [
+          18,
+          2
+        ],
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": true,
+        "x": -10.30222817406445,
+        "z": 18.42708039966237,
+        "target": "bot13",
+        "memory": 6,
+        "cover": null,
+        "ammo": 29,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -15.934410976002262,
+        "z": 2.089543686106624,
+        "target": "bot13",
+        "memory": 6,
+        "cover": null,
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": true,
+        "x": -7.950268558156409,
+        "z": 22.882073281341174,
+        "target": "bot8",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": true,
+        "x": -5.583919988993187,
+        "z": 17.227845811034573,
+        "target": null,
+        "memory": 5.883300000000001,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -13.420687753040509,
+        "z": 5.013895777533754,
+        "target": "bot11",
+        "memory": 6,
+        "cover": null,
+        "ammo": 20,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": false,
+        "x": -21.269095986885258,
+        "z": -9.330133727779723,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": 0.029579500840809063,
+        "z": -11.448339526107603,
+        "target": null,
+        "memory": 6,
+        "cover": [
+          0,
+          -12
+        ],
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 15.99685968822227,
+        "z": 4.898577986717422,
+        "target": null,
+        "memory": 2.8834999999999815,
+        "cover": null,
+        "ammo": 23,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": false,
+        "x": -16.87843297367753,
+        "z": -18.716827930516097,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": -3.8338271718994923,
+        "z": -7.3882671141345835,
+        "target": "bot6",
+        "memory": 6,
+        "cover": null,
+        "ammo": 22,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 17.98171874159375,
+        "z": -1.6995324672983623,
+        "target": "bot3",
+        "memory": 6,
+        "cover": null,
+        "ammo": 20,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": true,
+        "x": -18.868043976901884,
+        "z": -13.814182340183843,
+        "target": "bot3",
+        "memory": 6,
+        "cover": null,
+        "ammo": 20,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": -2.851117813788152,
+        "z": -6.961458143296285,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 19,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "dropped",
+      "x": -21.3,
+      "z": -9.3,
+      "timer": 0
+    }
+  },
+  {
+    "t": 75.07960000000406,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": false,
+        "x": -19.951917665701263,
+        "z": 0.8804766651516801,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 20,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": false,
+        "x": 17.762763271168808,
+        "z": 2.504824832283168,
+        "target": null,
+        "memory": 6,
+        "cover": [
+          18,
+          2
+        ],
+        "ammo": 25,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": true,
+        "x": -11.192445925760975,
+        "z": 17.057445431882808,
+        "target": "bot13",
+        "memory": 6,
+        "cover": null,
+        "ammo": 27,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -16.048453790992045,
+        "z": 3.021820898109088,
+        "target": "bot14",
+        "memory": 6,
+        "cover": [
+          -16,
+          4
+        ],
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": true,
+        "x": -5.842298100503368,
+        "z": 21.177930378854555,
+        "target": "bot11",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": true,
+        "x": -4.036715570519555,
+        "z": 15.261245219132267,
+        "target": "bot14",
+        "memory": 6,
+        "cover": [
+          -8,
+          16
+        ],
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -12.464500090393035,
+        "z": 4.325963231582569,
+        "target": "bot13",
+        "memory": 6,
+        "cover": [
+          -12,
+          4
+        ],
+        "ammo": 18,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": false,
+        "x": -21.269095986885258,
+        "z": -9.330133727779723,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": 0.08901292491032531,
+        "z": -11.321272038120446,
+        "target": "bot5",
+        "memory": 6,
+        "cover": null,
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 14.686060029531895,
+        "z": 8.539371339776276,
+        "target": null,
+        "memory": 1.983599999999976,
+        "cover": null,
+        "ammo": 23,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": false,
+        "x": -16.87843297367753,
+        "z": -18.716827930516097,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": -4.430208999853405,
+        "z": -5.391210046950895,
+        "target": "bot3",
+        "memory": 6,
+        "cover": null,
+        "ammo": 21,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 15.990927008117186,
+        "z": -2.937771089963489,
+        "target": null,
+        "memory": 5.949999999999999,
+        "cover": null,
+        "ammo": 18,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": true,
+        "x": -19.689020483782553,
+        "z": -12.446062348820067,
+        "target": "bot6",
+        "memory": 6,
+        "cover": [
+          -20,
+          -12
+        ],
+        "ammo": 20,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": -3.823227979714041,
+        "z": -5.264821593401621,
+        "target": "bot3",
+        "memory": 6,
+        "cover": null,
+        "ammo": 18,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "dropped",
+      "x": -21.3,
+      "z": -9.3,
+      "timer": 0
+    }
+  },
+  {
+    "t": 76.02960000000427,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": true,
+        "x": -13.569083487723914,
+        "z": 23.29274953682827,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": true,
+        "x": -9.63004666194177,
+        "z": 23.55573428368931,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": true,
+        "x": -9.231329647781395,
+        "z": 16.23149400358079,
+        "target": null,
+        "memory": 5.449999999999996,
+        "cover": null,
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": true,
+        "x": -16.028644392340592,
+        "z": 3.4217305725670077,
+        "target": "bot14",
+        "memory": 6,
+        "cover": [
+          -16,
+          4
+        ],
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": true,
+        "x": -3.817981696518511,
+        "z": 19.264792949583036,
+        "target": "bot14",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": true,
+        "x": -7.444814213678055,
+        "z": 15.896513570698003,
+        "target": null,
+        "memory": 5.7333,
+        "cover": [
+          -8,
+          16
+        ],
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -12.664934947125655,
+        "z": 6.449725955666082,
+        "target": null,
+        "memory": 5.433299999999998,
+        "cover": null,
+        "ammo": 18,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": false,
+        "x": -21.269095986885258,
+        "z": -9.330133727779723,
+        "target": null,
+        "memory": 6,
+        "cover": null,
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": 0.006543127944460606,
+        "z": -9.627943926657268,
+        "target": "bot4",
+        "memory": 6,
+        "cover": null,
+        "ammo": 22,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 13.302284414734874,
+        "z": 12.38285804430556,
+        "target": null,
+        "memory": 1.0335999999999792,
+        "cover": null,
+        "ammo": 23,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": true,
+        "x": 11.811914000000016,
+        "z": -25.082552000000007,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": -6.811991602209864,
+        "z": -3.473449964224919,
+        "target": "bot3",
+        "memory": 6,
+        "cover": null,
+        "ammo": 21,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 12.47612346384286,
+        "z": -2.3801666726734325,
+        "target": null,
+        "memory": 4.99999999999999,
+        "cover": null,
+        "ammo": 18,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": false,
+        "x": -19.689020483782553,
+        "z": -12.446062348820067,
+        "target": null,
+        "memory": 6,
+        "cover": [
+          -20,
+          -12
+        ],
+        "ammo": 20,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": -4.137316716747996,
+        "z": -3.0896657956963978,
+        "target": "bot3",
+        "memory": 6,
+        "cover": null,
+        "ammo": 16,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "dropped",
+      "x": -21.3,
+      "z": -9.3,
+      "timer": 0
+    }
+  },
+  {
+    "t": 77.1295000000045,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": true,
+        "x": -14.538934594689781,
+        "z": 19.363323815155976,
+        "target": "bot11",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": true,
+        "x": -6.423400470090255,
+        "z": 23.571980188593976,
+        "target": "bot9",
+        "memory": 6,
+        "cover": null,
+        "ammo": 29,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": true,
+        "x": -5.921726369503999,
+        "z": 15.12423427637237,
+        "target": "bot9",
+        "memory": 6,
+        "cover": null,
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": false,
+        "x": -16.028644392340592,
+        "z": 3.4217305725670077,
+        "target": null,
+        "memory": 6,
+        "cover": [
+          -16,
+          4
+        ],
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": true,
+        "x": -2.3797997856305635,
+        "z": 16.88319471250819,
+        "target": "bot14",
+        "memory": 6,
+        "cover": [
+          0,
+          12
+        ],
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": true,
+        "x": -4.621727541603656,
+        "z": 13.718476226871447,
+        "target": "bot12",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -13.70878821142886,
+        "z": 8.210174575569853,
+        "target": "bot11",
+        "memory": 6,
+        "cover": null,
+        "ammo": 18,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": true,
+        "x": 12.328172000000023,
+        "z": -25.77089600000003,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": -0.0016921725060275866,
+        "z": -6.999972160776743,
+        "target": null,
+        "memory": 5.949999999999999,
+        "cover": null,
+        "ammo": 22,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": true,
+        "x": 11.783615318287609,
+        "z": 14.746925639644164,
+        "target": "bot4",
+        "memory": 6,
+        "cover": [
+          12,
+          12
+        ],
+        "ammo": 22,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": true,
+        "x": 8.974172000000017,
+        "z": -21.298896000000013,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": true,
+        "x": -11.245314488237577,
+        "z": -1.8329641022553973,
+        "target": "bot6",
+        "memory": 6,
+        "cover": null,
+        "ammo": 21,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 8.277747141207321,
+        "z": -1.2255920417014958,
+        "target": "bot5",
+        "memory": 6,
+        "cover": null,
+        "ammo": 18,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": false,
+        "x": -19.689020483782553,
+        "z": -12.446062348820067,
+        "target": null,
+        "memory": 6,
+        "cover": [
+          -20,
+          -12
+        ],
+        "ammo": 20,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": -5.661349850138889,
+        "z": -0.9978637926008765,
+        "target": "bot2",
+        "memory": 6,
+        "cover": [
+          -8,
+          0
+        ],
+        "ammo": 15,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "dropped",
+      "x": -21.3,
+      "z": -9.3,
+      "timer": 0
+    }
+  },
+  {
+    "t": 78.02950000000466,
+    "bots": [
+      {
+        "id": "bot0",
+        "alive": true,
+        "x": -15.103400487232662,
+        "z": 17.184950228640304,
+        "target": null,
+        "memory": 5.666699999999996,
+        "cover": null,
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot1",
+        "alive": true,
+        "x": -6.041883733983385,
+        "z": 21.750033216141155,
+        "target": "bot12",
+        "memory": 6,
+        "cover": null,
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot2",
+        "alive": true,
+        "x": -3.9951324573191522,
+        "z": 13.54380127317504,
+        "target": "bot8",
+        "memory": 6,
+        "cover": null,
+        "ammo": 23,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot3",
+        "alive": false,
+        "x": -16.028644392340592,
+        "z": 3.4217305725670077,
+        "target": null,
+        "memory": 6,
+        "cover": [
+          -16,
+          4
+        ],
+        "ammo": 24,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot4",
+        "alive": true,
+        "x": -0.8223278131898157,
+        "z": 13.727285312223318,
+        "target": "bot8",
+        "memory": 6,
+        "cover": null,
+        "ammo": 28,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot5",
+        "alive": true,
+        "x": -2.589260216087346,
+        "z": 13.189087287519047,
+        "target": "bot12",
+        "memory": 6,
+        "cover": null,
+        "ammo": 29,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot6",
+        "alive": true,
+        "x": -14.16752207025299,
+        "z": 8.817461296339298,
+        "target": null,
+        "memory": 5.650100000000005,
+        "cover": null,
+        "ammo": 17,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot7",
+        "alive": true,
+        "x": 10.006172000000026,
+        "z": -22.674896000000018,
+        "target": null,
+        "memory": 0,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot8",
+        "alive": true,
+        "x": -1.887126113889625,
+        "z": -5.203817949435687,
+        "target": "bot5",
+        "memory": 6,
+        "cover": [
+          -8,
+          0
+        ],
+        "ammo": 21,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot9",
+        "alive": false,
+        "x": 11.830764808799747,
+        "z": 14.148379830583172,
+        "target": null,
+        "memory": 6,
+        "cover": [
+          12,
+          12
+        ],
+        "ammo": 22,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot10",
+        "alive": true,
+        "x": 7.43561165102465,
+        "z": -18.821469127272845,
+        "target": "bot2",
+        "memory": 6,
+        "cover": null,
+        "ammo": 30,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot11",
+        "alive": false,
+        "x": -13.170211822342816,
+        "z": -1.4512959331064306,
+        "target": null,
+        "memory": 6,
+        "cover": [
+          -16,
+          0
+        ],
+        "ammo": 21,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot12",
+        "alive": true,
+        "x": 7.765807145274833,
+        "z": -1.2778506112735435,
+        "target": "bot4",
+        "memory": 6,
+        "cover": [
+          12,
+          -4
+        ],
+        "ammo": 16,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot13",
+        "alive": false,
+        "x": -19.689020483782553,
+        "z": -12.446062348820067,
+        "target": null,
+        "memory": 6,
+        "cover": [
+          -20,
+          -12
+        ],
+        "ammo": 20,
+        "plant": 0,
+        "defuse": 0
+      },
+      {
+        "id": "bot14",
+        "alive": true,
+        "x": -7.500894906242896,
+        "z": -0.21295998539689961,
+        "target": null,
+        "memory": 5.4166999999999925,
+        "cover": [
+          -8,
+          0
+        ],
+        "ammo": 15,
+        "plant": 0,
+        "defuse": 0
+      }
+    ],
+    "bomb": {
+      "state": "dropped",
+      "x": -21.3,
+      "z": -9.3,
+      "timer": 0
+    }
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "taskId": "2026-11-26-weather-night",
+  "lastCheckpointRef": "docs/aegis/work/2026-11-26-weather-night/todo-checkpoint-draft.json",
+  "resumeInstruction": "本轮交付已完成；不要再把8194和最终文档当作待办。跳落验证为明确延后项。",
+  "knownPartialWork": [
+    "335/335全量回归与当前源码/候选关联确认",
+    "夜战天气/手电/上下楼梯/高位击杀已有实机证据",
+    "最终文档、COMMIT_PREP和精选图片/引用整理",
+    "正式build、许可1/1、脚本语法、8194 HTTP实体及实际两模式开局验证",
+    "关闭8249/9549独立QA，保留8194并打开正式地址"
+  ],
+  "mustReadBeforeContinuing": [
+    "docs/aegis/work/2026-11-26-weather-night/10-intent.md",
+    "docs/aegis/work/2026-11-26-weather-night/20-checkpoint.md",
+    "docs/aegis/work/2026-11-26-weather-night/todo-checkpoint-draft.json"
+  ],
+  "unsafeToAssume": [
+    "两次台顶跳跃记录不证明跳离高台落地；本机性能不代表所有设备"
+  ]
+}

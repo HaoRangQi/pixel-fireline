@@ -1,0 +1,269 @@
+{
+  "sniper": {
+    "map": {
+      "id": "pinefall",
+      "name": "松岚 · 山林观察站",
+      "sites": {
+        "A": {
+          "x": -12.5,
+          "z": 10,
+          "r": 2.8,
+          "label": "A"
+        },
+        "B": {
+          "x": 18,
+          "z": 11,
+          "r": 2.8,
+          "label": "B"
+        }
+      }
+    },
+    "settings": {
+      "sens": 1,
+      "volume": 0.8,
+      "quality": 1,
+      "difficulty": "veteran",
+      "crosshair": "#a8ff8a",
+      "defSize": 6,
+      "atkSize": 6,
+      "respawnMode": "all",
+      "debugMode": true,
+      "mode": "sniper",
+      "botTactics": "balanced",
+      "crosshairSize": 1,
+      "crosshairThickness": 2,
+      "crosshairGap": 6,
+      "crosshairOutline": true,
+      "crosshairGlow": true,
+      "crosshairDot": true,
+      "crosshairDynamic": false,
+      "mapId": "pinefall",
+      "uiScale": 1,
+      "showHints": true
+    },
+    "rules": {
+      "sens": 1,
+      "volume": 0.8,
+      "quality": 1,
+      "difficulty": "veteran",
+      "crosshair": "#a8ff8a",
+      "defSize": 6,
+      "atkSize": 6,
+      "respawnMode": "all",
+      "debugMode": true,
+      "mode": "sniper",
+      "botTactics": "balanced",
+      "crosshairSize": 1,
+      "crosshairThickness": 2,
+      "crosshairGap": 6,
+      "crosshairOutline": true,
+      "crosshairGlow": true,
+      "crosshairDot": true,
+      "crosshairDynamic": false,
+      "mapId": "pinefall",
+      "uiScale": 1,
+      "showHints": true
+    },
+    "debug": {
+      "god": true,
+      "infiniteAmmo": false,
+      "freezeBots": true,
+      "freezeTimer": true
+    },
+    "debugOpen": false,
+    "ui": {
+      "settingsOpen": false,
+      "helpOpen": false,
+      "lockFailed": false,
+      "menuOpen": false,
+      "paused": false,
+      "shopOpen": false,
+      "scoreOpen": false,
+      "debugOpen": false
+    },
+    "phase": "live",
+    "round": 1,
+    "def": 0,
+    "atk": 0,
+    "timer": 300,
+    "buy": 0,
+    "player": {
+      "x": 6,
+      "y": 0,
+      "z": -14,
+      "hp": 100,
+      "armor": 0,
+      "alive": true,
+      "respawnT": 0,
+      "cur": "mrad",
+      "mag": 10,
+      "res": 40,
+      "scoped": false,
+      "ads": 0,
+      "cash": 1200,
+      "kills": 0,
+      "deaths": 0,
+      "defuse": 0,
+      "yaw": 3.14,
+      "pitch": 0
+    },
+    "bomb": {
+      "state": "none",
+      "x": 16.6,
+      "z": 5.9,
+      "timer": 0
+    },
+    "bots": [
+      {
+        "name": "阿岚",
+        "team": "def",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": -7.5,
+        "z": 24.5,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "老徐",
+        "team": "def",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": -4.5,
+        "z": 24.5,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "小满",
+        "team": "def",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": -1.5,
+        "z": 24.5,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "阿岚·2",
+        "team": "def",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": 1.5,
+        "z": 24.5,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "老徐·2",
+        "team": "def",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": 4.5,
+        "z": 24.5,
+        "carrier": false,
+        "role": "hold"
+      },
+      {
+        "name": "黑鲨",
+        "team": "atk",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": -7,
+        "z": -26,
+        "carrier": false,
+        "role": "site"
+      },
+      {
+        "name": "灰鸦",
+        "team": "atk",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": -4,
+        "z": -26,
+        "carrier": false,
+        "role": "flank"
+      },
+      {
+        "name": "铁锤",
+        "team": "atk",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": -1,
+        "z": -26,
+        "carrier": false,
+        "role": "flank"
+      },
+      {
+        "name": "夜蜂",
+        "team": "atk",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": 2,
+        "z": -26,
+        "carrier": false,
+        "role": "site"
+      },
+      {
+        "name": "黑鲨·2",
+        "team": "atk",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": 5,
+        "z": -26,
+        "carrier": false,
+        "role": "flank"
+      },
+      {
+        "name": "灰鸦·2",
+        "team": "atk",
+        "alive": true,
+        "hp": 100,
+        "respawnT": 0,
+        "x": 8,
+        "z": -26,
+        "carrier": false,
+        "role": "flank"
+      }
+    ],
+    "navOrphans": [],
+    "colliders": 153,
+    "feed": 0
+  },
+  "death": {
+    "recap": {
+      "attacker": "猎隼",
+      "weaponId": "g28",
+      "head": true,
+      "distance": 13,
+      "damage": 100,
+      "absorbed": 20,
+      "hits": 2,
+      "headshots": 1
+    },
+    "score": [
+      0,
+      1
+    ],
+    "panel": "你已阵亡\n猎隼\nHK G28 · 13.0 米 · 最后一击命中头部\n本次生命受到 100 伤害 · 护甲吸收 20 · 2 次命中 / 1 次头部\n3.0 秒后重生"
+  },
+  "respawn": {
+    "alive": true,
+    "recap": null,
+    "mag": 10
+  },
+  "draw": {
+    "winner": null,
+    "title": "平局"
+  }
+}

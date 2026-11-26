@@ -1,0 +1,370 @@
+{
+  "environment": {
+    "internal": [
+      1440,
+      900
+    ],
+    "display": [
+      1440,
+      900
+    ],
+    "quality": 1,
+    "dpr": 1,
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)"
+  },
+  "note": "Viewport and quality remained unchanged throughout the 11-map loop; internal size read back at loop completion. Timings are 177 frames after discarding the first three.",
+  "maps": [
+    {
+      "map": "harbor",
+      "mode": "bomb",
+      "roster": 24,
+      "viewport": [
+        1440,
+        900
+      ],
+      "internal": [
+        1440,
+        900
+      ],
+      "mean": 16.671751412429387,
+      "p95": 17.5,
+      "min": 15.69999999999709,
+      "max": 17.700000000004366,
+      "moved": 23,
+      "scan": {
+        "mapId": "harbor",
+        "mapRoots": 1,
+        "mapObjects": 62,
+        "lamps": 8,
+        "navOrphans": [],
+        "nodes": 75,
+        "edges": 260,
+        "colliders": 93,
+        "meshes": 30,
+        "chunks": 49,
+        "calls": 81,
+        "tris": 98128
+      }
+    },
+    {
+      "map": "saltcity",
+      "mode": "bomb",
+      "roster": 24,
+      "viewport": [
+        1440,
+        900
+      ],
+      "internal": [
+        1440,
+        900
+      ],
+      "mean": 16.66610169491522,
+      "p95": 17.599999999998545,
+      "min": 15.599999999998545,
+      "max": 17.69999999999709,
+      "moved": 23,
+      "scan": {
+        "mapId": "saltcity",
+        "mapRoots": 1,
+        "mapObjects": 57,
+        "lamps": 6,
+        "navOrphans": [],
+        "nodes": 185,
+        "edges": 2164,
+        "colliders": 26,
+        "meshes": 30,
+        "chunks": 49,
+        "calls": 77,
+        "tris": 68912
+      }
+    },
+    {
+      "map": "railyard",
+      "mode": "bomb",
+      "roster": 24,
+      "viewport": [
+        1440,
+        900
+      ],
+      "internal": [
+        1440,
+        900
+      ],
+      "mean": 16.668926553672325,
+      "p95": 17.599999999998545,
+      "min": 15.69999999999709,
+      "max": 17.700000000004366,
+      "moved": 23,
+      "scan": {
+        "mapId": "railyard",
+        "mapRoots": 1,
+        "mapObjects": 60,
+        "lamps": 8,
+        "navOrphans": [],
+        "nodes": 194,
+        "edges": 2590,
+        "colliders": 31,
+        "meshes": 30,
+        "chunks": 49,
+        "calls": 133,
+        "tris": 84874
+      }
+    },
+    {
+      "map": "snowline",
+      "mode": "bomb",
+      "roster": 24,
+      "viewport": [
+        1440,
+        900
+      ],
+      "internal": [
+        1440,
+        900
+      ],
+      "mean": 16.6632768361582,
+      "p95": 17.599999999998545,
+      "min": 15.69999999999709,
+      "max": 17.60000000000582,
+      "moved": 23,
+      "scan": {
+        "mapId": "snowline",
+        "mapRoots": 1,
+        "mapObjects": 57,
+        "lamps": 6,
+        "navOrphans": [],
+        "nodes": 202,
+        "edges": 2198,
+        "colliders": 114,
+        "meshes": 30,
+        "chunks": 49,
+        "calls": 75,
+        "tris": 54813
+      }
+    },
+    {
+      "map": "redcurtain",
+      "mode": "bomb",
+      "roster": 24,
+      "viewport": [
+        1440,
+        900
+      ],
+      "internal": [
+        1440,
+        900
+      ],
+      "mean": 16.66836158192088,
+      "p95": 17.5,
+      "min": 15.700000000004366,
+      "max": 17.599999999998545,
+      "moved": 23,
+      "scan": {
+        "mapId": "redcurtain",
+        "mapRoots": 1,
+        "mapObjects": 59,
+        "lamps": 8,
+        "navOrphans": [],
+        "nodes": 203,
+        "edges": 2234,
+        "colliders": 63,
+        "meshes": 30,
+        "chunks": 49,
+        "calls": 78,
+        "tris": 58188
+      }
+    },
+    {
+      "map": "greenhouse",
+      "mode": "bomb",
+      "roster": 24,
+      "viewport": [
+        1440,
+        900
+      ],
+      "internal": [
+        1440,
+        900
+      ],
+      "mean": 16.672316384180792,
+      "p95": 17.599999999998545,
+      "min": 15.599999999998545,
+      "max": 17.69999999999709,
+      "moved": 23,
+      "scan": {
+        "mapId": "greenhouse",
+        "mapRoots": 1,
+        "mapObjects": 58,
+        "lamps": 6,
+        "navOrphans": [],
+        "nodes": 220,
+        "edges": 2491,
+        "colliders": 67,
+        "meshes": 30,
+        "chunks": 49,
+        "calls": 130,
+        "tris": 90686
+      }
+    },
+    {
+      "map": "hydrodam",
+      "mode": "bomb",
+      "roster": 24,
+      "viewport": [
+        1440,
+        900
+      ],
+      "internal": [
+        1440,
+        900
+      ],
+      "mean": 16.66440677966105,
+      "p95": 17.599999999998545,
+      "min": 15.60000000000582,
+      "max": 17.69999999999709,
+      "moved": 23,
+      "scan": {
+        "mapId": "hydrodam",
+        "mapRoots": 1,
+        "mapObjects": 58,
+        "lamps": 6,
+        "navOrphans": [],
+        "nodes": 210,
+        "edges": 2462,
+        "colliders": 73,
+        "meshes": 30,
+        "chunks": 49,
+        "calls": 130,
+        "tris": 81818
+      }
+    },
+    {
+      "map": "market",
+      "mode": "bomb",
+      "roster": 24,
+      "viewport": [
+        1440,
+        900
+      ],
+      "internal": [
+        1440,
+        900
+      ],
+      "mean": 16.66214689265535,
+      "p95": 17.5,
+      "min": 15.69999999999709,
+      "max": 17.60000000000582,
+      "moved": 23,
+      "scan": {
+        "mapId": "market",
+        "mapRoots": 1,
+        "mapObjects": 60,
+        "lamps": 8,
+        "navOrphans": [],
+        "nodes": 220,
+        "edges": 2532,
+        "colliders": 75,
+        "meshes": 30,
+        "chunks": 49,
+        "calls": 78,
+        "tris": 56440
+      }
+    },
+    {
+      "map": "pinefall",
+      "mode": "bomb",
+      "roster": 24,
+      "viewport": [
+        1440,
+        900
+      ],
+      "internal": [
+        1440,
+        900
+      ],
+      "mean": 16.661581920903988,
+      "p95": 17.5,
+      "min": 15.69999999999709,
+      "max": 17.69999999999709,
+      "moved": 23,
+      "scan": {
+        "mapId": "pinefall",
+        "mapRoots": 1,
+        "mapObjects": 56,
+        "lamps": 4,
+        "navOrphans": [],
+        "nodes": 214,
+        "edges": 2757,
+        "colliders": 153,
+        "meshes": 30,
+        "chunks": 49,
+        "calls": 127,
+        "tris": 98984
+      }
+    },
+    {
+      "map": "quarry",
+      "mode": "bomb",
+      "roster": 24,
+      "viewport": [
+        1440,
+        900
+      ],
+      "internal": [
+        1440,
+        900
+      ],
+      "mean": 16.66723163841803,
+      "p95": 17.59999999999127,
+      "min": 15.599999999991269,
+      "max": 17.70000000001164,
+      "moved": 23,
+      "scan": {
+        "mapId": "quarry",
+        "mapRoots": 1,
+        "mapObjects": 55,
+        "lamps": 4,
+        "navOrphans": [],
+        "nodes": 222,
+        "edges": 2977,
+        "colliders": 126,
+        "meshes": 30,
+        "chunks": 49,
+        "calls": 127,
+        "tris": 81450
+      }
+    },
+    {
+      "map": "tidal",
+      "mode": "bomb",
+      "roster": 24,
+      "viewport": [
+        1440,
+        900
+      ],
+      "internal": [
+        1440,
+        900
+      ],
+      "mean": 16.67118644067798,
+      "p95": 17.5,
+      "min": 15.60000000000582,
+      "max": 17.69999999999709,
+      "moved": 23,
+      "scan": {
+        "mapId": "tidal",
+        "mapRoots": 1,
+        "mapObjects": 56,
+        "lamps": 4,
+        "navOrphans": [],
+        "nodes": 216,
+        "edges": 2694,
+        "colliders": 203,
+        "meshes": 30,
+        "chunks": 49,
+        "calls": 128,
+        "tris": 90231
+      }
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+✖ clear daytime preserves map lighting, sky, shared materials and gameplay random sequence (317.823125ms)
+✖ same-map weather and time changes update sky, backdrop and return exactly to the day theme (292.099083ms)
+✖ night has two bounded shadowed fixture lights and an optional shadowed player torch (300.161375ms)
+✖ illumination and fog affect visibility, while walls block lamp and flashlight contributions (304.096334ms)
+✖ rain and snow stop at roofs and raised solid surfaces with bounded persistent geometry (329.068125ms)
+✖ environment resources are disposed once and never dispose shared world materials (299.58375ms)
+✖ harbor sea and every registered map respond to night without stale daylight assets (809.596792ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 0
+ℹ fail 7
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2772.76975
+
+✖ failing tests:
+
+test at fireline/tools/environment.test.cjs:30:1
+✖ clear daytime preserves map lighting, sky, shared materials and gameplay random sequence (317.823125ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'undefined'
+  - 'function'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/environment.test.cjs:31:26)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'undefined',
+    expected: 'function',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at fireline/tools/environment.test.cjs:41:1
+✖ same-map weather and time changes update sky, backdrop and return exactly to the day theme (292.099083ms)
+  evalmachine.<anonymous>:1
+  applyBattleEnvironment({weather:'clear',timeOfDay:'day'});var initial=JSON.stringify(THEME),skyDay=LT.skyMat.uniforms.uHor.value.clone();
+  ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/environment.test.cjs:18:24)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/environment.test.cjs:42:19)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at fireline/tools/environment.test.cjs:56:1
+✖ night has two bounded shadowed fixture lights and an optional shadowed player torch (300.161375ms)
+  evalmachine.<anonymous>:1
+  applyBattleEnvironment({weather:'clear',timeOfDay:'night'});updateAtmosphere(.016,1);
+  ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/environment.test.cjs:18:24)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/environment.test.cjs:57:19)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at fireline/tools/environment.test.cjs:70:1
+✖ illumination and fog affect visibility, while walls block lamp and flashlight contributions (304.096334ms)
+  evalmachine.<anonymous>:1
+  MAP.lamps=[{x:0,y:4,z:0,intensity:160,dist:20}];MAP.colliders=[];PLAYER.x=0;PLAYER.z=14;PLAYER.yaw=0;applyBattleEnvironment({weather:'clear',timeOfDay:'night'});ENV.flashlight=false;updateBattleEnvironment(.016,0);
+                                                                                                       ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at evalmachine.<anonymous>:1:102
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/environment.test.cjs:18:24)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/environment.test.cjs:71:19)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at fireline/tools/environment.test.cjs:84:1
+✖ rain and snow stop at roofs and raised solid surfaces with bounded persistent geometry (329.068125ms)
+  evalmachine.<anonymous>:1
+  applyBattleEnvironment({weather:'rain',timeOfDay:'day'});var geometry=ENV.precipitation.mesh.geometry;
+  ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/environment.test.cjs:18:24)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/environment.test.cjs:87:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at fireline/tools/environment.test.cjs:97:1
+✖ environment resources are disposed once and never dispose shared world materials (299.58375ms)
+  evalmachine.<anonymous>:1
+  applyBattleEnvironment({weather:'rain',timeOfDay:'night'});var disposed={geometry:0,material:0,shared:0},oldRoot=ENV.root;ENV.precipitation.mesh.geometry.addEventListener('dispose',()=>disposed.geometry++);ENV.precipitation.mesh.material.addEventListener('dispose',()=>disposed.material++);MAT.world.addEventListener('dispose',()=>disposed.shared++);applyBattleEnvironment({weather:'snow',timeOfDay:'day'});
+  ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/environment.test.cjs:18:24)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/environment.test.cjs:98:19)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at fireline/tools/environment.test.cjs:105:1
+✖ harbor sea and every registered map respond to night without stale daylight assets (809.596792ms)
+  evalmachine.<anonymous>:1
+  initWorld('harbor');applyBattleEnvironment({weather:'rain',timeOfDay:'night'});updateAtmosphere(.016,1);
+                      ^
+  
+  ReferenceError: applyBattleEnvironment is not defined
+      at evalmachine.<anonymous>:1:21
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at run (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/environment.test.cjs:18:24)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/environment.test.cjs:108:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)

@@ -1,0 +1,20 @@
+✔ harbor: two real stair entrances connect ground to a supported 2–3m firing deck (1267.159917ms)
+✔ saltcity: two real stair entrances connect ground to a supported 2–3m firing deck (2126.904542ms)
+✔ railyard: two real stair entrances connect ground to a supported 2–3m firing deck (2136.33275ms)
+✔ snowline: two real stair entrances connect ground to a supported 2–3m firing deck (4096.345875ms)
+✔ redcurtain: two real stair entrances connect ground to a supported 2–3m firing deck (2344.090375ms)
+✔ greenhouse: two real stair entrances connect ground to a supported 2–3m firing deck (4325.746375ms)
+✔ hydrodam: two real stair entrances connect ground to a supported 2–3m firing deck (2637.585041ms)
+✔ market: two real stair entrances connect ground to a supported 2–3m firing deck (3254.818834ms)
+✔ pinefall: two real stair entrances connect ground to a supported 2–3m firing deck (3686.767375ms)
+✔ quarry: two real stair entrances connect ground to a supported 2–3m firing deck (3927.467833ms)
+✔ tidal: two real stair entrances connect ground to a supported 2–3m firing deck (4065.33425ms)
+✔ raised sides reject walking/climbing, jumping off lands on the lower floor, and flat movement stays flat (554.462375ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 34507.186208

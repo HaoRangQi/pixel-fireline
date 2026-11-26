@@ -1,0 +1,267 @@
+{
+  "map": "hydrodam",
+  "colliders": 73,
+  "navNodes": 210,
+  "navEdges": 2462,
+  "orphans": 0,
+  "portals": [
+    {
+      "id": "main-control-north",
+      "width": 4,
+      "from": [
+        -15,
+        -0.09000000000000008
+      ],
+      "to": [
+        -15,
+        2.09
+      ]
+    },
+    {
+      "id": "main-control-south",
+      "width": 4,
+      "from": [
+        -15,
+        12.91
+      ],
+      "to": [
+        -15,
+        15.09
+      ]
+    },
+    {
+      "id": "main-control-west",
+      "width": 3.8,
+      "from": [
+        -24.09,
+        7
+      ],
+      "to": [
+        -21.91,
+        7
+      ]
+    },
+    {
+      "id": "main-control-east",
+      "width": 3.8,
+      "from": [
+        -9.09,
+        8
+      ],
+      "to": [
+        -6.91,
+        8
+      ]
+    },
+    {
+      "id": "turbine-hall-north",
+      "width": 4,
+      "from": [
+        15,
+        -13.09
+      ],
+      "to": [
+        15,
+        -10.91
+      ]
+    },
+    {
+      "id": "turbine-hall-south",
+      "width": 4,
+      "from": [
+        15,
+        17.91
+      ],
+      "to": [
+        15,
+        20.09
+      ]
+    },
+    {
+      "id": "turbine-hall-west",
+      "width": 3.8,
+      "from": [
+        0.9099999999999999,
+        0
+      ],
+      "to": [
+        3.09,
+        0
+      ]
+    },
+    {
+      "id": "turbine-hall-west",
+      "width": 3.8,
+      "from": [
+        0.9099999999999999,
+        12
+      ],
+      "to": [
+        3.09,
+        12
+      ]
+    },
+    {
+      "id": "turbine-hall-east",
+      "width": 3.8,
+      "from": [
+        22.91,
+        2
+      ],
+      "to": [
+        25.09,
+        2
+      ]
+    },
+    {
+      "id": "turbine-hall-east",
+      "width": 3.8,
+      "from": [
+        22.91,
+        13
+      ],
+      "to": [
+        25.09,
+        13
+      ]
+    }
+  ],
+  "meshes": 52,
+  "triangles": 18854,
+  "assets": [
+    {
+      "id": "switchyard-panel",
+      "x": -6,
+      "z": -18.65,
+      "triangles": 288
+    },
+    {
+      "id": "switchyard-panel",
+      "x": -2,
+      "z": -18.65,
+      "triangles": 288
+    },
+    {
+      "id": "switchyard-panel",
+      "x": 2,
+      "z": -18.65,
+      "triangles": 288
+    },
+    {
+      "id": "switchyard-panel",
+      "x": 6,
+      "z": -18.65,
+      "triangles": 288
+    },
+    {
+      "id": "maintenance-crane",
+      "x": -14.5,
+      "z": -10,
+      "triangles": 1812
+    },
+    {
+      "id": "hydro-generator",
+      "x": 8,
+      "z": 11,
+      "triangles": 1788
+    },
+    {
+      "id": "hydro-generator",
+      "x": 18,
+      "z": -4,
+      "triangles": 1788
+    },
+    {
+      "id": "main-control-desk",
+      "x": -19.5,
+      "z": 11,
+      "triangles": 468
+    },
+    {
+      "id": "turbine-monitor",
+      "x": 20.5,
+      "z": 15.5,
+      "triangles": 468
+    },
+    {
+      "id": "control-cabinet",
+      "x": -21.8,
+      "z": 3,
+      "triangles": 288
+    },
+    {
+      "id": "control-cabinet",
+      "x": -21.8,
+      "z": 11,
+      "triangles": 288
+    },
+    {
+      "id": "pump-assembly",
+      "x": 5,
+      "z": -7,
+      "triangles": 724
+    },
+    {
+      "id": "pump-assembly",
+      "x": 20,
+      "z": 7,
+      "triangles": 724
+    },
+    {
+      "id": "platform-bollard",
+      "x": -25,
+      "z": -3,
+      "triangles": 72
+    },
+    {
+      "id": "platform-bollard",
+      "x": -5,
+      "z": 14,
+      "triangles": 72
+    },
+    {
+      "id": "platform-bollard",
+      "x": 5,
+      "z": -16,
+      "triangles": 72
+    }
+  ],
+  "routes": [
+    {
+      "site": "A",
+      "lane": -1,
+      "elapsed": 16.35,
+      "state": "planted"
+    },
+    {
+      "site": "A",
+      "lane": 0,
+      "elapsed": 18.65,
+      "state": "planted"
+    },
+    {
+      "site": "A",
+      "lane": 1,
+      "elapsed": 24.2,
+      "state": "planted"
+    },
+    {
+      "site": "B",
+      "lane": -1,
+      "elapsed": 24.15,
+      "state": "planted"
+    },
+    {
+      "site": "B",
+      "lane": 0,
+      "elapsed": 21.65,
+      "state": "planted"
+    },
+    {
+      "site": "B",
+      "lane": 1,
+      "elapsed": 17.5,
+      "state": "planted"
+    }
+  ]
+}

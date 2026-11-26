@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "taskId": "2026-11-26-weather-night",
+  "taskIntentRef": "docs/aegis/work/2026-11-26-weather-night/task-intent-draft.json",
+  "baselineRefs": [
+    "DESIGN.md",
+    "docs/aegis/plans/2026-11-26-weather-night.md"
+  ],
+  "scopeStatus": "已完成最终用户授权的文档/提交清单/构建/8194范围，跳落确认明确延后",
+  "compatStatus": "未改玩法源码，21:17候选与正式构建仅一行QA导出差异；旧设置与两模式保持",
+  "retirementStatus": "旧生产页已替换，本机恢复副本保留；本次QA与Chrome已清理，正式8194服务沿用",
+  "newRiskSignals": [],
+  "decision": "continue"
+}

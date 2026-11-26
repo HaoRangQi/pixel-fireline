@@ -1,0 +1,363 @@
+{
+  "command": "node fireline/tools/equipment-previews.cjs",
+  "count": 18,
+  "imageBytes": 140222,
+  "embeddedBytes": 187850,
+  "resolution": [
+    600,
+    360
+  ],
+  "sources": [
+    "src/49-viewmodels.js",
+    "src/49-modern-models.js",
+    "src/50-soldier.js",
+    "src/10-gfx.js"
+  ],
+  "material": "litMaterial(viewmodel), original vertex colors and detail texture array",
+  "capture": "Orthographic side/front 3/4 studio view; visible mesh bounds fit within 84% width and 66% height",
+  "armor": "Original torso vest, pouches and shoulder pads plus original helmet; body, face, backpack and cloth excluded",
+  "items": {
+    "knife": {
+      "width": 600,
+      "height": 360,
+      "triangles": 110,
+      "projectedPixels": [
+        504,
+        123.5626490445484
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 22626,
+      "visibleBounds": [
+        53,
+        118,
+        551,
+        241
+      ],
+      "bytes": 4554
+    },
+    "pistol": {
+      "width": 600,
+      "height": 360,
+      "triangles": 332,
+      "projectedPixels": [
+        376.7044619322682,
+        237.60000000000002
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 49317,
+      "visibleBounds": [
+        111,
+        62,
+        488,
+        298
+      ],
+      "bytes": 6674
+    },
+    "deagle": {
+      "width": 600,
+      "height": 360,
+      "triangles": 108,
+      "projectedPixels": [
+        421.1181505827796,
+        237.60000000000002
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 57820,
+      "visibleBounds": [
+        89,
+        61,
+        510,
+        298
+      ],
+      "bytes": 6072
+    },
+    "m4": {
+      "width": 600,
+      "height": 360,
+      "triangles": 252,
+      "projectedPixels": [
+        503.9999999999999,
+        183.2312424940519
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 25348,
+      "visibleBounds": [
+        48,
+        88,
+        551,
+        271
+      ],
+      "bytes": 5920
+    },
+    "ak": {
+      "width": 600,
+      "height": 360,
+      "triangles": 252,
+      "projectedPixels": [
+        503.9999999999999,
+        183.2312424940519
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 25631,
+      "visibleBounds": [
+        48,
+        88,
+        551,
+        271
+      ],
+      "bytes": 6622
+    },
+    "mp5": {
+      "width": 600,
+      "height": 360,
+      "triangles": 504,
+      "projectedPixels": [
+        503.9999999999999,
+        217.51046633710192
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 30312,
+      "visibleBounds": [
+        48,
+        72,
+        551,
+        288
+      ],
+      "bytes": 6320
+    },
+    "famas": {
+      "width": 600,
+      "height": 360,
+      "triangles": 320,
+      "projectedPixels": [
+        503.9999999999999,
+        204.46510525955972
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 38558,
+      "visibleBounds": [
+        48,
+        77,
+        551,
+        282
+      ],
+      "bytes": 6686
+    },
+    "aug": {
+      "width": 600,
+      "height": 360,
+      "triangles": 364,
+      "projectedPixels": [
+        504,
+        187.8809303640818
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 36447,
+      "visibleBounds": [
+        48,
+        86,
+        551,
+        273
+      ],
+      "bytes": 7136
+    },
+    "scout": {
+      "width": 600,
+      "height": 360,
+      "triangles": 420,
+      "projectedPixels": [
+        504,
+        127.77387037320656
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 19877,
+      "visibleBounds": [
+        48,
+        117,
+        551,
+        243
+      ],
+      "bytes": 6540
+    },
+    "awm": {
+      "width": 600,
+      "height": 360,
+      "triangles": 320,
+      "projectedPixels": [
+        504,
+        173.24186284446705
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 23068,
+      "visibleBounds": [
+        48,
+        93,
+        551,
+        266
+      ],
+      "bytes": 6118
+    },
+    "frag": {
+      "width": 600,
+      "height": 360,
+      "triangles": 140,
+      "projectedPixels": [
+        252.30665555599782,
+        237.60000000000002
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 36321,
+      "visibleBounds": [
+        173,
+        61,
+        426,
+        298
+      ],
+      "bytes": 5898
+    },
+    "bren3": {
+      "width": 600,
+      "height": 360,
+      "triangles": 5820,
+      "projectedPixels": [
+        504,
+        216.7906028056788
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 33671,
+      "visibleBounds": [
+        48,
+        72,
+        551,
+        288
+      ],
+      "bytes": 10630
+    },
+    "apc9": {
+      "width": 600,
+      "height": 360,
+      "triangles": 4076,
+      "projectedPixels": [
+        345.6724472854699,
+        237.60000000000002
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 25683,
+      "visibleBounds": [
+        127,
+        61,
+        472,
+        298
+      ],
+      "bytes": 7332
+    },
+    "g28": {
+      "width": 600,
+      "height": 360,
+      "triangles": 9816,
+      "projectedPixels": [
+        504,
+        205.7312441545231
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 36080,
+      "visibleBounds": [
+        48,
+        77,
+        551,
+        282
+      ],
+      "bytes": 12164
+    },
+    "beretta1301": {
+      "width": 600,
+      "height": 360,
+      "triangles": 4248,
+      "projectedPixels": [
+        504,
+        151.21674025382697
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 29102,
+      "visibleBounds": [
+        48,
+        104,
+        551,
+        255
+      ],
+      "bytes": 10140
+    },
+    "evolys": {
+      "width": 600,
+      "height": 360,
+      "triangles": 8980,
+      "projectedPixels": [
+        504,
+        202.96752841588284
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 41561,
+      "visibleBounds": [
+        48,
+        79,
+        551,
+        281
+      ],
+      "bytes": 12804
+    },
+    "mrad": {
+      "width": 600,
+      "height": 360,
+      "triangles": 9744,
+      "projectedPixels": [
+        504,
+        160.29851579306404
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 31178,
+      "visibleBounds": [
+        48,
+        100,
+        551,
+        260
+      ],
+      "bytes": 11412
+    },
+    "armor": {
+      "width": 600,
+      "height": 360,
+      "triangles": 218,
+      "projectedPixels": [
+        301.6369717017329,
+        237.60000000000002
+      ],
+      "bodyOnly": true,
+      "decoded": true,
+      "contentPixels": 33618,
+      "visibleBounds": [
+        149,
+        64,
+        449,
+        298
+      ],
+      "bytes": 7200
+    }
+  }
+}

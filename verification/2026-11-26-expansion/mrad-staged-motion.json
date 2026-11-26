@@ -1,0 +1,37 @@
+[
+  {
+    "id": "mrad",
+    "progress": 0.05,
+    "phase": "magazine",
+    "mag": 3,
+    "reloadT": 2.6599999999999997
+  },
+  {
+    "id": "mrad",
+    "progress": 0.35,
+    "phase": "magazine",
+    "mag": 3,
+    "reloadT": 1.8199999999999998
+  },
+  {
+    "id": "mrad",
+    "progress": 0.55,
+    "phase": "magazine",
+    "mag": 3,
+    "reloadT": 1.2599999999999998
+  },
+  {
+    "id": "mrad",
+    "progress": 0.82,
+    "phase": "magazine",
+    "mag": 3,
+    "reloadT": 0.5040000000000001
+  },
+  {
+    "id": "mrad",
+    "progress": 0.98,
+    "phase": "magazine",
+    "mag": 3,
+    "reloadT": 0.05600000000000004
+  }
+]

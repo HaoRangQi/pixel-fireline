@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "taskId": "2026-11-26-maps-modern-arsenal",
+  "currentTodo": "最终构建与提交前文件清单",
+  "completedTodos": [
+    "T0-T8地图枪械与追加模式/操控实现及308项回归"
+  ],
+  "activeSlice": "最终整合与提交前准备",
+  "evidenceRefs": [
+    "verification/2026-11-26-combat/REPORT.md"
+  ],
+  "blockedOn": null,
+  "nextStep": "最终生产构建，引用/提交清单检查，清理QA保留8194",
+  "updatedAt": "2026-11-26"
+}

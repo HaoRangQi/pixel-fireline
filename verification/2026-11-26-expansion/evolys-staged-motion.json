@@ -1,0 +1,37 @@
+[
+  {
+    "id": "evolys",
+    "progress": 0.05,
+    "phase": "magazine",
+    "mag": 3,
+    "reloadT": 4.56
+  },
+  {
+    "id": "evolys",
+    "progress": 0.35,
+    "phase": "magazine",
+    "mag": 3,
+    "reloadT": 3.12
+  },
+  {
+    "id": "evolys",
+    "progress": 0.55,
+    "phase": "magazine",
+    "mag": 3,
+    "reloadT": 2.1599999999999997
+  },
+  {
+    "id": "evolys",
+    "progress": 0.82,
+    "phase": "magazine",
+    "mag": 3,
+    "reloadT": 0.8640000000000002
+  },
+  {
+    "id": "evolys",
+    "progress": 0.98,
+    "phase": "magazine",
+    "mag": 3,
+    "reloadT": 0.09600000000000009
+  }
+]

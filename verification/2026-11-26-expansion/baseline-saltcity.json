@@ -1,0 +1,20 @@
+[
+  {
+    "mapId": "saltcity",
+    "mapRoots": 1,
+    "mapObjects": 57,
+    "lamps": 6,
+    "navOrphans": [],
+    "nodes": 185,
+    "edges": 2164,
+    "colliders": 26,
+    "meshes": 30,
+    "chunks": 49,
+    "calls": 127,
+    "tris": 130976
+  },
+  {
+    "waited": 800
+  },
+  "/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/verification/2026-11-26-expansion/baseline-saltcity.png"
+]

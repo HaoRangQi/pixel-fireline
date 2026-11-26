@@ -1,0 +1,38 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+AttributeError: module 'build' has no attribute 'license_notices'
+✖ offline build carries the project license and both original MIT notices (41.425625ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 98.835125
+
+✖ failing tests:
+
+test at tools/build.test.cjs:6:1
+✖ offline build carries the project license and both original MIT notices (41.425625ms)
+  Error: Command failed: python3 -c import sys;sys.path.insert(0,"tools");import build;print(build.license_notices())
+  Traceback (most recent call last):
+    File "<string>", line 1, in <module>
+  AttributeError: module 'build' has no attribute 'license_notices'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:943:11)
+      at execFileSync (node:child_process:979:15)
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/build.test.cjs:7:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    status: 1,
+    signal: null,
+    output: [ null, '', `Traceback (most recent call last):\n  File "<string>", line 1, in <module>\nAttributeError: module 'build' has no attribute 'license_notices'\n` ],
+    pid: 34476,
+    stdout: '',
+    stderr: `Traceback (most recent call last):\n  File "<string>", line 1, in <module>\nAttributeError: module 'build' has no attribute 'license_notices'\n`
+  }

@@ -1,0 +1,322 @@
+{
+  "fixture": "Independent instrumented candidate. Scene/rule placement via QA fixture; F/W/Space/shoot use native CDP inputs.",
+  "scenes": [
+    {
+      "map": "saltcity",
+      "rules": {
+        "sens": 1,
+        "volume": 0.8,
+        "quality": 1,
+        "difficulty": "veteran",
+        "crosshair": "#a8ff8a",
+        "defSize": 12,
+        "atkSize": 12,
+        "respawnMode": "all",
+        "debugMode": true,
+        "mode": "bomb",
+        "weather": "rain",
+        "timeOfDay": "night",
+        "botTactics": "balanced",
+        "crosshairSize": 1,
+        "crosshairThickness": 2,
+        "crosshairGap": 6,
+        "crosshairOutline": true,
+        "crosshairGlow": true,
+        "crosshairDot": true,
+        "crosshairDynamic": false,
+        "mapId": "saltcity",
+        "uiScale": 1,
+        "showHints": true
+      },
+      "env": {
+        "weather": "rain",
+        "time": "night",
+        "particles": 420,
+        "lights": 2
+      },
+      "shot": "/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/verification/2026-11-26-environment/browser/saltcity-rain-night.png",
+      "performance": {
+        "frames": 184,
+        "mean": 16.65978260869566,
+        "p95": 18.200000000000728,
+        "max": 18.69999999999709,
+        "display": [
+          1280,
+          713,
+          2
+        ],
+        "internal": [
+          1600,
+          891
+        ],
+        "drawingBuffer": [
+          2560,
+          1426
+        ],
+        "calls": 189,
+        "triangles": 191654,
+        "mapRoots": 1,
+        "bots": 23,
+        "moving": 23,
+        "belowRoof": 0,
+        "particles": 420,
+        "error": ""
+      }
+    },
+    {
+      "map": "snowline",
+      "rules": {
+        "sens": 1,
+        "volume": 0.8,
+        "quality": 1,
+        "difficulty": "veteran",
+        "crosshair": "#a8ff8a",
+        "defSize": 12,
+        "atkSize": 12,
+        "respawnMode": "all",
+        "debugMode": true,
+        "mode": "bomb",
+        "weather": "snow",
+        "timeOfDay": "night",
+        "botTactics": "balanced",
+        "crosshairSize": 1,
+        "crosshairThickness": 2,
+        "crosshairGap": 6,
+        "crosshairOutline": true,
+        "crosshairGlow": true,
+        "crosshairDot": true,
+        "crosshairDynamic": false,
+        "mapId": "snowline",
+        "uiScale": 1,
+        "showHints": true
+      },
+      "env": {
+        "weather": "snow",
+        "time": "night",
+        "particles": 260,
+        "lights": 2
+      },
+      "shot": "/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/verification/2026-11-26-environment/browser/snowline-snow-night.png",
+      "performance": {
+        "frames": 184,
+        "mean": 16.661413043478245,
+        "p95": 18.5,
+        "max": 18.700000000004366,
+        "display": [
+          1280,
+          713,
+          2
+        ],
+        "internal": [
+          1600,
+          891
+        ],
+        "drawingBuffer": [
+          2560,
+          1426
+        ],
+        "calls": 195,
+        "triangles": 152305,
+        "mapRoots": 1,
+        "bots": 23,
+        "moving": 23,
+        "belowRoof": 0,
+        "particles": 260,
+        "error": ""
+      }
+    },
+    {
+      "map": "market",
+      "rules": {
+        "sens": 1,
+        "volume": 0.8,
+        "quality": 1,
+        "difficulty": "veteran",
+        "crosshair": "#a8ff8a",
+        "defSize": 12,
+        "atkSize": 12,
+        "respawnMode": "all",
+        "debugMode": true,
+        "mode": "bomb",
+        "weather": "rain",
+        "timeOfDay": "night",
+        "botTactics": "balanced",
+        "crosshairSize": 1,
+        "crosshairThickness": 2,
+        "crosshairGap": 6,
+        "crosshairOutline": true,
+        "crosshairGlow": true,
+        "crosshairDot": true,
+        "crosshairDynamic": false,
+        "mapId": "market",
+        "uiScale": 1,
+        "showHints": true
+      },
+      "env": {
+        "weather": "rain",
+        "time": "night",
+        "particles": 420,
+        "lights": 2
+      },
+      "shot": "/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/verification/2026-11-26-environment/browser/market-rain-night.png",
+      "performance": {
+        "frames": 184,
+        "mean": 16.67391304347826,
+        "p95": 18.5,
+        "max": 18.69999999999709,
+        "display": [
+          1280,
+          713,
+          2
+        ],
+        "internal": [
+          1600,
+          891
+        ],
+        "drawingBuffer": [
+          2560,
+          1426
+        ],
+        "calls": 207,
+        "triangles": 155728,
+        "mapRoots": 1,
+        "bots": 23,
+        "moving": 22,
+        "belowRoof": 0,
+        "particles": 420,
+        "error": ""
+      }
+    },
+    {
+      "map": "pinefall",
+      "rules": {
+        "sens": 1,
+        "volume": 0.8,
+        "quality": 1,
+        "difficulty": "veteran",
+        "crosshair": "#a8ff8a",
+        "defSize": 12,
+        "atkSize": 12,
+        "respawnMode": "all",
+        "debugMode": true,
+        "mode": "bomb",
+        "weather": "fog",
+        "timeOfDay": "day",
+        "botTactics": "balanced",
+        "crosshairSize": 1,
+        "crosshairThickness": 2,
+        "crosshairGap": 6,
+        "crosshairOutline": true,
+        "crosshairGlow": true,
+        "crosshairDot": true,
+        "crosshairDynamic": false,
+        "mapId": "pinefall",
+        "uiScale": 1,
+        "showHints": true
+      },
+      "env": {
+        "weather": "fog",
+        "time": "day",
+        "lights": 0
+      },
+      "shot": "/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/verification/2026-11-26-environment/browser/pinefall-fog-day.png",
+      "performance": {
+        "frames": 184,
+        "mean": 16.67391304347826,
+        "p95": 18.599999999998545,
+        "max": 18.69999999999709,
+        "display": [
+          1280,
+          713,
+          2
+        ],
+        "internal": [
+          1600,
+          891
+        ],
+        "drawingBuffer": [
+          2560,
+          1426
+        ],
+        "calls": 126,
+        "triangles": 95598,
+        "mapRoots": 1,
+        "bots": 23,
+        "moving": 23,
+        "belowRoof": 0,
+        "particles": 0,
+        "error": ""
+      }
+    },
+    {
+      "map": "tidal",
+      "rules": {
+        "sens": 1,
+        "volume": 0.8,
+        "quality": 1,
+        "difficulty": "veteran",
+        "crosshair": "#a8ff8a",
+        "defSize": 12,
+        "atkSize": 12,
+        "respawnMode": "all",
+        "debugMode": true,
+        "mode": "bomb",
+        "weather": "snow",
+        "timeOfDay": "day",
+        "botTactics": "balanced",
+        "crosshairSize": 1,
+        "crosshairThickness": 2,
+        "crosshairGap": 6,
+        "crosshairOutline": true,
+        "crosshairGlow": true,
+        "crosshairDot": true,
+        "crosshairDynamic": false,
+        "mapId": "tidal",
+        "uiScale": 1,
+        "showHints": true
+      },
+      "env": {
+        "weather": "snow",
+        "time": "day",
+        "particles": 260,
+        "lights": 0
+      },
+      "shot": "/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/verification/2026-11-26-environment/browser/tidal-snow-day.png",
+      "performance": {
+        "frames": 184,
+        "mean": 16.667391304347802,
+        "p95": 18.5,
+        "max": 18.700000000004366,
+        "display": [
+          1280,
+          713,
+          2
+        ],
+        "internal": [
+          1600,
+          891
+        ],
+        "drawingBuffer": [
+          2560,
+          1426
+        ],
+        "calls": 126,
+        "triangles": 86117,
+        "mapRoots": 1,
+        "bots": 23,
+        "moving": 23,
+        "belowRoof": 0,
+        "particles": 260,
+        "error": ""
+      }
+    }
+  ],
+  "device": {
+    "internal": [
+      1600,
+      891
+    ],
+    "quality": 1,
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)"
+  }
+}

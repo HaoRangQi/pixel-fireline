@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-11-26T22:35:33.303662+08:00",
+  "url": "http://127.0.0.1:8194/",
+  "httpStatus": 200,
+  "bytes": 2498186,
+  "cacheControl": "no-store, max-age=0",
+  "indexEqualsCurrentSourceBuild": true,
+  "httpEqualsIndex": true,
+  "candidateEqualsProductionAfterRemovingSingleQAExport": true,
+  "productionHasQAExport": false,
+  "lastSourceChange": "2026-11-26T21:17:14.920546+08:00",
+  "fullRegression": {
+    "tests": 335,
+    "passed": 335,
+    "failed": 0,
+    "durationMs": 211169.474708,
+    "source": "final-tests-green.txt",
+    "reusedBecause": "Candidate and unchanged current game sources are byte-for-byte equal after removing one QA export line."
+  },
+  "buildTest": "build-check.txt",
+  "browser": {
+    "url": "http://127.0.0.1:8194/",
+    "maps": 11,
+    "weatherOptions": 4,
+    "timeOptions": 2,
+    "normalDebugMode": false,
+    "rainNightBombStart": true,
+    "nativeFKeyToggle": "夜战 · 雨天 · F 手电关",
+    "nextMatchSnapshotPreserved": true,
+    "sameMapFogDaySniperStart": true,
+    "errors": [],
+    "detail": "production-browser.json"
+  },
+  "inlineJavaScriptSyntax": "2 executable inline scripts passed node --check",
+  "documents": "document-check.json",
+  "aegisWorkspaceCheck": "passed",
+  "previewFinalState": "QA 8249/9549 closed; original 8194 HTTP200 retained; formal URL opened in Google Chrome"
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "requestedOutcome": "完成天气夜战与高台最终文档、COMMIT_PREP、正式构建及8194更新；跳落确认按用户要求延后",
+  "goal": "将已验收源码变成可用正式入口并提供准确完整的文档和提交边界",
+  "successEvidence": [
+    "335项当前源码回归与实机记录关联",
+    "文档本地链接与精选图片可用",
+    "正式index与源码及8194实体一致",
+    "实际正式页面开局、环境快照、F手电与两模式正常"
+  ],
+  "stopCondition": "上述证据齐全则done；缺证据为needs-verification；外部阻断为blocked；新功能超出范围则scope-exceeded",
+  "nonGoals": [
+    "不提交或推送",
+    "不修改其他游戏",
+    "不追加跳落验证"
+  ],
+  "scope": "FIRELINE交付文档/单文件/正式预览及必要共享美术教训",
+  "changeKinds": [
+    "documentation",
+    "build"
+  ],
+  "riskHints": [
+    "避免把旧308回归和旧8194当作当前版本"
+  ]
+}

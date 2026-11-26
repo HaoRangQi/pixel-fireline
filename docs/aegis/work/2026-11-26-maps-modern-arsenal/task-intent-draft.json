@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "requestedOutcome": "完成雪线BREN样板、首批3图4枪和第二批2图2枪及可玩构建与实景验收",
+  "goal": "完成雪线BREN样板、首批3图4枪和第二批2图2枪及可玩构建与实景验收",
+  "successEvidence": [],
+  "stopCondition": "Stop when success evidence is satisfied or a blocker/risk requires pause.",
+  "nonGoals": [],
+  "scope": "仅fireline及必要ART_DIRECTION结论；不提交推送；不干扰其他游戏",
+  "changeKinds": [
+    "feature"
+  ],
+  "riskHints": []
+}

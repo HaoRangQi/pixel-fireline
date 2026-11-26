@@ -1,0 +1,241 @@
+✖ harbor: two real stair entrances connect ground to a supported 2–3m firing deck (502.753417ms)
+✖ saltcity: two real stair entrances connect ground to a supported 2–3m firing deck (431.475625ms)
+✖ railyard: two real stair entrances connect ground to a supported 2–3m firing deck (165.510458ms)
+✖ snowline: two real stair entrances connect ground to a supported 2–3m firing deck (185.5825ms)
+✖ redcurtain: two real stair entrances connect ground to a supported 2–3m firing deck (191.947542ms)
+✖ greenhouse: two real stair entrances connect ground to a supported 2–3m firing deck (196.998083ms)
+✖ hydrodam: two real stair entrances connect ground to a supported 2–3m firing deck (143.209041ms)
+✖ market: two real stair entrances connect ground to a supported 2–3m firing deck (188.591375ms)
+✖ pinefall: two real stair entrances connect ground to a supported 2–3m firing deck (283.713666ms)
+✖ quarry: two real stair entrances connect ground to a supported 2–3m firing deck (226.526541ms)
+✖ tidal: two real stair entrances connect ground to a supported 2–3m firing deck (251.295542ms)
+✖ raised sides reject walking/climbing, jumping off lands on the lower floor, and flat movement stays flat (389.852084ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 0
+ℹ fail 12
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3234.324583
+
+✖ failing tests:
+
+test at fireline/tools/vertical-routes.test.cjs:21:21
+✖ harbor: two real stair entrances connect ground to a supported 2–3m firing deck (502.753417ms)
+  AssertionError [ERR_ASSERTION]: map has a playable raised route
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/vertical-routes.test.cjs:23:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at fireline/tools/vertical-routes.test.cjs:21:21
+✖ saltcity: two real stair entrances connect ground to a supported 2–3m firing deck (431.475625ms)
+  AssertionError [ERR_ASSERTION]: map has a playable raised route
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/vertical-routes.test.cjs:23:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at fireline/tools/vertical-routes.test.cjs:21:21
+✖ railyard: two real stair entrances connect ground to a supported 2–3m firing deck (165.510458ms)
+  AssertionError [ERR_ASSERTION]: map has a playable raised route
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/vertical-routes.test.cjs:23:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at fireline/tools/vertical-routes.test.cjs:21:21
+✖ snowline: two real stair entrances connect ground to a supported 2–3m firing deck (185.5825ms)
+  AssertionError [ERR_ASSERTION]: map has a playable raised route
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/vertical-routes.test.cjs:23:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at fireline/tools/vertical-routes.test.cjs:21:21
+✖ redcurtain: two real stair entrances connect ground to a supported 2–3m firing deck (191.947542ms)
+  AssertionError [ERR_ASSERTION]: map has a playable raised route
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/vertical-routes.test.cjs:23:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at fireline/tools/vertical-routes.test.cjs:21:21
+✖ greenhouse: two real stair entrances connect ground to a supported 2–3m firing deck (196.998083ms)
+  AssertionError [ERR_ASSERTION]: map has a playable raised route
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/vertical-routes.test.cjs:23:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at fireline/tools/vertical-routes.test.cjs:21:21
+✖ hydrodam: two real stair entrances connect ground to a supported 2–3m firing deck (143.209041ms)
+  AssertionError [ERR_ASSERTION]: map has a playable raised route
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/vertical-routes.test.cjs:23:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at fireline/tools/vertical-routes.test.cjs:21:21
+✖ market: two real stair entrances connect ground to a supported 2–3m firing deck (188.591375ms)
+  AssertionError [ERR_ASSERTION]: map has a playable raised route
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/vertical-routes.test.cjs:23:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at fireline/tools/vertical-routes.test.cjs:21:21
+✖ pinefall: two real stair entrances connect ground to a supported 2–3m firing deck (283.713666ms)
+  AssertionError [ERR_ASSERTION]: map has a playable raised route
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/vertical-routes.test.cjs:23:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at fireline/tools/vertical-routes.test.cjs:21:21
+✖ quarry: two real stair entrances connect ground to a supported 2–3m firing deck (226.526541ms)
+  AssertionError [ERR_ASSERTION]: map has a playable raised route
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/vertical-routes.test.cjs:23:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at fireline/tools/vertical-routes.test.cjs:21:21
+✖ tidal: two real stair entrances connect ground to a supported 2–3m firing deck (251.295542ms)
+  AssertionError [ERR_ASSERTION]: map has a playable raised route
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/vertical-routes.test.cjs:23:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at fireline/tools/vertical-routes.test.cjs:31:1
+✖ raised sides reject walking/climbing, jumping off lands on the lower floor, and flat movement stays flat (389.852084ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'undefined'
+  - 'function'
+  
+      at TestContext.<anonymous> (/Users/macos/Downloads/Projects/Games/cinderwatch/fireline/tools/vertical-routes.test.cjs:32:55)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'undefined',
+    expected: 'function',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

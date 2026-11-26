@@ -1,0 +1,253 @@
+[
+  {
+    "map": "harbor",
+    "seed": "0xF1AE",
+    "teamSize": 12,
+    "seconds": 45,
+    "tactics": "balanced",
+    "mode": "bomb",
+    "shots": 584,
+    "plants": 0,
+    "defuses": 0,
+    "blocked": 2,
+    "combatFrames": 7426,
+    "stationaryCombatFrames": 2381,
+    "closeTeamFrames": 2869,
+    "aliveFrames": 17802,
+    "movingFrames": 8258,
+    "stalledMoveFrames": 1,
+    "attackersReachedMid": [
+      "bot11",
+      "bot16",
+      "bot15",
+      "bot12",
+      "bot14",
+      "bot22"
+    ],
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "carried",
+        "atkMeanZ": -14.22
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -19.96
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -14.76
+      },
+      {
+        "t": 40,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -13.11
+      }
+    ],
+    "stalls": [],
+    "stationaryCombat": 0.3206,
+    "closeTeam": 0.1612,
+    "stalledMove": 0.0001,
+    "travel": [
+      89,
+      101.9,
+      111.2,
+      107.2,
+      113.9,
+      98.3,
+      86,
+      87.7,
+      102.9,
+      84.6,
+      104.7,
+      121.1,
+      98,
+      131.1,
+      116.4,
+      119.2,
+      138.1,
+      129.4,
+      106.1,
+      104.1,
+      104.9,
+      96.3,
+      108.9
+    ]
+  },
+  {
+    "map": "saltcity",
+    "seed": "0xF1AE",
+    "teamSize": 12,
+    "seconds": 45,
+    "tactics": "balanced",
+    "mode": "bomb",
+    "shots": 553,
+    "plants": 0,
+    "defuses": 0,
+    "blocked": 0,
+    "combatFrames": 6282,
+    "stationaryCombatFrames": 1303,
+    "closeTeamFrames": 1148,
+    "aliveFrames": 17865,
+    "movingFrames": 7730,
+    "stalledMoveFrames": 12,
+    "attackersReachedMid": [
+      "bot13",
+      "bot22",
+      "bot17",
+      "bot14",
+      "bot19",
+      "bot21",
+      "bot12",
+      "bot15",
+      "bot18",
+      "bot11"
+    ],
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "carried",
+        "atkMeanZ": -13.55
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -12.05
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -6.81
+      },
+      {
+        "t": 40,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -3.4
+      }
+    ],
+    "stalls": [],
+    "stationaryCombat": 0.2074,
+    "closeTeam": 0.0643,
+    "stalledMove": 0.0016,
+    "travel": [
+      66.1,
+      118.4,
+      97.7,
+      75.5,
+      93.4,
+      91.2,
+      48,
+      105.4,
+      96.4,
+      78.3,
+      95.4,
+      109,
+      116.4,
+      118.5,
+      115,
+      121.3,
+      110.5,
+      129.2,
+      114.6,
+      130.4,
+      116.8,
+      127.1,
+      125.4
+    ]
+  },
+  {
+    "map": "railyard",
+    "seed": "0xF1AE",
+    "teamSize": 12,
+    "seconds": 45,
+    "tactics": "balanced",
+    "mode": "bomb",
+    "shots": 769,
+    "plants": 0,
+    "defuses": 0,
+    "blocked": 0,
+    "combatFrames": 8690,
+    "stationaryCombatFrames": 2031,
+    "closeTeamFrames": 1431,
+    "aliveFrames": 16715,
+    "movingFrames": 6122,
+    "stalledMoveFrames": 0,
+    "attackersReachedMid": [
+      "bot12",
+      "bot15",
+      "bot19",
+      "bot18",
+      "bot17",
+      "bot11",
+      "bot16",
+      "bot21",
+      "bot22",
+      "bot14"
+    ],
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "carried",
+        "atkMeanZ": -12.27
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -16.51
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -10.29
+      },
+      {
+        "t": 40,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -14.52
+      }
+    ],
+    "stalls": [],
+    "stationaryCombat": 0.2337,
+    "closeTeam": 0.0856,
+    "stalledMove": 0,
+    "travel": [
+      82.3,
+      97.3,
+      93.5,
+      105.3,
+      105.9,
+      92.7,
+      100.2,
+      104.2,
+      89.4,
+      91.9,
+      95.7,
+      107.8,
+      107.4,
+      101.5,
+      120.9,
+      95.7,
+      107.5,
+      114.5,
+      96.5,
+      104.4,
+      107.3,
+      89.9,
+      99.5
+    ]
+  }
+]

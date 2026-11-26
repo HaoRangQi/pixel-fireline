@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "artifactKey": "integrated-qa",
+  "type": "verification",
+  "source": "verification/2026-11-26-combat/REPORT.md",
+  "summary": "308通过、150眼线、11图实际帧时与真实输入/截图",
+  "verifier": "root"
+}

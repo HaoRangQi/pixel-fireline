@@ -1,0 +1,37 @@
+[
+  {
+    "id": "beretta1301",
+    "progress": 0.05,
+    "phase": "insert",
+    "mag": 3,
+    "reloadT": 0.494
+  },
+  {
+    "id": "beretta1301",
+    "progress": 0.35,
+    "phase": "insert",
+    "mag": 3,
+    "reloadT": 0.338
+  },
+  {
+    "id": "beretta1301",
+    "progress": 0.55,
+    "phase": "insert",
+    "mag": 3,
+    "reloadT": 0.23399999999999999
+  },
+  {
+    "id": "beretta1301",
+    "progress": 0.82,
+    "phase": "insert",
+    "mag": 3,
+    "reloadT": 0.09360000000000003
+  },
+  {
+    "id": "beretta1301",
+    "progress": 0.98,
+    "phase": "insert",
+    "mag": 3,
+    "reloadT": 0.01040000000000001
+  }
+]

@@ -1,0 +1,55 @@
+// Outdoor battlefields keep the existing level floor; relief belongs to the visible perimeter.
+Object.assign(MAPS, {
+  pinefall: {
+    id:'pinefall',name:'松岚 · 山林观察站',subtitle:'PINEFALL / FOREST WATCH / CREEKSIDE',
+    brief:'松林沿溪岸展开，木桥与观察屋指向山谷。长步道适合远距离警戒，绕过中央岩脊可从木料棚侧面逼近；守住 A 观察站与 B 林务补给。',
+    terrain:'松林溪岸',environment:'forest',half:28,wallIn:27.3,
+    theme:{hemiSky:0xc6d9dc,hemiGround:0x839174,hemiInt:1.6,sunColor:0xffe3ae,sunInt:1.65,sunDir:[-0.52,0.76,-0.25],fillColor:0xb7d1d7,fillInt:0.8,fogColor:0xa8bdb6,fogDensity:0.0032,
+      skyTop:0x5c8eab,skyHor:0xc8d8d0,skySun:0xffe5b2,skyCloud:0xd8dfd7,skyCloudDark:0x9fb8bc,exposure:1.02,saturation:1.03,lampColor:0xffd49b,lampInt:90,mistAmb:0x78998b,mist:[-0.35,0.14,0.018,0.014]},
+    sites:{A:{x:-12.5,z:10,r:2.8,label:'A'},B:{x:18,z:11,r:2.8,label:'B'}},
+    playerSpawn:{x:0,z:25,yaw:0},spawns:{atk:mapSpawnRows(-1),def:mapSpawnRows(1)},spawnAreas:{atk:[-10,10,-26,-21],def:[-10,10,21,26]},
+    lamps:[{x:-12.5,y:3.2,z:5.3},{x:-12.5,y:3.2,z:15.6},{x:18,y:3.5,z:6.3},{x:18,y:3.5,z:16.6}],
+    navPoints:[...MAP_GRID_POINTS,[-24,-16],[-24,16],[-20,10],[-16,10],[-9,10],[-5,10],[-12.5,3],[-12.5,7],[-12.5,14],[-12.5,18],[10,11],[14,11],[18,4],[18,8],[18,15],[18,19],[26,11],[6,-15],[6,17]],
+    tactics:{defendPosts:{A:[[-15.5,10],[-12.5,13],[-9,10],[-12.5,7]],B:[[15,11],[18,14],[21,11],[18,8]],mid:[[-6,1],[6,1],[6,14],[-21,16],[25,1]]},
+      attackCover:{A:[[-20,10],[-12.5,7],[-9,10],[-12.5,13]],B:[[15,11],[18,8],[21,11],[18,14]]},
+      attackStage:{A:[[-20,4],[-12.5,7],[-9,10],[-12.5,13]],B:[[22,2],[18,8],[15,11],[18,14]]},
+      attackLanes:[[[-14,-21],[-24,-16],[-24,-5],[-24,6]],[[12,-21],[6,-15],[6,-6],[6,4]],[[18,-21],[25,-15],[25,-5],[22,2]]]},
+    build:()=>buildPinefallMap(),backdrop:()=>buildPinefallBackdrop(),
+  },
+});
+Object.assign(MAPS, {
+  quarry: {
+    id:'quarry',name:'赤砾 · 露天采石场',subtitle:'RED GRIT / OPEN QUARRY / LATE MORNING',
+    brief:'赭色岩层围住采场，输送架越过开阔碎石道。A 值班室与 B 破碎机区偏置相接；利用岩台反绕长线，在坑缘警戒平台观察远处采掘面。',
+    terrain:'层理岩壁采场',environment:'quarry',half:28,wallIn:27.3,
+    theme:{hemiSky:0xcbd8db,hemiGround:0xa58e73,hemiInt:1.55,sunColor:0xffdcaa,sunInt:1.8,sunDir:[-.5,.76,-.35],fillColor:0xb7cfd9,fillInt:.8,fogColor:0xbeb5a4,fogDensity:.0027,
+      skyTop:0x5f8ea8,skyHor:0xd4d8cb,skySun:0xffe4b8,skyCloud:0xe0dfd1,skyCloudDark:0xa6b8ba,exposure:1.0,saturation:1.02,lampColor:0xffd398,lampInt:90,mistAmb:0x9c9d8c,mist:[-.35,.12,.012,.01]},
+    sites:{A:{x:-17,z:6,r:2.8,label:'A'},B:{x:17,z:12,r:3,label:'B'}},
+    playerSpawn:{x:0,z:25,yaw:0},spawns:{atk:mapSpawnRows(-1),def:mapSpawnRows(1)},spawnAreas:{atk:[-10,10,-26,-21],def:[-10,10,21,26]},
+    lamps:[{x:-17,y:3.2,z:.3},{x:-17,y:3.2,z:12.7},{x:21,y:4,z:7},{x:14,y:4,z:17.3}],
+    navPoints:[...MAP_GRID_POINTS,[-26,-16],[-26,16],[-17,-2],[-17,2],[-17,10],[-17,15],[-24,6],[-20,6],[-12,6],[-8,6],[-16,-18],[-16,-14],[-16,-10],[-16,-6],[10,-15],[10,18],[17,8],[17,16],[23,12],[11,12],[-4,-14],[-4,-5],[4,-5],[4,5],[-6,14],[6,14]],
+    tactics:{defendPosts:{A:[[-20,6],[-17,10],[-14,6],[-17,2]],B:[[13,12],[17,16],[20,12],[17,8]],mid:[[6,-4],[-6,-4],[-6,14],[6,15],[10,1]]},
+      attackCover:{A:[[-20,6],[-17,2],[-14,6],[-17,10]],B:[[13,12],[17,8],[20,12],[17,16]]},
+      attackStage:{A:[[-23,-3],[-17,2],[-14,6],[-17,10]],B:[[17,1],[17,8],[13,12],[17,16]]},
+      attackLanes:[[[-14,-21],[-26,-16],[-26,-5],[-24,6]],[[12,-21],[6,-15],[6,-5],[6,5]],[[18,-21],[25,-16],[25,-5],[17,1]]]},
+    build:()=>buildQuarryMap(),backdrop:()=>buildQuarryBackdrop(),
+  },
+});
+Object.assign(MAPS, {
+  tidal: {
+    id:'tidal',name:'青屿 · 海岸哨站',subtitle:'TIDAL ISLET / COAST WATCH / SEA BREEZE',
+    brief:'白色灯塔守在海湾边，渔棚、礁石与旧无线电站形成错位通路。A 灯塔信号与 B 无线电站可互相支援，沿海长线暴露，穿过风化石墙能接近侧面。',
+    terrain:'海湾灯塔哨站',environment:'coastal',half:28,wallIn:27.3,
+    theme:{hemiSky:0xc5dce2,hemiGround:0x969c88,hemiInt:1.65,sunColor:0xffe6b9,sunInt:1.65,sunDir:[-.55,.7,-.38],fillColor:0xaecfdd,fillInt:.85,fogColor:0xb1cbd0,fogDensity:.0027,
+      skyTop:0x4d8eaf,skyHor:0xc9dfde,skySun:0xffe8c5,skyCloud:0xe0e9df,skyCloudDark:0x9abcc6,exposure:1.0,saturation:1.03,lampColor:0xffdca6,lampInt:85,mistAmb:0x86a7ad,mist:[-.35,.12,.015,.012]},
+    sites:{A:{x:-17,z:6,r:2.8,label:'A'},B:{x:18,z:10,r:2.8,label:'B'}},
+    playerSpawn:{x:0,z:25,yaw:0},spawns:{atk:mapSpawnRows(-1),def:mapSpawnRows(1)},spawnAreas:{atk:[-10,10,-26,-21],def:[-10,10,21,26]},
+    lamps:[{x:-16,y:3,z:-6.3},{x:-16,y:3,z:-14.7},{x:18,y:3.5,z:2.3},{x:18,y:3.5,z:16.5}],
+    navPoints:[...MAP_GRID_POINTS,[-25,-16],[-25,16],[-16,-18],[-16,-13],[-16,-8],[-16,-4],[-16,-3],[-16,1],[-17,3],[-21,6],[-13,6],[-17,9],[18,0],[18,4],[18,14],[18,18],[10,10],[14,10],[6,-16],[6,10],[-23,15],[-13,15],[-18,20],[24,-3]],
+    tactics:{defendPosts:{A:[[-21,6],[-17,3],[-13,6],[-17,9]],B:[[15,10],[18,14],[21,10],[18,6]],mid:[[-7,-2],[6,0],[6,14],[-9,14],[25,0]]},
+      attackCover:{A:[[-21,6],[-17,3],[-13,6],[-17,9]],B:[[15,10],[18,6],[21,10],[18,14]]},
+      attackStage:{A:[[-22,-3],[-17,3],[-13,6],[-17,9]],B:[[18,0],[18,6],[15,10],[18,14]]},
+      attackLanes:[[[-14,-21],[-25,-16],[-25,-5],[-24,3]],[[12,-21],[6,-16],[6,-7],[6,2]],[[18,-21],[25,-16],[25,-5],[18,0]]]},
+    build:()=>buildTidalMap(),backdrop:()=>buildTidalBackdrop(),
+  },
+});

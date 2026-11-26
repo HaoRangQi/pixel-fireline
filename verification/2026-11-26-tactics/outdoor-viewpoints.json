@@ -1,0 +1,203 @@
+{
+  "pinefall": [
+    {
+      "name": "spawn-landmark",
+      "from": [
+        0,
+        1.62,
+        25
+      ],
+      "lookAt": [
+        -4,
+        3,
+        -2
+      ]
+    },
+    {
+      "name": "creek-bank",
+      "from": [
+        -26,
+        1.62,
+        3
+      ],
+      "lookAt": [
+        -38,
+        -1.15,
+        5
+      ]
+    },
+    {
+      "name": "a-observation",
+      "from": [
+        -12.5,
+        1.62,
+        7.3
+      ],
+      "lookAt": [
+        -16,
+        1.2,
+        14.4
+      ]
+    },
+    {
+      "name": "b-supply",
+      "from": [
+        18,
+        1.62,
+        7.8
+      ],
+      "lookAt": [
+        22,
+        1.3,
+        13
+      ]
+    },
+    {
+      "name": "sniper-axis",
+      "from": [
+        6,
+        1.62,
+        -14
+      ],
+      "lookAt": [
+        6,
+        1.62,
+        17
+      ]
+    }
+  ],
+  "quarry": [
+    {
+      "name": "spawn-landmark",
+      "from": [
+        0,
+        1.62,
+        25
+      ],
+      "lookAt": [
+        -1,
+        4,
+        -2
+      ]
+    },
+    {
+      "name": "terraced-pit",
+      "from": [
+        26,
+        1.62,
+        13
+      ],
+      "lookAt": [
+        43,
+        -7,
+        16
+      ]
+    },
+    {
+      "name": "a-duty-office",
+      "from": [
+        -17,
+        1.62,
+        3
+      ],
+      "lookAt": [
+        -20,
+        1.4,
+        11.5
+      ]
+    },
+    {
+      "name": "b-crusher",
+      "from": [
+        17,
+        1.62,
+        11
+      ],
+      "lookAt": [
+        22,
+        3.8,
+        7
+      ]
+    },
+    {
+      "name": "sniper-axis",
+      "from": [
+        10,
+        1.62,
+        -15
+      ],
+      "lookAt": [
+        10,
+        1.62,
+        18
+      ]
+    }
+  ],
+  "tidal": [
+    {
+      "name": "spawn-landmark",
+      "from": [
+        0,
+        1.62,
+        25
+      ],
+      "lookAt": [
+        -15,
+        7,
+        13
+      ]
+    },
+    {
+      "name": "coast-bay",
+      "from": [
+        -26,
+        1.62,
+        4
+      ],
+      "lookAt": [
+        -44,
+        -2.2,
+        5
+      ]
+    },
+    {
+      "name": "a-lighthouse",
+      "from": [
+        -17,
+        1.62,
+        3
+      ],
+      "lookAt": [
+        -18,
+        7,
+        14
+      ]
+    },
+    {
+      "name": "b-radio",
+      "from": [
+        18,
+        1.62,
+        6
+      ],
+      "lookAt": [
+        22,
+        1.5,
+        14
+      ]
+    },
+    {
+      "name": "sniper-axis",
+      "from": [
+        -25,
+        1.62,
+        -16
+      ],
+      "lookAt": [
+        -25,
+        1.62,
+        16
+      ]
+    }
+  ]
+}

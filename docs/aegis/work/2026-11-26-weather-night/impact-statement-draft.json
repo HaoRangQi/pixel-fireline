@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "affectedLayers": [
+    "documentation",
+    "offline build",
+    "local preview"
+  ],
+  "owners": [
+    "29环境",
+    "30共享接地",
+    "39高台",
+    "51战斗",
+    "59/60 AI",
+    "61比赛",
+    "70/71 UI",
+    "90输入"
+  ],
+  "invariants": [
+    "玩法源码保持21:17通过候选",
+    "保留旧设置和比赛规则快照",
+    "其他游戏及第三方许可保持原状态"
+  ],
+  "compatBoundary": "本轮只同步既有实现文档和构建，不新增行为/API或并行状态；8194复用原服务",
+  "nonGoals": [
+    "不提交推送",
+    "不做跳落确认"
+  ]
+}

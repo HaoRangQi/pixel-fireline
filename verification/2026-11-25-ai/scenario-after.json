@@ -1,0 +1,251 @@
+[
+  {
+    "map": "harbor",
+    "shots": 750,
+    "plants": 0,
+    "defuses": 0,
+    "stationaryCombat": 0.27432292158157967,
+    "travel": [
+      279.6,
+      256.4,
+      308.4,
+      140.6,
+      264.3,
+      280,
+      243.6,
+      337.3,
+      344.1,
+      292.2,
+      328,
+      315.1,
+      290.6,
+      357.7,
+      248
+    ],
+    "blocked": 0,
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -15.842918840214962,
+        "alive": 13
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -18.634396641743447,
+        "alive": 12
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "carried",
+        "atkMeanZ": -10.056748176908044,
+        "alive": 11
+      },
+      {
+        "t": 40,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -12.056114154826309,
+        "alive": 12
+      },
+      {
+        "t": 50,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -11.957412817127343,
+        "alive": 11
+      },
+      {
+        "t": 60,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -13.04790817810666,
+        "alive": 12
+      },
+      {
+        "t": 70,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -7.521724642981171,
+        "alive": 11
+      },
+      {
+        "t": 80,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -12.442383014191165,
+        "alive": 12
+      }
+    ]
+  },
+  {
+    "map": "saltcity",
+    "shots": 746,
+    "plants": 1,
+    "defuses": 0,
+    "stationaryCombat": 0.22470103507185207,
+    "travel": [
+      323.5,
+      304,
+      300.1,
+      342.9,
+      290.1,
+      306.4,
+      294.7,
+      357.7,
+      306.3,
+      323,
+      317.8,
+      293.4,
+      315.6,
+      284.9,
+      274
+    ],
+    "blocked": 0,
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "carried",
+        "atkMeanZ": -12.824676424781101,
+        "alive": 13
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "carried",
+        "atkMeanZ": -13.943826642107577,
+        "alive": 14
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -7.66810653646017,
+        "alive": 14
+      },
+      {
+        "t": 40,
+        "phase": "live",
+        "bomb": "carried",
+        "atkMeanZ": -11.098019072464814,
+        "alive": 12
+      },
+      {
+        "t": 50,
+        "phase": "planted",
+        "bomb": "planted",
+        "atkMeanZ": -7.253262924626055,
+        "alive": 12
+      },
+      {
+        "t": 60,
+        "phase": "planted",
+        "bomb": "planted",
+        "atkMeanZ": -6.681248652825037,
+        "alive": 11
+      },
+      {
+        "t": 70,
+        "phase": "planted",
+        "bomb": "planted",
+        "atkMeanZ": -2.4501979032436116,
+        "alive": 10
+      },
+      {
+        "t": 80,
+        "phase": "planted",
+        "bomb": "planted",
+        "atkMeanZ": -8.824119683753278,
+        "alive": 14
+      }
+    ]
+  },
+  {
+    "map": "railyard",
+    "shots": 852,
+    "plants": 1,
+    "defuses": 0,
+    "stationaryCombat": 0.26848710990502034,
+    "travel": [
+      260.6,
+      273.2,
+      271.7,
+      293.8,
+      239.2,
+      212.6,
+      270.6,
+      323.9,
+      305.3,
+      282.9,
+      300.7,
+      286,
+      305.7,
+      331,
+      312.5
+    ],
+    "blocked": 0,
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "carried",
+        "atkMeanZ": -11.130160193643025,
+        "alive": 12
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -14.009437541891703,
+        "alive": 14
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -14.214466345961657,
+        "alive": 11
+      },
+      {
+        "t": 40,
+        "phase": "live",
+        "bomb": "carried",
+        "atkMeanZ": -2.145251432940451,
+        "alive": 12
+      },
+      {
+        "t": 50,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -13.630119200026826,
+        "alive": 14
+      },
+      {
+        "t": 60,
+        "phase": "live",
+        "bomb": "carried",
+        "atkMeanZ": -6.6308808522986435,
+        "alive": 12
+      },
+      {
+        "t": 70,
+        "phase": "planted",
+        "bomb": "planted",
+        "atkMeanZ": -9.902473261632922,
+        "alive": 13
+      },
+      {
+        "t": 80,
+        "phase": "planted",
+        "bomb": "planted",
+        "atkMeanZ": -7.894252894803135,
+        "alive": 12
+      }
+    ]
+  }
+]

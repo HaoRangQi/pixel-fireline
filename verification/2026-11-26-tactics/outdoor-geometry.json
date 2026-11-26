@@ -1,0 +1,92 @@
+{
+  "pinefall": {
+    "triangles": 37672,
+    "worldTriangles": 17042,
+    "meshes": 52,
+    "assets": 21,
+    "colliders": 153,
+    "navNodes": 214,
+    "navEdges": 2757,
+    "navOrphans": 0,
+    "portals": 7,
+    "ownedMaterials": 1,
+    "largest": [
+      {
+        "name": "pinefall-creek-valley",
+        "triangles": 19108
+      },
+      {
+        "name": "chunk",
+        "triangles": 1834
+      },
+      {
+        "name": "chunk",
+        "triangles": 1600
+      },
+      {
+        "name": "chunk",
+        "triangles": 1520
+      }
+    ]
+  },
+  "quarry": {
+    "triangles": 20472,
+    "worldTriangles": 14542,
+    "meshes": 51,
+    "assets": 15,
+    "colliders": 126,
+    "navNodes": 222,
+    "navEdges": 2977,
+    "navOrphans": 0,
+    "portals": 6,
+    "ownedMaterials": 0,
+    "largest": [
+      {
+        "name": "quarry-terraced-pit",
+        "triangles": 4410
+      },
+      {
+        "name": "chunk",
+        "triangles": 4078
+      },
+      {
+        "name": "chunk",
+        "triangles": 1696
+      },
+      {
+        "name": "chunk",
+        "triangles": 1520
+      }
+    ]
+  },
+  "tidal": {
+    "triangles": 28403,
+    "worldTriangles": 15848,
+    "meshes": 52,
+    "assets": 14,
+    "colliders": 203,
+    "navNodes": 216,
+    "navEdges": 2694,
+    "navOrphans": 0,
+    "portals": 7,
+    "ownedMaterials": 1,
+    "largest": [
+      {
+        "name": "tidal-bay-headlands",
+        "triangles": 11031
+      },
+      {
+        "name": "chunk",
+        "triangles": 2546
+      },
+      {
+        "name": "chunk",
+        "triangles": 2518
+      },
+      {
+        "name": "chunk",
+        "triangles": 2234
+      }
+    ]
+  }
+}

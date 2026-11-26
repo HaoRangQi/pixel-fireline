@@ -1,0 +1,5962 @@
+[
+  {
+    "map": "harbor",
+    "seed": "0xF1AE",
+    "teamSize": 12,
+    "seconds": 45,
+    "tactics": "balanced",
+    "mode": "sniper",
+    "shots": 115,
+    "plants": 0,
+    "defuses": 0,
+    "blocked": 0,
+    "combatFrames": 2843,
+    "stationaryCombatFrames": 2780,
+    "closeTeamFrames": 1021,
+    "aliveFrames": 13662,
+    "movingFrames": 9489,
+    "stalledMoveFrames": 0,
+    "attackersReachedMid": [],
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -20.17
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -19.04
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -12.55
+      },
+      {
+        "t": 40,
+        "phase": "matchover",
+        "bomb": "none",
+        "atkMeanZ": -19.72
+      }
+    ],
+    "stalls": [],
+    "stationaryCombat": 0.9778,
+    "closeTeam": 0.0747,
+    "stalledMove": 0,
+    "travel": [
+      82.5,
+      77.5,
+      81.9,
+      84.8,
+      86.5,
+      86.7,
+      79.9,
+      76.8,
+      77.1,
+      83.4,
+      92.3,
+      83.7,
+      81.1,
+      83.6,
+      77.1,
+      88.5,
+      90.9,
+      90.6,
+      83.2,
+      71.2,
+      93.2,
+      64.8,
+      71
+    ],
+    "units": [
+      {
+        "id": "bot0",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 3.02,
+        "z": 24.11,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -5.032872343529437,
+          -8.245723621216666
+        ],
+        "combat": 8.4,
+        "advance": 7.9,
+        "cover": 0,
+        "investigate": 14.5,
+        "idle": 0
+      },
+      {
+        "id": "bot1",
+        "team": "def",
+        "lane": 1,
+        "alive": false,
+        "x": -7.29,
+        "z": 5.37,
+        "kills": 4,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -6.661675633603567,
+          -12.666263077086079
+        ],
+        "combat": 6.7,
+        "advance": 11.5,
+        "cover": 2.4,
+        "investigate": 9,
+        "idle": 0
+      },
+      {
+        "id": "bot2",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 7.17,
+        "z": 24.09,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -10,
+          -3
+        ],
+        "combat": 5.6,
+        "advance": 11.4,
+        "cover": 2.2,
+        "investigate": 8.6,
+        "idle": 0
+      },
+      {
+        "id": "bot3",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 1.57,
+        "z": 14.16,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -7.371555607058584,
+          -10.038513426475888
+        ],
+        "combat": 7.4,
+        "advance": 6.5,
+        "cover": 0.8,
+        "investigate": 16.1,
+        "idle": 0
+      },
+      {
+        "id": "bot4",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 3.65,
+        "z": 23.93,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -19.2,
+          -2
+        ],
+        "combat": 4.5,
+        "advance": 13.3,
+        "cover": 1.1,
+        "investigate": 8.9,
+        "idle": 0
+      },
+      {
+        "id": "bot5",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 4.39,
+        "z": 22.2,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          10,
+          -3
+        ],
+        "combat": 6.3,
+        "advance": 9.7,
+        "cover": 2.8,
+        "investigate": 12.1,
+        "idle": 0
+      },
+      {
+        "id": "bot6",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 8.2,
+        "z": 26,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -19.2,
+          -2
+        ],
+        "combat": 5.9,
+        "advance": 10.6,
+        "cover": 0,
+        "investigate": 11.2,
+        "idle": 0.1
+      },
+      {
+        "id": "bot7",
+        "team": "def",
+        "lane": 1,
+        "alive": false,
+        "x": 4.38,
+        "z": 19.32,
+        "kills": 4,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -6.390271996897879,
+          -9.048923343384747
+        ],
+        "combat": 7.9,
+        "advance": 9,
+        "cover": 2,
+        "investigate": 10.1,
+        "idle": 0
+      },
+      {
+        "id": "bot8",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 11.43,
+        "z": 26,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -13,
+          4
+        ],
+        "combat": 6.6,
+        "advance": 8.4,
+        "cover": 0.3,
+        "investigate": 12.5,
+        "idle": 0.1
+      },
+      {
+        "id": "bot9",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 5.97,
+        "z": 21.65,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -5.989129252582953,
+          -8.533065558733348
+        ],
+        "combat": 6.6,
+        "advance": 9,
+        "cover": 2.4,
+        "investigate": 12.8,
+        "idle": 0
+      },
+      {
+        "id": "bot10",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 5.12,
+        "z": 20.65,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -5.5374930720767255,
+          -8.410201321008165
+        ],
+        "combat": 5.5,
+        "advance": 10.5,
+        "cover": 0,
+        "investigate": 14.9,
+        "idle": 0
+      },
+      {
+        "id": "bot11",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 4.46,
+        "z": -24.1,
+        "kills": 0,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          18,
+          4.8
+        ],
+        "combat": 4.1,
+        "advance": 15.4,
+        "cover": 2.1,
+        "investigate": 5.2,
+        "idle": 1.1
+      },
+      {
+        "id": "bot12",
+        "team": "atk",
+        "lane": 0,
+        "alive": false,
+        "x": 0.43,
+        "z": -21.5,
+        "kills": 4,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          0.7876819196716501,
+          11.836927039496082
+        ],
+        "combat": 6.6,
+        "advance": 7,
+        "cover": 1,
+        "investigate": 14.2,
+        "idle": 1
+      },
+      {
+        "id": "bot13",
+        "team": "atk",
+        "lane": -1,
+        "alive": false,
+        "x": -5.95,
+        "z": -9.66,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -7.294880555247026,
+          5.371724641281503
+        ],
+        "combat": 8.8,
+        "advance": 5.8,
+        "cover": 3.2,
+        "investigate": 15.2,
+        "idle": 0.9
+      },
+      {
+        "id": "bot14",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": -12.62,
+        "z": -26.19,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          12,
+          4
+        ],
+        "combat": 4.8,
+        "advance": 9.1,
+        "cover": 1,
+        "investigate": 11,
+        "idle": 2
+      },
+      {
+        "id": "bot15",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -4.17,
+        "z": -12.47,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -2.056407709212264,
+          24.083589485657612
+        ],
+        "combat": 5.3,
+        "advance": 5.9,
+        "cover": 1,
+        "investigate": 17.7,
+        "idle": 0.9
+      },
+      {
+        "id": "bot16",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -4.79,
+        "z": -8.69,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          0.6632403700469441,
+          22.63789970622412
+        ],
+        "combat": 4.9,
+        "advance": 13.7,
+        "cover": 0,
+        "investigate": 11.2,
+        "idle": 1.1
+      },
+      {
+        "id": "bot17",
+        "team": "atk",
+        "lane": 1,
+        "alive": false,
+        "x": -6.49,
+        "z": -8.71,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -3.1110535577486336,
+          16.3718978523236
+        ],
+        "combat": 3.5,
+        "advance": 11.3,
+        "cover": 1.1,
+        "investigate": 12.3,
+        "idle": 1.7
+      },
+      {
+        "id": "bot18",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": 3.64,
+        "z": -21.5,
+        "kills": 5,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          0,
+          1.5
+        ],
+        "combat": 6,
+        "advance": 8.5,
+        "cover": 0.3,
+        "investigate": 14.1,
+        "idle": 1.9
+      },
+      {
+        "id": "bot19",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": 6.5,
+        "z": -25.04,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -13,
+          4
+        ],
+        "combat": 8.9,
+        "advance": 5.2,
+        "cover": 0,
+        "investigate": 15.3,
+        "idle": 1.5
+      },
+      {
+        "id": "bot20",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 5.2,
+        "z": -14.25,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          0.09948398053796947,
+          12.608832090242682
+        ],
+        "combat": 3.9,
+        "advance": 15.9,
+        "cover": 0.3,
+        "investigate": 9,
+        "idle": 1.8
+      },
+      {
+        "id": "bot21",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": 1.9,
+        "z": -21.99,
+        "kills": 0,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          3,
+          3
+        ],
+        "combat": 7.3,
+        "advance": 8.8,
+        "cover": 0,
+        "investigate": 8.9,
+        "idle": 2.7
+      },
+      {
+        "id": "bot22",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": 5.32,
+        "z": -23.25,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -18,
+          4.8
+        ],
+        "combat": 5.8,
+        "advance": 8.2,
+        "cover": 1.9,
+        "investigate": 9.7,
+        "idle": 2.3
+      }
+    ],
+    "score": {
+      "def": 30,
+      "atk": 28
+    }
+  },
+  {
+    "map": "saltcity",
+    "seed": "0xF1AE",
+    "teamSize": 12,
+    "seconds": 45,
+    "tactics": "balanced",
+    "mode": "sniper",
+    "shots": 109,
+    "plants": 0,
+    "defuses": 0,
+    "blocked": 0,
+    "combatFrames": 2836,
+    "stationaryCombatFrames": 2743,
+    "closeTeamFrames": 1099,
+    "aliveFrames": 15483,
+    "movingFrames": 10484,
+    "stalledMoveFrames": 0,
+    "attackersReachedMid": [
+      "bot11",
+      "bot22",
+      "bot16",
+      "bot19"
+    ],
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -16.21
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -12.53
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -16.19
+      },
+      {
+        "t": 40,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -15.12
+      }
+    ],
+    "stalls": [],
+    "stationaryCombat": 0.9672,
+    "closeTeam": 0.071,
+    "stalledMove": 0,
+    "travel": [
+      99,
+      97.2,
+      95.8,
+      107.1,
+      101.4,
+      95.4,
+      96.8,
+      88.5,
+      105.2,
+      90.7,
+      82.9,
+      85.7,
+      90.5,
+      87.1,
+      85.9,
+      80.6,
+      95.6,
+      93,
+      78.1,
+      92.4,
+      86.5,
+      89.9,
+      88.2
+    ],
+    "units": [
+      {
+        "id": "bot0",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 12.26,
+        "z": 2.88,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -4.344731041397897,
+          -16.724918342770042
+        ],
+        "combat": 5.8,
+        "advance": 10.5,
+        "cover": 3.8,
+        "investigate": 14.9,
+        "idle": 0.1
+      },
+      {
+        "id": "bot1",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 16.05,
+        "z": 7.14,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          20,
+          -12
+        ],
+        "combat": 3.1,
+        "advance": 18.4,
+        "cover": 1.1,
+        "investigate": 7,
+        "idle": 5.5
+      },
+      {
+        "id": "bot2",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 4.12,
+        "z": 21.92,
+        "kills": 4,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -20,
+          -4
+        ],
+        "combat": 6,
+        "advance": 14.6,
+        "cover": 1.1,
+        "investigate": 10.4,
+        "idle": 0
+      },
+      {
+        "id": "bot3",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 12.3,
+        "z": 0.85,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          6.113304048924407,
+          -10.108298755429828
+        ],
+        "combat": 4.5,
+        "advance": 18.2,
+        "cover": 2.4,
+        "investigate": 9.9,
+        "idle": 0
+      },
+      {
+        "id": "bot4",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 8.46,
+        "z": 15.85,
+        "kills": 3,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -4.284938204996845,
+          -15.61229367009935
+        ],
+        "combat": 9.4,
+        "advance": 6.6,
+        "cover": 1.1,
+        "investigate": 21,
+        "idle": 0
+      },
+      {
+        "id": "bot5",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 12.58,
+        "z": 24.44,
+        "kills": 2,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": null,
+        "combat": 3.3,
+        "advance": 18.4,
+        "cover": 0.3,
+        "investigate": 6.9,
+        "idle": 0
+      },
+      {
+        "id": "bot6",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 15.61,
+        "z": -3.6,
+        "kills": 0,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -20,
+          0
+        ],
+        "combat": 4,
+        "advance": 16.7,
+        "cover": 4.2,
+        "investigate": 7.2,
+        "idle": 0
+      },
+      {
+        "id": "bot7",
+        "team": "def",
+        "lane": 1,
+        "alive": false,
+        "x": 11.93,
+        "z": 0.62,
+        "kills": 5,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -6.284474450808666,
+          -16.83893340725212
+        ],
+        "combat": 6.9,
+        "advance": 10.4,
+        "cover": 2.2,
+        "investigate": 12.6,
+        "idle": 0
+      },
+      {
+        "id": "bot8",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 9.94,
+        "z": 18.1,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -4.065460930037711,
+          -15.143780739269166
+        ],
+        "combat": 5.6,
+        "advance": 8.3,
+        "cover": 2.8,
+        "investigate": 18.4,
+        "idle": 0
+      },
+      {
+        "id": "bot9",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 11.39,
+        "z": -0.41,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": null,
+        "combat": 5.7,
+        "advance": 12.2,
+        "cover": 2.4,
+        "investigate": 11.7,
+        "idle": 0
+      },
+      {
+        "id": "bot10",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 8.88,
+        "z": 19.2,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -12,
+          0
+        ],
+        "combat": 6.7,
+        "advance": 10.7,
+        "cover": 0,
+        "investigate": 12,
+        "idle": 2.7
+      },
+      {
+        "id": "bot11",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": -6.21,
+        "z": -17,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          16,
+          4
+        ],
+        "combat": 5.8,
+        "advance": 10.4,
+        "cover": 2.4,
+        "investigate": 12.8,
+        "idle": 0.6
+      },
+      {
+        "id": "bot12",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -8.74,
+        "z": -22.51,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          0,
+          4
+        ],
+        "combat": 9.2,
+        "advance": 5.7,
+        "cover": 1,
+        "investigate": 18.3,
+        "idle": 0.9
+      },
+      {
+        "id": "bot13",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -18.05,
+        "z": -7.03,
+        "kills": 0,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -12,
+          4
+        ],
+        "combat": 5.3,
+        "advance": 16.5,
+        "cover": 3.1,
+        "investigate": 5.9,
+        "idle": 1.3
+      },
+      {
+        "id": "bot14",
+        "team": "atk",
+        "lane": 1,
+        "alive": false,
+        "x": 6.11,
+        "z": -10.11,
+        "kills": 4,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          16.430919074547546,
+          11.896936418174764
+        ],
+        "combat": 7.1,
+        "advance": 9.6,
+        "cover": 2.4,
+        "investigate": 12,
+        "idle": 1.5
+      },
+      {
+        "id": "bot15",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -7.35,
+        "z": -20.16,
+        "kills": 0,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -4,
+          0
+        ],
+        "combat": 8.2,
+        "advance": 9.7,
+        "cover": 1.9,
+        "investigate": 11.1,
+        "idle": 1.2
+      },
+      {
+        "id": "bot16",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -19.7,
+        "z": -7.83,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -20,
+          -8
+        ],
+        "combat": 3.8,
+        "advance": 13.8,
+        "cover": 1.1,
+        "investigate": 10.9,
+        "idle": 5.5
+      },
+      {
+        "id": "bot17",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": -5.04,
+        "z": -17.24,
+        "kills": 3,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          8.55419838148265,
+          18.475032710834974
+        ],
+        "combat": 9.8,
+        "advance": 8.9,
+        "cover": 3.2,
+        "investigate": 15.1,
+        "idle": 1.2
+      },
+      {
+        "id": "bot18",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -6.84,
+        "z": -18.61,
+        "kills": 5,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          0,
+          0
+        ],
+        "combat": 8,
+        "advance": 9.5,
+        "cover": 1,
+        "investigate": 11.6,
+        "idle": 1.9
+      },
+      {
+        "id": "bot19",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -19.4,
+        "z": -7.24,
+        "kills": 0,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -21,
+          -11
+        ],
+        "combat": 2.3,
+        "advance": 22.2,
+        "cover": 1.4,
+        "investigate": 1.5,
+        "idle": 4.7
+      },
+      {
+        "id": "bot20",
+        "team": "atk",
+        "lane": 1,
+        "alive": false,
+        "x": -3.38,
+        "z": -13.92,
+        "kills": 4,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          14.773805243786159,
+          -2.741462393338889
+        ],
+        "combat": 8.8,
+        "advance": 8.2,
+        "cover": 1,
+        "investigate": 15.2,
+        "idle": 1.9
+      },
+      {
+        "id": "bot21",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -3.88,
+        "z": -16.34,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          12.540705995398001,
+          -0.44946157596377834
+        ],
+        "combat": 8.4,
+        "advance": 8,
+        "cover": 0.6,
+        "investigate": 16.2,
+        "idle": 1.9
+      },
+      {
+        "id": "bot22",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -19.95,
+        "z": -3.35,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -14.74174029655157,
+          9.494261709500812
+        ],
+        "combat": 3.2,
+        "advance": 15.7,
+        "cover": 1,
+        "investigate": 7.4,
+        "idle": 7.7
+      }
+    ],
+    "score": {
+      "def": 30,
+      "atk": 28
+    }
+  },
+  {
+    "map": "railyard",
+    "seed": "0xF1AE",
+    "teamSize": 12,
+    "seconds": 45,
+    "tactics": "balanced",
+    "mode": "sniper",
+    "shots": 105,
+    "plants": 0,
+    "defuses": 0,
+    "blocked": 0,
+    "combatFrames": 2539,
+    "stationaryCombatFrames": 2521,
+    "closeTeamFrames": 650,
+    "aliveFrames": 9683,
+    "movingFrames": 5966,
+    "stalledMoveFrames": 0,
+    "attackersReachedMid": [],
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -18.47
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -16.73
+      },
+      {
+        "t": 30,
+        "phase": "matchover",
+        "bomb": "none",
+        "atkMeanZ": -18.12
+      },
+      {
+        "t": 40,
+        "phase": "matchover",
+        "bomb": "none",
+        "atkMeanZ": -18.12
+      }
+    ],
+    "stalls": [],
+    "stationaryCombat": 0.9929,
+    "closeTeam": 0.0671,
+    "stalledMove": 0,
+    "travel": [
+      49.2,
+      53.5,
+      51.7,
+      55.6,
+      57.4,
+      49.7,
+      51.2,
+      59.3,
+      47,
+      56.2,
+      52.4,
+      56.8,
+      53,
+      54,
+      56.2,
+      58.6,
+      59.3,
+      51.7,
+      52.2,
+      54.9,
+      53.3,
+      55.1,
+      56.5
+    ],
+    "units": [
+      {
+        "id": "bot0",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": 2.19,
+        "z": 19.87,
+        "kills": 4,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -16,
+          -4
+        ],
+        "combat": 7.1,
+        "advance": 7.2,
+        "cover": 0,
+        "investigate": 6,
+        "idle": 0
+      },
+      {
+        "id": "bot1",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": -4.56,
+        "z": 21.81,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -4.74957296083753,
+          -10.427531798487486
+        ],
+        "combat": 7,
+        "advance": 6.2,
+        "cover": 2.5,
+        "investigate": 6.1,
+        "idle": 0
+      },
+      {
+        "id": "bot2",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 6.12,
+        "z": 12.59,
+        "kills": 0,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          4.504028513428895,
+          -13.401620855028519
+        ],
+        "combat": 4.8,
+        "advance": 7.5,
+        "cover": 0,
+        "investigate": 6.6,
+        "idle": 0
+      },
+      {
+        "id": "bot3",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 8.54,
+        "z": 19.85,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          16,
+          -4
+        ],
+        "combat": 3.9,
+        "advance": 10.3,
+        "cover": 0.1,
+        "investigate": 4.6,
+        "idle": 0
+      },
+      {
+        "id": "bot4",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 5.69,
+        "z": 18.39,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          8.91602475161045,
+          -14.805488072168753
+        ],
+        "combat": 6.3,
+        "advance": 6.9,
+        "cover": 0,
+        "investigate": 8.6,
+        "idle": 0
+      },
+      {
+        "id": "bot5",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 9.2,
+        "z": 21.85,
+        "kills": 4,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          12,
+          0
+        ],
+        "combat": 5.3,
+        "advance": 6.1,
+        "cover": 0,
+        "investigate": 7.4,
+        "idle": 0
+      },
+      {
+        "id": "bot6",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": -11.55,
+        "z": 16.46,
+        "kills": 1,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          -16,
+          -4
+        ],
+        "combat": 3.8,
+        "advance": 10.1,
+        "cover": 2.4,
+        "investigate": 2.5,
+        "idle": 0
+      },
+      {
+        "id": "bot7",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": -7.14,
+        "z": 18.79,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -3.9208116410005687,
+          -8.889857787854638
+        ],
+        "combat": 5.6,
+        "advance": 3.4,
+        "cover": 1.9,
+        "investigate": 11,
+        "idle": 0
+      },
+      {
+        "id": "bot8",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": 5.39,
+        "z": 15.93,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          6.186334467655607,
+          -16.293692358410205
+        ],
+        "combat": 6.1,
+        "advance": 5.4,
+        "cover": 2.1,
+        "investigate": 5.3,
+        "idle": 0
+      },
+      {
+        "id": "bot9",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 10.18,
+        "z": 22.53,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          16.57271956065953,
+          -9.804058217040371
+        ],
+        "combat": 6.4,
+        "advance": 4.3,
+        "cover": 1.3,
+        "investigate": 10,
+        "idle": 0
+      },
+      {
+        "id": "bot10",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 7.06,
+        "z": 18.25,
+        "kills": 0,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          6.063081935424221,
+          -14.62217500268634
+        ],
+        "combat": 4.7,
+        "advance": 8.2,
+        "cover": 0,
+        "investigate": 5.9,
+        "idle": 0
+      },
+      {
+        "id": "bot11",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": -6.8,
+        "z": -20.11,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          16,
+          0
+        ],
+        "combat": 5.5,
+        "advance": 5.7,
+        "cover": 1,
+        "investigate": 8.7,
+        "idle": 0.9
+      },
+      {
+        "id": "bot12",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -3.47,
+        "z": -21.29,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          4,
+          0
+        ],
+        "combat": 6.1,
+        "advance": 5.1,
+        "cover": 1,
+        "investigate": 8.4,
+        "idle": 1.3
+      },
+      {
+        "id": "bot13",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -11.85,
+        "z": -14.99,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -16,
+          0
+        ],
+        "combat": 6.5,
+        "advance": 8.2,
+        "cover": 0,
+        "investigate": 6.4,
+        "idle": 0.8
+      },
+      {
+        "id": "bot14",
+        "team": "atk",
+        "lane": 1,
+        "alive": false,
+        "x": 14.38,
+        "z": -10.15,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          16,
+          4
+        ],
+        "combat": 4.3,
+        "advance": 9.9,
+        "cover": 0,
+        "investigate": 5.2,
+        "idle": 1.5
+      },
+      {
+        "id": "bot15",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -8.06,
+        "z": -17.1,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -4,
+          0
+        ],
+        "combat": 5.4,
+        "advance": 7.8,
+        "cover": 0,
+        "investigate": 8.1,
+        "idle": 0.5
+      },
+      {
+        "id": "bot16",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -4.73,
+        "z": -10.08,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -4.831906628084472,
+          23.009054078856927
+        ],
+        "combat": 4.8,
+        "advance": 8.9,
+        "cover": 1,
+        "investigate": 6,
+        "idle": 1.2
+      },
+      {
+        "id": "bot17",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 8.25,
+        "z": -13.33,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          9.1617164002944,
+          21.032295833185625
+        ],
+        "combat": 5.5,
+        "advance": 6.1,
+        "cover": 1,
+        "investigate": 7.8,
+        "idle": 1.5
+      },
+      {
+        "id": "bot18",
+        "team": "atk",
+        "lane": 0,
+        "alive": false,
+        "x": -3.89,
+        "z": -8.02,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -4.534032957860385,
+          19.664955194347655
+        ],
+        "combat": 5.5,
+        "advance": 7.2,
+        "cover": 0,
+        "investigate": 6.8,
+        "idle": 1.5
+      },
+      {
+        "id": "bot19",
+        "team": "atk",
+        "lane": -1,
+        "alive": false,
+        "x": 7.89,
+        "z": -11.14,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          2.793708915421199,
+          18.883005918539254
+        ],
+        "combat": 5.9,
+        "advance": 6.5,
+        "cover": 2.3,
+        "investigate": 6.9,
+        "idle": 1.3
+      },
+      {
+        "id": "bot20",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": -6.75,
+        "z": -25.49,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          16,
+          4
+        ],
+        "combat": 3.1,
+        "advance": 10.8,
+        "cover": 0.2,
+        "investigate": 3.3,
+        "idle": 1.6
+      },
+      {
+        "id": "bot21",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -6.47,
+        "z": -22.81,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -4,
+          4
+        ],
+        "combat": 4.7,
+        "advance": 5.1,
+        "cover": 1.4,
+        "investigate": 8.5,
+        "idle": 2.2
+      },
+      {
+        "id": "bot22",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": 11.51,
+        "z": -17.86,
+        "kills": 6,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          8.805806617999409,
+          18.754170229902314
+        ],
+        "combat": 7.8,
+        "advance": 4,
+        "cover": 0,
+        "investigate": 11.6,
+        "idle": 1.6
+      }
+    ],
+    "score": {
+      "def": 26,
+      "atk": 30
+    }
+  },
+  {
+    "map": "snowline",
+    "seed": "0xF1AE",
+    "teamSize": 12,
+    "seconds": 45,
+    "tactics": "balanced",
+    "mode": "sniper",
+    "shots": 105,
+    "plants": 0,
+    "defuses": 0,
+    "blocked": 0,
+    "combatFrames": 2586,
+    "stationaryCombatFrames": 2572,
+    "closeTeamFrames": 816,
+    "aliveFrames": 13055,
+    "movingFrames": 8890,
+    "stalledMoveFrames": 0,
+    "attackersReachedMid": [
+      "bot21",
+      "bot18",
+      "bot22",
+      "bot17"
+    ],
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -19.35
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -14.47
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -19.41
+      },
+      {
+        "t": 40,
+        "phase": "matchover",
+        "bomb": "none",
+        "atkMeanZ": -12.73
+      }
+    ],
+    "stalls": [],
+    "stationaryCombat": 0.9946,
+    "closeTeam": 0.0625,
+    "stalledMove": 0,
+    "travel": [
+      80.5,
+      78.4,
+      77.2,
+      82.5,
+      80.5,
+      77.4,
+      74.2,
+      78.8,
+      70,
+      86.9,
+      87,
+      79.2,
+      73,
+      81.3,
+      70.2,
+      58.2,
+      78.8,
+      78.9,
+      67.1,
+      68.4,
+      83.9,
+      75.6,
+      78.1
+    ],
+    "units": [
+      {
+        "id": "bot0",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 4.55,
+        "z": -3.8,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -6.798709481291973,
+          -15.549806637199769
+        ],
+        "combat": 7.1,
+        "advance": 11.7,
+        "cover": 0,
+        "investigate": 10.2,
+        "idle": 0
+      },
+      {
+        "id": "bot1",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 14.02,
+        "z": 2.49,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          16,
+          -4
+        ],
+        "combat": 6.5,
+        "advance": 11.5,
+        "cover": 2.7,
+        "investigate": 8.3,
+        "idle": 0
+      },
+      {
+        "id": "bot2",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": -5.84,
+        "z": 3.86,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -17.74767331424178,
+          -2.2416288629497547
+        ],
+        "combat": 6.3,
+        "advance": 6.3,
+        "cover": 3.2,
+        "investigate": 13.5,
+        "idle": 0
+      },
+      {
+        "id": "bot3",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 8.62,
+        "z": 2.19,
+        "kills": 6,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          20,
+          -4
+        ],
+        "combat": 6.1,
+        "advance": 6.7,
+        "cover": 0,
+        "investigate": 16.2,
+        "idle": 0
+      },
+      {
+        "id": "bot4",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 16.99,
+        "z": 4.74,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          14.812485966980724,
+          -16.350868232868176
+        ],
+        "combat": 6.2,
+        "advance": 5,
+        "cover": 1.1,
+        "investigate": 16.7,
+        "idle": 0
+      },
+      {
+        "id": "bot5",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 6.96,
+        "z": 17.74,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          20,
+          0
+        ],
+        "combat": 5.4,
+        "advance": 10.8,
+        "cover": 1.1,
+        "investigate": 11.7,
+        "idle": 0.1
+      },
+      {
+        "id": "bot6",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -1.23,
+        "z": 9.18,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -12,
+          -4
+        ],
+        "combat": 5.6,
+        "advance": 10,
+        "cover": 0,
+        "investigate": 10.4,
+        "idle": 0
+      },
+      {
+        "id": "bot7",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 5.54,
+        "z": 18.55,
+        "kills": 5,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          12,
+          -4
+        ],
+        "combat": 5.4,
+        "advance": 9.2,
+        "cover": 3.4,
+        "investigate": 10.9,
+        "idle": 0.1
+      },
+      {
+        "id": "bot8",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": 10.16,
+        "z": -3.04,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          9.311213544850117,
+          -19.33901169282387
+        ],
+        "combat": 7.6,
+        "advance": 5.2,
+        "cover": 1.1,
+        "investigate": 14.2,
+        "idle": 0
+      },
+      {
+        "id": "bot9",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 7.31,
+        "z": 2.19,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          16,
+          0
+        ],
+        "combat": 4.6,
+        "advance": 9.9,
+        "cover": 1.1,
+        "investigate": 13.4,
+        "idle": 0.1
+      },
+      {
+        "id": "bot10",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": -3.28,
+        "z": 5.08,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -16,
+          -4
+        ],
+        "combat": 4.6,
+        "advance": 9.3,
+        "cover": 4.8,
+        "investigate": 11.5,
+        "idle": 0
+      },
+      {
+        "id": "bot11",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": -8.01,
+        "z": -16.5,
+        "kills": 3,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          10.158909476801474,
+          -3.0382049334630183
+        ],
+        "combat": 7.3,
+        "advance": 5.9,
+        "cover": 2.4,
+        "investigate": 15.9,
+        "idle": 0.5
+      },
+      {
+        "id": "bot12",
+        "team": "atk",
+        "lane": 0,
+        "alive": false,
+        "x": -4.24,
+        "z": -12.48,
+        "kills": 5,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          15.321506640752531,
+          2.7339817557788795
+        ],
+        "combat": 5.9,
+        "advance": 6.9,
+        "cover": 1.6,
+        "investigate": 12.1,
+        "idle": 0.6
+      },
+      {
+        "id": "bot13",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -11.9,
+        "z": -9.8,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -3.279522697632015,
+          5.080715953551974
+        ],
+        "combat": 4.9,
+        "advance": 9,
+        "cover": 1.6,
+        "investigate": 12.4,
+        "idle": 1.1
+      },
+      {
+        "id": "bot14",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": -9.68,
+        "z": -18.25,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": null,
+        "combat": 4.4,
+        "advance": 6.9,
+        "cover": 1,
+        "investigate": 12.2,
+        "idle": 1.4
+      },
+      {
+        "id": "bot15",
+        "team": "atk",
+        "lane": 0,
+        "alive": false,
+        "x": -5.91,
+        "z": -15.96,
+        "kills": 3,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          4,
+          4
+        ],
+        "combat": 6.1,
+        "advance": 7.9,
+        "cover": 2.4,
+        "investigate": 7.7,
+        "idle": 1.3
+      },
+      {
+        "id": "bot16",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -4.27,
+        "z": -10.52,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          7.8912682543008845,
+          -0.39212767203277976
+        ],
+        "combat": 6,
+        "advance": 12.8,
+        "cover": 0.2,
+        "investigate": 8.4,
+        "idle": 1.6
+      },
+      {
+        "id": "bot17",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": -6.22,
+        "z": -2.64,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          15.321506640752531,
+          2.7339817557788795
+        ],
+        "combat": 5.5,
+        "advance": 5.9,
+        "cover": 1,
+        "investigate": 15.3,
+        "idle": 1.4
+      },
+      {
+        "id": "bot18",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -10.58,
+        "z": -15.96,
+        "kills": 4,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          0,
+          7
+        ],
+        "combat": 5.3,
+        "advance": 8.5,
+        "cover": 0,
+        "investigate": 9.9,
+        "idle": 2.3
+      },
+      {
+        "id": "bot19",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -11.66,
+        "z": -17.22,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -16,
+          3.5
+        ],
+        "combat": 4.8,
+        "advance": 7.9,
+        "cover": 1,
+        "investigate": 10.7,
+        "idle": 1.6
+      },
+      {
+        "id": "bot20",
+        "team": "atk",
+        "lane": 1,
+        "alive": false,
+        "x": 20.06,
+        "z": -9.67,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          6.909309243667597,
+          11.618969384700359
+        ],
+        "combat": 3.3,
+        "advance": 13.5,
+        "cover": 4.4,
+        "investigate": 6.3,
+        "idle": 1.4
+      },
+      {
+        "id": "bot21",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -4.8,
+        "z": -3.28,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          15.321506640752531,
+          2.7339817557788795
+        ],
+        "combat": 6.1,
+        "advance": 3.7,
+        "cover": 0.5,
+        "investigate": 16.9,
+        "idle": 1.7
+      },
+      {
+        "id": "bot22",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -11.77,
+        "z": -20.38,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          8.955016796467648,
+          0.6034241735968826
+        ],
+        "combat": 3.5,
+        "advance": 15.4,
+        "cover": 3.6,
+        "investigate": 4.6,
+        "idle": 2
+      }
+    ],
+    "score": {
+      "def": 30,
+      "atk": 24
+    }
+  },
+  {
+    "map": "redcurtain",
+    "seed": "0xF1AE",
+    "teamSize": 12,
+    "seconds": 45,
+    "tactics": "balanced",
+    "mode": "sniper",
+    "shots": 104,
+    "plants": 0,
+    "defuses": 0,
+    "blocked": 0,
+    "combatFrames": 2703,
+    "stationaryCombatFrames": 2670,
+    "closeTeamFrames": 459,
+    "aliveFrames": 13648,
+    "movingFrames": 9158,
+    "stalledMoveFrames": 2,
+    "attackersReachedMid": [
+      "bot22",
+      "bot13",
+      "bot19",
+      "bot16",
+      "bot18"
+    ],
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -18.46
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -12.72
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -13.3
+      },
+      {
+        "t": 40,
+        "phase": "matchover",
+        "bomb": "none",
+        "atkMeanZ": -8.23
+      }
+    ],
+    "stalls": [],
+    "stationaryCombat": 0.9878,
+    "closeTeam": 0.0336,
+    "stalledMove": 0.0002,
+    "travel": [
+      73.5,
+      81.9,
+      73.6,
+      73.9,
+      81.9,
+      86.4,
+      63.3,
+      80.5,
+      73.5,
+      89,
+      77.5,
+      85.4,
+      72.3,
+      99.1,
+      88.5,
+      76.4,
+      77.4,
+      81.3,
+      80.7,
+      84.6,
+      72,
+      80.7,
+      90.1
+    ],
+    "units": [
+      {
+        "id": "bot0",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 8.32,
+        "z": 20.99,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -16,
+          -3
+        ],
+        "combat": 5.3,
+        "advance": 10.2,
+        "cover": 3.5,
+        "investigate": 8.2,
+        "idle": 0
+      },
+      {
+        "id": "bot1",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 8.75,
+        "z": 22.45,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -4.994964129478973,
+          -7.263060618415157
+        ],
+        "combat": 4.7,
+        "advance": 10.1,
+        "cover": 1.1,
+        "investigate": 11.4,
+        "idle": 0.1
+      },
+      {
+        "id": "bot2",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": 10.63,
+        "z": 15.27,
+        "kills": 4,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -8.49143573609918,
+          -10.408242743857006
+        ],
+        "combat": 7.1,
+        "advance": 9.9,
+        "cover": 1.1,
+        "investigate": 9.4,
+        "idle": 0
+      },
+      {
+        "id": "bot3",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 4.89,
+        "z": 19.5,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -3.4926554200626594,
+          -7.8692524540677695
+        ],
+        "combat": 7.2,
+        "advance": 7,
+        "cover": 3.5,
+        "investigate": 12.5,
+        "idle": 0
+      },
+      {
+        "id": "bot4",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": 7.81,
+        "z": 17.17,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -7.342911801003327,
+          -11.062288642811861
+        ],
+        "combat": 6.6,
+        "advance": 11.5,
+        "cover": 0.2,
+        "investigate": 10.7,
+        "idle": 0
+      },
+      {
+        "id": "bot5",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 16.8,
+        "z": 7.15,
+        "kills": 3,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          16,
+          4
+        ],
+        "combat": 3.4,
+        "advance": 13.8,
+        "cover": 0,
+        "investigate": 9.5,
+        "idle": 6.6
+      },
+      {
+        "id": "bot6",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": 7.67,
+        "z": 21.88,
+        "kills": 3,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          -16,
+          -3
+        ],
+        "combat": 7.7,
+        "advance": 8.4,
+        "cover": 1.1,
+        "investigate": 8.4,
+        "idle": 0.3
+      },
+      {
+        "id": "bot7",
+        "team": "def",
+        "lane": 1,
+        "alive": false,
+        "x": 5.32,
+        "z": 13,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          4.029169492065931,
+          -14.405095198143911
+        ],
+        "combat": 8.5,
+        "advance": 4.9,
+        "cover": 0.1,
+        "investigate": 17.5,
+        "idle": 0
+      },
+      {
+        "id": "bot8",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": 11.17,
+        "z": 17.52,
+        "kills": 1,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          -4.2174747017324625,
+          -10.281930026950466
+        ],
+        "combat": 5,
+        "advance": 12.1,
+        "cover": 1.9,
+        "investigate": 5.8,
+        "idle": 0
+      },
+      {
+        "id": "bot9",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 16.99,
+        "z": 4.34,
+        "kills": 1,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          17,
+          -2
+        ],
+        "combat": 2.4,
+        "advance": 14.1,
+        "cover": 2.4,
+        "investigate": 8.9,
+        "idle": 5.4
+      },
+      {
+        "id": "bot10",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": -7.01,
+        "z": 18.59,
+        "kills": 1,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          -12,
+          4
+        ],
+        "combat": 6.1,
+        "advance": 11.1,
+        "cover": 1.1,
+        "investigate": 8.9,
+        "idle": 0
+      },
+      {
+        "id": "bot11",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": -10.78,
+        "z": -23.99,
+        "kills": 0,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          13,
+          5
+        ],
+        "combat": 3.4,
+        "advance": 16.5,
+        "cover": 0,
+        "investigate": 6.5,
+        "idle": 0.8
+      },
+      {
+        "id": "bot12",
+        "team": "atk",
+        "lane": 0,
+        "alive": false,
+        "x": -7.34,
+        "z": -11.06,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          9.669834456079936,
+          18.14051501782226
+        ],
+        "combat": 7.2,
+        "advance": 9.8,
+        "cover": 0,
+        "investigate": 9.9,
+        "idle": 0.9
+      },
+      {
+        "id": "bot13",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -19.15,
+        "z": 9.42,
+        "kills": 5,
+        "deaths": 0,
+        "routeI": 0,
+        "goal": [
+          -6.786985564616084,
+          18.627938413418626
+        ],
+        "combat": 6.8,
+        "advance": 6,
+        "cover": 2.4,
+        "investigate": 20.7,
+        "idle": 0.4
+      },
+      {
+        "id": "bot14",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 3.82,
+        "z": -15.42,
+        "kills": 5,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          6.151027758901124,
+          19.42430190541277
+        ],
+        "combat": 4.6,
+        "advance": 14,
+        "cover": 0,
+        "investigate": 10,
+        "idle": 1.7
+      },
+      {
+        "id": "bot15",
+        "team": "atk",
+        "lane": 0,
+        "alive": false,
+        "x": -5.46,
+        "z": -10.61,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          7.807276607138689,
+          17.168600578238994
+        ],
+        "combat": 7.3,
+        "advance": 11.4,
+        "cover": 1,
+        "investigate": 9,
+        "idle": 1.1
+      },
+      {
+        "id": "bot16",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -16.55,
+        "z": -3.35,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -16,
+          -3
+        ],
+        "combat": 3.9,
+        "advance": 19.9,
+        "cover": 0,
+        "investigate": 0.5,
+        "idle": 2.8
+      },
+      {
+        "id": "bot17",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": -8.24,
+        "z": -5.46,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -7.430788560661415,
+          18.347734203918343
+        ],
+        "combat": 6.2,
+        "advance": 8.2,
+        "cover": 0.8,
+        "investigate": 13.4,
+        "idle": 1.6
+      },
+      {
+        "id": "bot18",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -4.84,
+        "z": -2.43,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          7.807276607138689,
+          17.168600578238994
+        ],
+        "combat": 6.7,
+        "advance": 10.3,
+        "cover": 1,
+        "investigate": 10.9,
+        "idle": 1.4
+      },
+      {
+        "id": "bot19",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -19.97,
+        "z": -5.6,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -20,
+          0
+        ],
+        "combat": 2.5,
+        "advance": 19.3,
+        "cover": 1,
+        "investigate": 3.1,
+        "idle": 4.4
+      },
+      {
+        "id": "bot20",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": -5.29,
+        "z": -16.25,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          16,
+          4
+        ],
+        "combat": 6.9,
+        "advance": 9.1,
+        "cover": 2,
+        "investigate": 10.2,
+        "idle": 2
+      },
+      {
+        "id": "bot21",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -7.72,
+        "z": -4.63,
+        "kills": 4,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          11.166145936288483,
+          17.519667247272892
+        ],
+        "combat": 9.1,
+        "advance": 3.9,
+        "cover": 0,
+        "investigate": 18.6,
+        "idle": 1.7
+      },
+      {
+        "id": "bot22",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -6.01,
+        "z": -14.61,
+        "kills": 3,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -7.007348722004072,
+          18.58546875641516
+        ],
+        "combat": 5.6,
+        "advance": 12.2,
+        "cover": 2.4,
+        "investigate": 11.6,
+        "idle": 1.6
+      }
+    ],
+    "score": {
+      "def": 24,
+      "atk": 30
+    }
+  },
+  {
+    "map": "greenhouse",
+    "seed": "0xF1AE",
+    "teamSize": 12,
+    "seconds": 45,
+    "tactics": "balanced",
+    "mode": "sniper",
+    "shots": 101,
+    "plants": 0,
+    "defuses": 0,
+    "blocked": 0,
+    "combatFrames": 2747,
+    "stationaryCombatFrames": 2443,
+    "closeTeamFrames": 1011,
+    "aliveFrames": 14946,
+    "movingFrames": 10252,
+    "stalledMoveFrames": 0,
+    "attackersReachedMid": [
+      "bot14",
+      "bot20"
+    ],
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -13.05
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -18.78
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -18.98
+      },
+      {
+        "t": 40,
+        "phase": "matchover",
+        "bomb": "none",
+        "atkMeanZ": -10.81
+      }
+    ],
+    "stalls": [],
+    "stationaryCombat": 0.8893,
+    "closeTeam": 0.0676,
+    "stalledMove": 0,
+    "travel": [
+      100,
+      79.9,
+      104.3,
+      75.3,
+      91.1,
+      90,
+      98.2,
+      78.3,
+      103.7,
+      91.2,
+      91.1,
+      93.8,
+      80.5,
+      90.6,
+      87.9,
+      92.2,
+      106.3,
+      94.5,
+      88.1,
+      71.2,
+      74,
+      81.2,
+      115.6
+    ],
+    "units": [
+      {
+        "id": "bot0",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -13.46,
+        "z": 7.83,
+        "kills": 1,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          13.723348680126374,
+          -3.811058291357852
+        ],
+        "combat": 7.5,
+        "advance": 10.9,
+        "cover": 0,
+        "investigate": 18.4,
+        "idle": 0
+      },
+      {
+        "id": "bot1",
+        "team": "def",
+        "lane": 1,
+        "alive": false,
+        "x": 3.66,
+        "z": 11.24,
+        "kills": 5,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          -9.976913024000948,
+          -19.634945414365784
+        ],
+        "combat": 5.3,
+        "advance": 9.3,
+        "cover": 2.2,
+        "investigate": 11,
+        "idle": 0
+      },
+      {
+        "id": "bot2",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -14.69,
+        "z": 18.36,
+        "kills": 5,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -20,
+          -4
+        ],
+        "combat": 6.5,
+        "advance": 12.5,
+        "cover": 0,
+        "investigate": 14.7,
+        "idle": 0
+      },
+      {
+        "id": "bot3",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": -8.67,
+        "z": 25.61,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          12,
+          0
+        ],
+        "combat": 8.9,
+        "advance": 11,
+        "cover": 3.9,
+        "investigate": 6.8,
+        "idle": 0
+      },
+      {
+        "id": "bot4",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -15.32,
+        "z": 15.44,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -12,
+          -4
+        ],
+        "combat": 4.2,
+        "advance": 16.3,
+        "cover": 1.8,
+        "investigate": 7.6,
+        "idle": 0.9
+      },
+      {
+        "id": "bot5",
+        "team": "def",
+        "lane": 1,
+        "alive": false,
+        "x": -6.81,
+        "z": 21.43,
+        "kills": 3,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          16,
+          0
+        ],
+        "combat": 4.8,
+        "advance": 13.9,
+        "cover": 0,
+        "investigate": 11.2,
+        "idle": 0
+      },
+      {
+        "id": "bot6",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -15.42,
+        "z": 13.37,
+        "kills": 4,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -16,
+          0
+        ],
+        "combat": 4.9,
+        "advance": 8.6,
+        "cover": 3.4,
+        "investigate": 19.9,
+        "idle": 0
+      },
+      {
+        "id": "bot7",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 2.05,
+        "z": 18.67,
+        "kills": 2,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          13.101406907772471,
+          -11.156010220298837
+        ],
+        "combat": 5.6,
+        "advance": 13.2,
+        "cover": 1.3,
+        "investigate": 7.6,
+        "idle": 0
+      },
+      {
+        "id": "bot8",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": -15.6,
+        "z": 13.2,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -17,
+          -3
+        ],
+        "combat": 6.8,
+        "advance": 10.1,
+        "cover": 2.4,
+        "investigate": 15.8,
+        "idle": 0.2
+      },
+      {
+        "id": "bot9",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": -3.63,
+        "z": 23.6,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          16,
+          -4
+        ],
+        "combat": 6.8,
+        "advance": 8.8,
+        "cover": 3.5,
+        "investigate": 14.6,
+        "idle": 0
+      },
+      {
+        "id": "bot10",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -16,
+        "z": 7.31,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -16,
+          0
+        ],
+        "combat": 4.3,
+        "advance": 17,
+        "cover": 1.1,
+        "investigate": 6.1,
+        "idle": 5.2
+      },
+      {
+        "id": "bot11",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 10.97,
+        "z": -18.66,
+        "kills": 0,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          16,
+          0
+        ],
+        "combat": 4.5,
+        "advance": 19.8,
+        "cover": 0,
+        "investigate": 5.3,
+        "idle": 1.1
+      },
+      {
+        "id": "bot12",
+        "team": "atk",
+        "lane": 0,
+        "alive": false,
+        "x": 11.69,
+        "z": -6.28,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -3.547040106976177,
+          22.488248256884035
+        ],
+        "combat": 6.1,
+        "advance": 14,
+        "cover": 2.5,
+        "investigate": 7.1,
+        "idle": 1.1
+      },
+      {
+        "id": "bot13",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -13.38,
+        "z": -16.08,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -16,
+          4
+        ],
+        "combat": 4.2,
+        "advance": 8.2,
+        "cover": 3.9,
+        "investigate": 16.1,
+        "idle": 1.3
+      },
+      {
+        "id": "bot14",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 11.07,
+        "z": -3.96,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -13.947288135758381,
+          8.116053332002405
+        ],
+        "combat": 8.3,
+        "advance": 11.8,
+        "cover": 0,
+        "investigate": 12.3,
+        "idle": 1.4
+      },
+      {
+        "id": "bot15",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": 13.01,
+        "z": -6.34,
+        "kills": 5,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -6.813958510352933,
+          21.42583312407112
+        ],
+        "combat": 7.7,
+        "advance": 11.5,
+        "cover": 0,
+        "investigate": 13.8,
+        "idle": 0.8
+      },
+      {
+        "id": "bot16",
+        "team": "atk",
+        "lane": -1,
+        "alive": false,
+        "x": -14.77,
+        "z": -8.52,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -17.329778800304297,
+          7.475998788683892
+        ],
+        "combat": 4.7,
+        "advance": 16.1,
+        "cover": 0.3,
+        "investigate": 11.2,
+        "idle": 1.5
+      },
+      {
+        "id": "bot17",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 12.49,
+        "z": -8.64,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          0.7246422883672177,
+          21.827283869457744
+        ],
+        "combat": 6.9,
+        "advance": 15.4,
+        "cover": 0,
+        "investigate": 10.2,
+        "idle": 1.3
+      },
+      {
+        "id": "bot18",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": 14.97,
+        "z": -7.03,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          3.8278016968453685,
+          11.311640561696525
+        ],
+        "combat": 5.2,
+        "advance": 15.1,
+        "cover": 1.5,
+        "investigate": 7,
+        "idle": 1.9
+      },
+      {
+        "id": "bot19",
+        "team": "atk",
+        "lane": -1,
+        "alive": false,
+        "x": -13.22,
+        "z": -18.63,
+        "kills": 0,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -12.396821965714466,
+          -17.94925957263704
+        ],
+        "combat": 5.7,
+        "advance": 9.4,
+        "cover": 4.8,
+        "investigate": 10.1,
+        "idle": 1.4
+      },
+      {
+        "id": "bot20",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 13.99,
+        "z": -2.96,
+        "kills": 4,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -13.976520219434082,
+          7.943512075243401
+        ],
+        "combat": 8.3,
+        "advance": 10.2,
+        "cover": 0,
+        "investigate": 10.1,
+        "idle": 2.2
+      },
+      {
+        "id": "bot21",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": 11.27,
+        "z": -22.82,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          0,
+          4
+        ],
+        "combat": 5.8,
+        "advance": 8.7,
+        "cover": 0,
+        "investigate": 13.6,
+        "idle": 2.5
+      },
+      {
+        "id": "bot22",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -14.34,
+        "z": -10.76,
+        "kills": 2,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -16.941979972184768,
+          -2.3270903505974605
+        ],
+        "combat": 3.4,
+        "advance": 15.2,
+        "cover": 3.1,
+        "investigate": 13.5,
+        "idle": 1.6
+      }
+    ],
+    "score": {
+      "def": 30,
+      "atk": 28
+    }
+  },
+  {
+    "map": "hydrodam",
+    "seed": "0xF1AE",
+    "teamSize": 12,
+    "seconds": 45,
+    "tactics": "balanced",
+    "mode": "sniper",
+    "shots": 103,
+    "plants": 0,
+    "defuses": 0,
+    "blocked": 0,
+    "combatFrames": 2529,
+    "stationaryCombatFrames": 2417,
+    "closeTeamFrames": 933,
+    "aliveFrames": 11796,
+    "movingFrames": 7506,
+    "stalledMoveFrames": 0,
+    "attackersReachedMid": [],
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -20.92
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -22.32
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -16.99
+      },
+      {
+        "t": 40,
+        "phase": "matchover",
+        "bomb": "none",
+        "atkMeanZ": -16.41
+      }
+    ],
+    "stalls": [],
+    "stationaryCombat": 0.9557,
+    "closeTeam": 0.0791,
+    "stalledMove": 0,
+    "travel": [
+      79.4,
+      70.3,
+      79.2,
+      64.1,
+      71.5,
+      71.9,
+      65.6,
+      73.2,
+      73.7,
+      70.8,
+      64.5,
+      77.7,
+      54.6,
+      51.4,
+      73.2,
+      76.2,
+      64,
+      44.5,
+      57.9,
+      53.4,
+      81.5,
+      59.4,
+      64.2
+    ],
+    "units": [
+      {
+        "id": "bot0",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 2.45,
+        "z": 11.2,
+        "kills": 4,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -12.95211232157753,
+          -14.903883219088543
+        ],
+        "combat": 6,
+        "advance": 9.6,
+        "cover": 1.1,
+        "investigate": 11.7,
+        "idle": 0
+      },
+      {
+        "id": "bot1",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 11.94,
+        "z": 16.28,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -9.733934104843762,
+          -11.7438795817108
+        ],
+        "combat": 5.8,
+        "advance": 11.4,
+        "cover": 1.9,
+        "investigate": 6.2,
+        "idle": 0
+      },
+      {
+        "id": "bot2",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -5.72,
+        "z": 8.42,
+        "kills": 4,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -9.593333377393025,
+          -18.98278952473147
+        ],
+        "combat": 5.2,
+        "advance": 7.5,
+        "cover": 2.5,
+        "investigate": 13.1,
+        "idle": 0
+      },
+      {
+        "id": "bot3",
+        "team": "def",
+        "lane": 1,
+        "alive": false,
+        "x": 15.45,
+        "z": 3.93,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          16,
+          0
+        ],
+        "combat": 6,
+        "advance": 9.3,
+        "cover": 2.4,
+        "investigate": 7.8,
+        "idle": 0
+      },
+      {
+        "id": "bot4",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": -13.19,
+        "z": 1.95,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -11.44531409375563,
+          -16.68616911474484
+        ],
+        "combat": 5.1,
+        "advance": 7,
+        "cover": 3.7,
+        "investigate": 11.6,
+        "idle": 0
+      },
+      {
+        "id": "bot5",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 7.38,
+        "z": 24.71,
+        "kills": 6,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          16,
+          0
+        ],
+        "combat": 4.7,
+        "advance": 6.7,
+        "cover": 1.9,
+        "investigate": 11.9,
+        "idle": 0.1
+      },
+      {
+        "id": "bot6",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -0.12,
+        "z": 16.7,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -14.780988838797242,
+          -13.543946631879288
+        ],
+        "combat": 6.8,
+        "advance": 8.3,
+        "cover": 1.5,
+        "investigate": 8.7,
+        "idle": 0
+      },
+      {
+        "id": "bot7",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 14.34,
+        "z": 4.37,
+        "kills": 3,
+        "deaths": 0,
+        "routeI": 0,
+        "goal": [
+          14.644015261802405,
+          -12.469368173161328
+        ],
+        "combat": 2.6,
+        "advance": 9.1,
+        "cover": 2.4,
+        "investigate": 14.4,
+        "idle": 2.8
+      },
+      {
+        "id": "bot8",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -10.13,
+        "z": 5.97,
+        "kills": 0,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -12.316792386740424,
+          -17.939581404610134
+        ],
+        "combat": 5.9,
+        "advance": 8,
+        "cover": 2.4,
+        "investigate": 11.9,
+        "idle": 0
+      },
+      {
+        "id": "bot9",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 12.21,
+        "z": 13.69,
+        "kills": 3,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -8.79153158788948,
+          -14.029423864896115
+        ],
+        "combat": 8.8,
+        "advance": 6.5,
+        "cover": 2,
+        "investigate": 11,
+        "idle": 0
+      },
+      {
+        "id": "bot10",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -1.63,
+        "z": 19.43,
+        "kills": 2,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -11.548216769772102,
+          -14.393879647361302
+        ],
+        "combat": 10.5,
+        "advance": 6.1,
+        "cover": 1,
+        "investigate": 10.7,
+        "idle": 0
+      },
+      {
+        "id": "bot11",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 8.93,
+        "z": -19.76,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          16,
+          4
+        ],
+        "combat": 3.9,
+        "advance": 12.5,
+        "cover": 0.2,
+        "investigate": 8,
+        "idle": 0.6
+      },
+      {
+        "id": "bot12",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -8.3,
+        "z": -16.54,
+        "kills": 0,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          0,
+          4
+        ],
+        "combat": 3.3,
+        "advance": 13.8,
+        "cover": 0,
+        "investigate": 0.1,
+        "idle": 2
+      },
+      {
+        "id": "bot13",
+        "team": "atk",
+        "lane": -1,
+        "alive": false,
+        "x": -8.8,
+        "z": -17.44,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -5.419406727885237,
+          11.447406189666985
+        ],
+        "combat": 5.2,
+        "advance": 7,
+        "cover": 3.4,
+        "investigate": 5.6,
+        "idle": 1.3
+      },
+      {
+        "id": "bot14",
+        "team": "atk",
+        "lane": 1,
+        "alive": false,
+        "x": -12.81,
+        "z": -10.99,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -5.615334533538663,
+          11.336334731395638
+        ],
+        "combat": 5.9,
+        "advance": 5.4,
+        "cover": 1,
+        "investigate": 14.8,
+        "idle": 1.2
+      },
+      {
+        "id": "bot15",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -19.61,
+        "z": -13.69,
+        "kills": 4,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -5.888364561373169,
+          8.42254401109533
+        ],
+        "combat": 5.6,
+        "advance": 6.6,
+        "cover": 3.1,
+        "investigate": 12.2,
+        "idle": 0.7
+      },
+      {
+        "id": "bot16",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -13.49,
+        "z": -11.48,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -5.419406727885237,
+          11.447406189666985
+        ],
+        "combat": 6.6,
+        "advance": 5.7,
+        "cover": 0,
+        "investigate": 12,
+        "idle": 1
+      },
+      {
+        "id": "bot17",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 0.38,
+        "z": -23.29,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          12,
+          0
+        ],
+        "combat": 7.9,
+        "advance": 5.3,
+        "cover": 2,
+        "investigate": 5.2,
+        "idle": 1.7
+      },
+      {
+        "id": "bot18",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -10.61,
+        "z": -17.65,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          0,
+          0
+        ],
+        "combat": 2.7,
+        "advance": 8.5,
+        "cover": 4.1,
+        "investigate": 4.9,
+        "idle": 1.9
+      },
+      {
+        "id": "bot19",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -8.2,
+        "z": -15.5,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -0.5951025272878655,
+          19.131243989470917
+        ],
+        "combat": 5.8,
+        "advance": 9.1,
+        "cover": 0.7,
+        "investigate": 4.6,
+        "idle": 1.9
+      },
+      {
+        "id": "bot20",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 12.86,
+        "z": -12.88,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          15.447162788026397,
+          3.9298176255994566
+        ],
+        "combat": 2.2,
+        "advance": 18,
+        "cover": 0,
+        "investigate": 3.4,
+        "idle": 1.8
+      },
+      {
+        "id": "bot21",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -8.52,
+        "z": -21.05,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -4,
+          0
+        ],
+        "combat": 3.8,
+        "advance": 9.7,
+        "cover": 0,
+        "investigate": 6.2,
+        "idle": 2.4
+      },
+      {
+        "id": "bot22",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -7.35,
+        "z": -12.27,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          12.564315574340448,
+          11.904433301579662
+        ],
+        "combat": 5.6,
+        "advance": 8.2,
+        "cover": 0,
+        "investigate": 9.2,
+        "idle": 2.3
+      }
+    ],
+    "score": {
+      "def": 30,
+      "atk": 15
+    }
+  },
+  {
+    "map": "market",
+    "seed": "0xF1AE",
+    "teamSize": 12,
+    "seconds": 45,
+    "tactics": "balanced",
+    "mode": "sniper",
+    "shots": 89,
+    "plants": 0,
+    "defuses": 0,
+    "blocked": 0,
+    "combatFrames": 2378,
+    "stationaryCombatFrames": 2306,
+    "closeTeamFrames": 619,
+    "aliveFrames": 13730,
+    "movingFrames": 9920,
+    "stalledMoveFrames": 2,
+    "attackersReachedMid": [
+      "bot20"
+    ],
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -16.67
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -19.17
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -16.77
+      },
+      {
+        "t": 40,
+        "phase": "matchover",
+        "bomb": "none",
+        "atkMeanZ": -20.47
+      }
+    ],
+    "stalls": [],
+    "stationaryCombat": 0.9697,
+    "closeTeam": 0.0451,
+    "stalledMove": 0.0002,
+    "travel": [
+      104.5,
+      81.4,
+      85.4,
+      79.3,
+      97.2,
+      83.6,
+      89.6,
+      81.6,
+      90.5,
+      88.3,
+      93.3,
+      92.7,
+      73.3,
+      91.2,
+      81.8,
+      80.8,
+      87.4,
+      73.8,
+      79.8,
+      97.3,
+      69.4,
+      65.7,
+      97
+    ],
+    "units": [
+      {
+        "id": "bot0",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -13.78,
+        "z": -2.13,
+        "kills": 2,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -19.451905544582473,
+          -18.431892898299814
+        ],
+        "combat": 5,
+        "advance": 12.3,
+        "cover": 1.1,
+        "investigate": 15,
+        "idle": 0
+      },
+      {
+        "id": "bot1",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": -2.44,
+        "z": 7.4,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          14.760559625301045,
+          -5.3988098254129575
+        ],
+        "combat": 7.1,
+        "advance": 5.8,
+        "cover": 2,
+        "investigate": 15.4,
+        "idle": 0
+      },
+      {
+        "id": "bot2",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -5.86,
+        "z": 12.07,
+        "kills": 4,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          8.689708233968762,
+          -8.579043713782518
+        ],
+        "combat": 8.2,
+        "advance": 8,
+        "cover": 2.4,
+        "investigate": 14.6,
+        "idle": 0
+      },
+      {
+        "id": "bot3",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": -5.82,
+        "z": 14.52,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          16,
+          0
+        ],
+        "combat": 8.3,
+        "advance": 6.5,
+        "cover": 0,
+        "investigate": 15.4,
+        "idle": 0
+      },
+      {
+        "id": "bot4",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -19.63,
+        "z": 4.44,
+        "kills": 4,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -16,
+          -4
+        ],
+        "combat": 6.8,
+        "advance": 12.8,
+        "cover": 0.4,
+        "investigate": 13.3,
+        "idle": 0
+      },
+      {
+        "id": "bot5",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": -6.12,
+        "z": 17.07,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          16,
+          -3
+        ],
+        "combat": 4.7,
+        "advance": 15.4,
+        "cover": 0,
+        "investigate": 7.1,
+        "idle": 0
+      },
+      {
+        "id": "bot6",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -3.51,
+        "z": 10.3,
+        "kills": 2,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -20,
+          0
+        ],
+        "combat": 8.9,
+        "advance": 5.7,
+        "cover": 0,
+        "investigate": 18.7,
+        "idle": 0
+      },
+      {
+        "id": "bot7",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 14.42,
+        "z": 0.47,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          14.985922034536268,
+          -12.723019260751997
+        ],
+        "combat": 5.9,
+        "advance": 6.1,
+        "cover": 2.4,
+        "investigate": 15.8,
+        "idle": 0
+      },
+      {
+        "id": "bot8",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -10.8,
+        "z": 21.81,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -16,
+          0
+        ],
+        "combat": 2.9,
+        "advance": 18.9,
+        "cover": 0,
+        "investigate": 5.3,
+        "idle": 0.1
+      },
+      {
+        "id": "bot9",
+        "team": "def",
+        "lane": 1,
+        "alive": false,
+        "x": 7.41,
+        "z": -5.08,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -12.025206033041405,
+          -18.340887082089857
+        ],
+        "combat": 5.2,
+        "advance": 7.1,
+        "cover": 0,
+        "investigate": 17.4,
+        "idle": 0
+      },
+      {
+        "id": "bot10",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": -15.98,
+        "z": -0.5,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -17.094560948001106,
+          -8.124267311398944
+        ],
+        "combat": 3.8,
+        "advance": 11.2,
+        "cover": 2.4,
+        "investigate": 13.3,
+        "idle": 0
+      },
+      {
+        "id": "bot11",
+        "team": "atk",
+        "lane": 1,
+        "alive": false,
+        "x": 14.46,
+        "z": -17.09,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          16,
+          1
+        ],
+        "combat": 4.8,
+        "advance": 18,
+        "cover": 1.7,
+        "investigate": 5,
+        "idle": 0.7
+      },
+      {
+        "id": "bot12",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -5.87,
+        "z": -25.26,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          3,
+          2
+        ],
+        "combat": 4.8,
+        "advance": 6.9,
+        "cover": 1,
+        "investigate": 13,
+        "idle": 1.5
+      },
+      {
+        "id": "bot13",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -19.85,
+        "z": -19.56,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -16,
+          2
+        ],
+        "combat": 3.2,
+        "advance": 17.4,
+        "cover": 3.9,
+        "investigate": 4.7,
+        "idle": 1
+      },
+      {
+        "id": "bot14",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": -10.09,
+        "z": -22.08,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          12,
+          0
+        ],
+        "combat": 3.6,
+        "advance": 15.2,
+        "cover": 0,
+        "investigate": 6.9,
+        "idle": 1.5
+      },
+      {
+        "id": "bot15",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": 9.52,
+        "z": -8.43,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -15.784206848952925,
+          -1.0612316184390544
+        ],
+        "combat": 5.2,
+        "advance": 11.9,
+        "cover": 2.4,
+        "investigate": 9.5,
+        "idle": 1.2
+      },
+      {
+        "id": "bot16",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -11.28,
+        "z": -20.39,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -20,
+          4
+        ],
+        "combat": 3.4,
+        "advance": 20.7,
+        "cover": 3.7,
+        "investigate": 1.3,
+        "idle": 1.2
+      },
+      {
+        "id": "bot17",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": -9.88,
+        "z": -22.93,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          12,
+          4
+        ],
+        "combat": 5.3,
+        "advance": 9.6,
+        "cover": 1.3,
+        "investigate": 9.4,
+        "idle": 1.6
+      },
+      {
+        "id": "bot18",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -10.7,
+        "z": -23.63,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          0,
+          4
+        ],
+        "combat": 5.5,
+        "advance": 7.8,
+        "cover": 2.4,
+        "investigate": 13.3,
+        "idle": 1.3
+      },
+      {
+        "id": "bot19",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -15.34,
+        "z": -17.22,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -14.952560466542135,
+          -1.3792248386962231
+        ],
+        "combat": 3.7,
+        "advance": 19.1,
+        "cover": 0.3,
+        "investigate": 5.8,
+        "idle": 1.4
+      },
+      {
+        "id": "bot20",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 3.59,
+        "z": -23.26,
+        "kills": 4,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          16,
+          4
+        ],
+        "combat": 4.5,
+        "advance": 14.4,
+        "cover": 3,
+        "investigate": 3.1,
+        "idle": 2.2
+      },
+      {
+        "id": "bot21",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -8.81,
+        "z": -23.48,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          0,
+          0
+        ],
+        "combat": 4.8,
+        "advance": 10.6,
+        "cover": 2.4,
+        "investigate": 6.9,
+        "idle": 2.5
+      },
+      {
+        "id": "bot22",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -19.18,
+        "z": -18.9,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -16,
+          6
+        ],
+        "combat": 2.6,
+        "advance": 21.9,
+        "cover": 1.5,
+        "investigate": 2.3,
+        "idle": 2
+      }
+    ],
+    "score": {
+      "def": 30,
+      "atk": 21
+    }
+  },
+  {
+    "map": "pinefall",
+    "seed": "0xF1AE",
+    "teamSize": 12,
+    "seconds": 45,
+    "tactics": "balanced",
+    "mode": "sniper",
+    "shots": 108,
+    "plants": 0,
+    "defuses": 0,
+    "blocked": 0,
+    "combatFrames": 2921,
+    "stationaryCombatFrames": 2789,
+    "closeTeamFrames": 1480,
+    "aliveFrames": 12923,
+    "movingFrames": 8548,
+    "stalledMoveFrames": 18,
+    "attackersReachedMid": [],
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -11.55
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -17.33
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -15.67
+      },
+      {
+        "t": 40,
+        "phase": "matchover",
+        "bomb": "none",
+        "atkMeanZ": -13.61
+      }
+    ],
+    "stalls": [],
+    "stationaryCombat": 0.9548,
+    "closeTeam": 0.1145,
+    "stalledMove": 0.0021,
+    "travel": [
+      77.9,
+      83.1,
+      84.9,
+      73.7,
+      75.8,
+      65.5,
+      66.9,
+      56.7,
+      61.5,
+      72.5,
+      76.4,
+      83.8,
+      72.5,
+      75.3,
+      72.3,
+      82,
+      78.7,
+      82.1,
+      81,
+      74.5,
+      75.6,
+      74.1,
+      73.2
+    ],
+    "units": [
+      {
+        "id": "bot0",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -11.61,
+        "z": 1,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -10.060741823188087,
+          -20.039885114724953
+        ],
+        "combat": 4.4,
+        "advance": 9.2,
+        "cover": 2.1,
+        "investigate": 10.5,
+        "idle": 0
+      },
+      {
+        "id": "bot1",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": -7.66,
+        "z": 17.31,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          7.204520998669831,
+          -8.429691735192504
+        ],
+        "combat": 6.9,
+        "advance": 7.4,
+        "cover": 0.3,
+        "investigate": 14.6,
+        "idle": 0
+      },
+      {
+        "id": "bot2",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -14.5,
+        "z": 2.97,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -16,
+          -4
+        ],
+        "combat": 6,
+        "advance": 9.4,
+        "cover": 0,
+        "investigate": 13.8,
+        "idle": 0
+      },
+      {
+        "id": "bot3",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": -1.81,
+        "z": 7.2,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          10.597560870276041,
+          -10.243625740593004
+        ],
+        "combat": 7,
+        "advance": 8.3,
+        "cover": 2.4,
+        "investigate": 11.5,
+        "idle": 0
+      },
+      {
+        "id": "bot4",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -2.69,
+        "z": 6.9,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -14.363489645974951,
+          -15.391385935693457
+        ],
+        "combat": 7.3,
+        "advance": 7.4,
+        "cover": 0,
+        "investigate": 14.5,
+        "idle": 0
+      },
+      {
+        "id": "bot5",
+        "team": "def",
+        "lane": 1,
+        "alive": false,
+        "x": -8.77,
+        "z": 24.61,
+        "kills": 2,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          16,
+          0
+        ],
+        "combat": 5.3,
+        "advance": 7.9,
+        "cover": 1.7,
+        "investigate": 8.3,
+        "idle": 0
+      },
+      {
+        "id": "bot6",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -4.95,
+        "z": 7.29,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          8.39619005056647,
+          -6.349596780321914
+        ],
+        "combat": 7.7,
+        "advance": 7.1,
+        "cover": 0,
+        "investigate": 11.3,
+        "idle": 0
+      },
+      {
+        "id": "bot7",
+        "team": "def",
+        "lane": 1,
+        "alive": false,
+        "x": -8.51,
+        "z": 25.04,
+        "kills": 3,
+        "deaths": 5,
+        "routeI": 0,
+        "goal": [
+          4.337577701598206,
+          -4.783206249781989
+        ],
+        "combat": 7.3,
+        "advance": 6.4,
+        "cover": 0.1,
+        "investigate": 9.3,
+        "idle": 0
+      },
+      {
+        "id": "bot8",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -11.42,
+        "z": 24.09,
+        "kills": 0,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          4.806977837983482,
+          -4.611629398978257
+        ],
+        "combat": 7.7,
+        "advance": 6,
+        "cover": 2.1,
+        "investigate": 10.3,
+        "idle": 0
+      },
+      {
+        "id": "bot9",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": -12.97,
+        "z": 2.68,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -10.060741823188087,
+          -20.039885114724953
+        ],
+        "combat": 8.7,
+        "advance": 5.8,
+        "cover": 1.4,
+        "investigate": 13.4,
+        "idle": 0
+      },
+      {
+        "id": "bot10",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -11.61,
+        "z": 17.79,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          14.22234316743112,
+          -7.293387242055991
+        ],
+        "combat": 6.2,
+        "advance": 8.6,
+        "cover": 0.9,
+        "investigate": 13.6,
+        "idle": 0
+      },
+      {
+        "id": "bot11",
+        "team": "atk",
+        "lane": 1,
+        "alive": false,
+        "x": 14.22,
+        "z": -7.29,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -8.934224101389251,
+          19.50789911427899
+        ],
+        "combat": 5,
+        "advance": 12.7,
+        "cover": 1.4,
+        "investigate": 9.2,
+        "idle": 0.7
+      },
+      {
+        "id": "bot12",
+        "team": "atk",
+        "lane": 0,
+        "alive": false,
+        "x": 6.42,
+        "z": -6.06,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          4,
+          4
+        ],
+        "combat": 6.6,
+        "advance": 11.1,
+        "cover": 1.3,
+        "investigate": 8.1,
+        "idle": 1.1
+      },
+      {
+        "id": "bot13",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -3.23,
+        "z": -22.65,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -16,
+          0
+        ],
+        "combat": 6.6,
+        "advance": 8.3,
+        "cover": 1,
+        "investigate": 12.3,
+        "idle": 1.1
+      },
+      {
+        "id": "bot14",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 8.88,
+        "z": -24.1,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": null,
+        "combat": 4.7,
+        "advance": 14.1,
+        "cover": 0.3,
+        "investigate": 4.9,
+        "idle": 2.1
+      },
+      {
+        "id": "bot15",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": 1.45,
+        "z": -6.39,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -10.263238663159182,
+          24.848371453934277
+        ],
+        "combat": 5.1,
+        "advance": 9.2,
+        "cover": 2,
+        "investigate": 11.8,
+        "idle": 1.1
+      },
+      {
+        "id": "bot16",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": 5.15,
+        "z": -8.13,
+        "kills": 5,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -8.778795108661555,
+          19.598683629586688
+        ],
+        "combat": 6.3,
+        "advance": 7.5,
+        "cover": 0,
+        "investigate": 14.2,
+        "idle": 1.2
+      },
+      {
+        "id": "bot17",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 14.08,
+        "z": -9.56,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          12,
+          0
+        ],
+        "combat": 4.9,
+        "advance": 13,
+        "cover": 1,
+        "investigate": 8.7,
+        "idle": 1.6
+      },
+      {
+        "id": "bot18",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": 4.6,
+        "z": -4.92,
+        "kills": 6,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -8.770721151859163,
+          24.605979019533947
+        ],
+        "combat": 7.4,
+        "advance": 7.1,
+        "cover": 1.1,
+        "investigate": 15.2,
+        "idle": 1.5
+      },
+      {
+        "id": "bot19",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": 5.64,
+        "z": -13.8,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -16,
+          4
+        ],
+        "combat": 5.9,
+        "advance": 12,
+        "cover": 2.4,
+        "investigate": 7.5,
+        "idle": 1.4
+      },
+      {
+        "id": "bot20",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 11.94,
+        "z": -14.01,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          16,
+          4
+        ],
+        "combat": 7.2,
+        "advance": 9.7,
+        "cover": 1,
+        "investigate": 9.8,
+        "idle": 1.5
+      },
+      {
+        "id": "bot21",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": 12.67,
+        "z": -9.28,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -7.211160967294477,
+          17.00760981340264
+        ],
+        "combat": 6.9,
+        "advance": 7.5,
+        "cover": 1,
+        "investigate": 11.9,
+        "idle": 1.9
+      },
+      {
+        "id": "bot22",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": 10.19,
+        "z": -23.24,
+        "kills": 5,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -12.5,
+          3
+        ],
+        "combat": 3.8,
+        "advance": 10.9,
+        "cover": 0.5,
+        "investigate": 8.4,
+        "idle": 2.4
+      }
+    ],
+    "score": {
+      "def": 27,
+      "atk": 30
+    }
+  },
+  {
+    "map": "quarry",
+    "seed": "0xF1AE",
+    "teamSize": 12,
+    "seconds": 45,
+    "tactics": "balanced",
+    "mode": "sniper",
+    "shots": 97,
+    "plants": 0,
+    "defuses": 0,
+    "blocked": 0,
+    "combatFrames": 2452,
+    "stationaryCombatFrames": 2292,
+    "closeTeamFrames": 1414,
+    "aliveFrames": 10796,
+    "movingFrames": 7034,
+    "stalledMoveFrames": 1,
+    "attackersReachedMid": [
+      "bot13",
+      "bot17",
+      "bot16",
+      "bot19",
+      "bot22",
+      "bot14"
+    ],
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -18.08
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -12.93
+      },
+      {
+        "t": 30,
+        "phase": "matchover",
+        "bomb": "none",
+        "atkMeanZ": -9.56
+      },
+      {
+        "t": 40,
+        "phase": "matchover",
+        "bomb": "none",
+        "atkMeanZ": -9.56
+      }
+    ],
+    "stalls": [],
+    "stationaryCombat": 0.9347,
+    "closeTeam": 0.131,
+    "stalledMove": 0.0001,
+    "travel": [
+      60.8,
+      61.7,
+      57.2,
+      48.2,
+      72.7,
+      47,
+      53.6,
+      55,
+      58.1,
+      44,
+      55.4,
+      63.7,
+      59.1,
+      71.8,
+      67.6,
+      61.4,
+      80.7,
+      69.1,
+      58.2,
+      82,
+      60.3,
+      63,
+      69.5
+    ],
+    "units": [
+      {
+        "id": "bot0",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 10.37,
+        "z": 19.17,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          14.601726664755864,
+          -8.964215052513834
+        ],
+        "combat": 4.9,
+        "advance": 8.6,
+        "cover": 2.3,
+        "investigate": 7.2,
+        "idle": 0
+      },
+      {
+        "id": "bot1",
+        "team": "def",
+        "lane": 1,
+        "alive": false,
+        "x": 9.78,
+        "z": 17.51,
+        "kills": 5,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          15.32371958326372,
+          -10.42533501195324
+        ],
+        "combat": 7.3,
+        "advance": 6,
+        "cover": 2.1,
+        "investigate": 10.5,
+        "idle": 0
+      },
+      {
+        "id": "bot2",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": -6.98,
+        "z": 14.28,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -15.300326210130514,
+          -10.918025733853417
+        ],
+        "combat": 5.6,
+        "advance": 7.8,
+        "cover": 2.4,
+        "investigate": 7.3,
+        "idle": 0
+      },
+      {
+        "id": "bot3",
+        "team": "def",
+        "lane": 1,
+        "alive": false,
+        "x": 9.36,
+        "z": 18.31,
+        "kills": 1,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          15.32371958326372,
+          -10.42533501195324
+        ],
+        "combat": 7,
+        "advance": 8,
+        "cover": 0,
+        "investigate": 4.9,
+        "idle": 0
+      },
+      {
+        "id": "bot4",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 14.67,
+        "z": 16.77,
+        "kills": 3,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -2.53142969886461,
+          2.3825340184423873
+        ],
+        "combat": 5.1,
+        "advance": 6,
+        "cover": 2.3,
+        "investigate": 12.7,
+        "idle": 0
+      },
+      {
+        "id": "bot5",
+        "team": "def",
+        "lane": 1,
+        "alive": false,
+        "x": 11.55,
+        "z": 19.62,
+        "kills": 0,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          17,
+          1
+        ],
+        "combat": 5.1,
+        "advance": 9.3,
+        "cover": 1.5,
+        "investigate": 2.4,
+        "idle": 0
+      },
+      {
+        "id": "bot6",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 11.12,
+        "z": 21.16,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          13.779345650896301,
+          -3.063699448708493
+        ],
+        "combat": 6.8,
+        "advance": 4.8,
+        "cover": 2.4,
+        "investigate": 8.9,
+        "idle": 0
+      },
+      {
+        "id": "bot7",
+        "team": "def",
+        "lane": 1,
+        "alive": false,
+        "x": 8.97,
+        "z": 20.83,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          14.872847373702863,
+          -8.001669697125275
+        ],
+        "combat": 6.2,
+        "advance": 4.7,
+        "cover": 1.1,
+        "investigate": 9.6,
+        "idle": 0
+      },
+      {
+        "id": "bot8",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": 8.04,
+        "z": 18.9,
+        "kills": 0,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          15.447284053193615,
+          -11.189896003461147
+        ],
+        "combat": 3.8,
+        "advance": 9.4,
+        "cover": 0,
+        "investigate": 6.3,
+        "idle": 0
+      },
+      {
+        "id": "bot9",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": 9.06,
+        "z": 19.1,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          13.779345650896301,
+          -3.063699448708493
+        ],
+        "combat": 7.3,
+        "advance": 6.5,
+        "cover": 1.1,
+        "investigate": 5,
+        "idle": 0
+      },
+      {
+        "id": "bot10",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": 9,
+        "z": 20.7,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          13.779345650896301,
+          -3.063699448708493
+        ],
+        "combat": 4.7,
+        "advance": 5.8,
+        "cover": 0,
+        "investigate": 9.4,
+        "idle": 0
+      },
+      {
+        "id": "bot11",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 19.86,
+        "z": -11.01,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          8.013763110742229,
+          20.11786166408035
+        ],
+        "combat": 4.2,
+        "advance": 8.9,
+        "cover": 2.6,
+        "investigate": 6.2,
+        "idle": 1.1
+      },
+      {
+        "id": "bot12",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": 16.84,
+        "z": -14.05,
+        "kills": 5,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          3.396454985423091,
+          20.971563376281665
+        ],
+        "combat": 5.8,
+        "advance": 7.1,
+        "cover": 1,
+        "investigate": 8.4,
+        "idle": 0.8
+      },
+      {
+        "id": "bot13",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -14.56,
+        "z": -5.62,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -4.968964074873975,
+          14.136612163963878
+        ],
+        "combat": 2.9,
+        "advance": 14.7,
+        "cover": 0.5,
+        "investigate": 3.9,
+        "idle": 1
+      },
+      {
+        "id": "bot14",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 13.78,
+        "z": -3.06,
+        "kills": 5,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          8.013763110742229,
+          20.11786166408035
+        ],
+        "combat": 6.4,
+        "advance": 4.8,
+        "cover": 1,
+        "investigate": 12.8,
+        "idle": 1.1
+      },
+      {
+        "id": "bot15",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -0.92,
+        "z": -15.68,
+        "kills": 4,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -7.604827497708821,
+          14.777949540115078
+        ],
+        "combat": 7.2,
+        "advance": 4.6,
+        "cover": 0.1,
+        "investigate": 13.4,
+        "idle": 0.8
+      },
+      {
+        "id": "bot16",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -4.77,
+        "z": -22.02,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -17,
+          2
+        ],
+        "combat": 0.7,
+        "advance": 20.4,
+        "cover": 0,
+        "investigate": 1,
+        "idle": 1.1
+      },
+      {
+        "id": "bot17",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": -9.83,
+        "z": -11.11,
+        "kills": 2,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          9.793398254833695,
+          18.369103793726964
+        ],
+        "combat": 4.7,
+        "advance": 5.2,
+        "cover": 3.3,
+        "investigate": 11.7,
+        "idle": 1.2
+      },
+      {
+        "id": "bot18",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": -6.66,
+        "z": -13.21,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          0,
+          0
+        ],
+        "combat": 5.6,
+        "advance": 8.1,
+        "cover": 0,
+        "investigate": 7.6,
+        "idle": 1.7
+      },
+      {
+        "id": "bot19",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -7.24,
+        "z": 12.1,
+        "kills": 3,
+        "deaths": 0,
+        "routeI": 0,
+        "goal": [
+          -8.728912384528634,
+          3.698836587842296
+        ],
+        "combat": 4.1,
+        "advance": 2.4,
+        "cover": 2.6,
+        "investigate": 19.2,
+        "idle": 0.8
+      },
+      {
+        "id": "bot20",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 15.32,
+        "z": -10.4,
+        "kills": 6,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          8.002893629181493,
+          21.341961990953415
+        ],
+        "combat": 7.8,
+        "advance": 4.8,
+        "cover": 1,
+        "investigate": 11.3,
+        "idle": 1.2
+      },
+      {
+        "id": "bot21",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": 15.3,
+        "z": -11.06,
+        "kills": 1,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          9.776553780389808,
+          18.41108299927432
+        ],
+        "combat": 5.3,
+        "advance": 3,
+        "cover": 1,
+        "investigate": 15.3,
+        "idle": 1.6
+      },
+      {
+        "id": "bot22",
+        "team": "atk",
+        "lane": -1,
+        "alive": false,
+        "x": -2.53,
+        "z": 2.38,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          12.482411648488444,
+          20.88312948617405
+        ],
+        "combat": 3.4,
+        "advance": 10.6,
+        "cover": 0,
+        "investigate": 8.3,
+        "idle": 1.8
+      }
+    ],
+    "score": {
+      "def": 17,
+      "atk": 30
+    }
+  },
+  {
+    "map": "tidal",
+    "seed": "0xF1AE",
+    "teamSize": 12,
+    "seconds": 45,
+    "tactics": "balanced",
+    "mode": "sniper",
+    "shots": 125,
+    "plants": 0,
+    "defuses": 0,
+    "blocked": 0,
+    "combatFrames": 3106,
+    "stationaryCombatFrames": 2949,
+    "closeTeamFrames": 1738,
+    "aliveFrames": 12652,
+    "movingFrames": 8121,
+    "stalledMoveFrames": 18,
+    "attackersReachedMid": [
+      "bot19",
+      "bot22",
+      "bot12"
+    ],
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -19.83
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -17.47
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "none",
+        "atkMeanZ": -17.33
+      },
+      {
+        "t": 40,
+        "phase": "matchover",
+        "bomb": "none",
+        "atkMeanZ": -17.81
+      }
+    ],
+    "stalls": [],
+    "stationaryCombat": 0.9495,
+    "closeTeam": 0.1374,
+    "stalledMove": 0.0022,
+    "travel": [
+      68.3,
+      64.4,
+      77.2,
+      66.9,
+      65,
+      66.9,
+      81.8,
+      66,
+      68.9,
+      71.8,
+      59.2,
+      75.5,
+      78.6,
+      79.9,
+      70.4,
+      69.1,
+      72.8,
+      71.7,
+      64.9,
+      81.1,
+      73.1,
+      67.2,
+      86
+    ],
+    "units": [
+      {
+        "id": "bot0",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": -11.03,
+        "z": 15.46,
+        "kills": 2,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          5.277367007275901,
+          -13.105808958847325
+        ],
+        "combat": 4.3,
+        "advance": 13.7,
+        "cover": 0,
+        "investigate": 4.6,
+        "idle": 0
+      },
+      {
+        "id": "bot1",
+        "team": "def",
+        "lane": 1,
+        "alive": false,
+        "x": -5.78,
+        "z": 16.59,
+        "kills": 2,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          12.230285705213817,
+          -3.841103023216537
+        ],
+        "combat": 9.8,
+        "advance": 4.2,
+        "cover": 0,
+        "investigate": 13.7,
+        "idle": 0
+      },
+      {
+        "id": "bot2",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -9.25,
+        "z": 13.07,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          7.357851181122838,
+          -10.370528147102105
+        ],
+        "combat": 5.9,
+        "advance": 9.8,
+        "cover": 3.8,
+        "investigate": 8.8,
+        "idle": 0
+      },
+      {
+        "id": "bot3",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": -8.89,
+        "z": 14.98,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          12.43010827149386,
+          -3.8495257309317945
+        ],
+        "combat": 7.1,
+        "advance": 7.7,
+        "cover": 0.8,
+        "investigate": 9.8,
+        "idle": 0
+      },
+      {
+        "id": "bot4",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -1.26,
+        "z": 20.29,
+        "kills": 1,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          16.35283274777339,
+          -8.52207259696398
+        ],
+        "combat": 7.9,
+        "advance": 10.6,
+        "cover": 2.3,
+        "investigate": 4.6,
+        "idle": 0
+      },
+      {
+        "id": "bot5",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": -3.42,
+        "z": 16.53,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          16.567348439013955,
+          -10.757794795436434
+        ],
+        "combat": 7.3,
+        "advance": 8.7,
+        "cover": 1.6,
+        "investigate": 7.8,
+        "idle": 0
+      },
+      {
+        "id": "bot6",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -11.82,
+        "z": 13.38,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -12,
+          0
+        ],
+        "combat": 5.3,
+        "advance": 11.6,
+        "cover": 2.4,
+        "investigate": 9,
+        "idle": 0
+      },
+      {
+        "id": "bot7",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": -3.22,
+        "z": 19.32,
+        "kills": 6,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          11.67720125138548,
+          -14.342674053559557
+        ],
+        "combat": 9.1,
+        "advance": 3.9,
+        "cover": 1.6,
+        "investigate": 13.7,
+        "idle": 0.1
+      },
+      {
+        "id": "bot8",
+        "team": "def",
+        "lane": -1,
+        "alive": true,
+        "x": -5.73,
+        "z": 16.78,
+        "kills": 1,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          16.650437782906998,
+          -10.575871292470426
+        ],
+        "combat": 8.8,
+        "advance": 5.6,
+        "cover": 1.1,
+        "investigate": 13,
+        "idle": 0
+      },
+      {
+        "id": "bot9",
+        "team": "def",
+        "lane": 1,
+        "alive": true,
+        "x": -8.88,
+        "z": 16.21,
+        "kills": 6,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          9.742499019925347,
+          -15.845703473037656
+        ],
+        "combat": 8.1,
+        "advance": 4.3,
+        "cover": 4.4,
+        "investigate": 11.6,
+        "idle": 0
+      },
+      {
+        "id": "bot10",
+        "team": "def",
+        "lane": -1,
+        "alive": false,
+        "x": -11.26,
+        "z": 12.35,
+        "kills": 0,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          9.742499019925347,
+          -15.845703473037656
+        ],
+        "combat": 8.7,
+        "advance": 7.1,
+        "cover": 1.1,
+        "investigate": 8.5,
+        "idle": 0
+      },
+      {
+        "id": "bot11",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 12.58,
+        "z": -21.02,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          16,
+          0
+        ],
+        "combat": 6.9,
+        "advance": 8.8,
+        "cover": 1,
+        "investigate": 11.1,
+        "idle": 0.7
+      },
+      {
+        "id": "bot12",
+        "team": "atk",
+        "lane": 0,
+        "alive": false,
+        "x": 12.98,
+        "z": -3.99,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -6.699429594850109,
+          18.550049352108196
+        ],
+        "combat": 7.6,
+        "advance": 4.8,
+        "cover": 1,
+        "investigate": 16.4,
+        "idle": 0.5
+      },
+      {
+        "id": "bot13",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": 10.84,
+        "z": -20.47,
+        "kills": 0,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -12,
+          0
+        ],
+        "combat": 5.6,
+        "advance": 7.3,
+        "cover": 4.2,
+        "investigate": 10.7,
+        "idle": 0.7
+      },
+      {
+        "id": "bot14",
+        "team": "atk",
+        "lane": 1,
+        "alive": false,
+        "x": 16.57,
+        "z": -10.76,
+        "kills": 3,
+        "deaths": 4,
+        "routeI": 0,
+        "goal": [
+          16,
+          0
+        ],
+        "combat": 4.4,
+        "advance": 13.8,
+        "cover": 1.9,
+        "investigate": 3.1,
+        "idle": 1.5
+      },
+      {
+        "id": "bot15",
+        "team": "atk",
+        "lane": 0,
+        "alive": false,
+        "x": 9.65,
+        "z": -15.7,
+        "kills": 0,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -10.449078518842198,
+          13.898366175824009
+        ],
+        "combat": 6.9,
+        "advance": 7.8,
+        "cover": 1,
+        "investigate": 10.8,
+        "idle": 1
+      },
+      {
+        "id": "bot16",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": 11.53,
+        "z": -20.11,
+        "kills": 3,
+        "deaths": 3,
+        "routeI": 0,
+        "goal": [
+          -12,
+          4
+        ],
+        "combat": 4.4,
+        "advance": 14.6,
+        "cover": 0,
+        "investigate": 4.8,
+        "idle": 1.6
+      },
+      {
+        "id": "bot17",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 15.59,
+        "z": -11.63,
+        "kills": 4,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          16,
+          4
+        ],
+        "combat": 6.5,
+        "advance": 8.7,
+        "cover": 0,
+        "investigate": 11.5,
+        "idle": 1.7
+      },
+      {
+        "id": "bot18",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": 12.04,
+        "z": -14.26,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -4.112918285801115,
+          17.739574835022857
+        ],
+        "combat": 6.3,
+        "advance": 7.3,
+        "cover": 1,
+        "investigate": 12,
+        "idle": 1.9
+      },
+      {
+        "id": "bot19",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": 9.86,
+        "z": -17.55,
+        "kills": 2,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          -16,
+          4
+        ],
+        "combat": 3.6,
+        "advance": 8,
+        "cover": 4.1,
+        "investigate": 10.9,
+        "idle": 1.8
+      },
+      {
+        "id": "bot20",
+        "team": "atk",
+        "lane": 1,
+        "alive": true,
+        "x": 10.23,
+        "z": -16.58,
+        "kills": 5,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          12,
+          0
+        ],
+        "combat": 6.8,
+        "advance": 8.2,
+        "cover": 0.1,
+        "investigate": 11.9,
+        "idle": 1.5
+      },
+      {
+        "id": "bot21",
+        "team": "atk",
+        "lane": 0,
+        "alive": true,
+        "x": 10.3,
+        "z": -24.07,
+        "kills": 3,
+        "deaths": 2,
+        "routeI": 0,
+        "goal": [
+          0,
+          0
+        ],
+        "combat": 7.7,
+        "advance": 5,
+        "cover": 0,
+        "investigate": 13.5,
+        "idle": 2.2
+      },
+      {
+        "id": "bot22",
+        "team": "atk",
+        "lane": -1,
+        "alive": true,
+        "x": -14.4,
+        "z": -14.61,
+        "kills": 5,
+        "deaths": 1,
+        "routeI": 0,
+        "goal": [
+          -16,
+          1
+        ],
+        "combat": 5.5,
+        "advance": 9,
+        "cover": 1.3,
+        "investigate": 14.1,
+        "idle": 1.7
+      }
+    ],
+    "score": {
+      "def": 27,
+      "atk": 30
+    }
+  }
+]

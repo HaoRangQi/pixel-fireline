@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "taskId": "2026-11-26-weather-night",
+  "currentTodo": "授权范围已完成；跳离高台落地确认按用户要求延后",
+  "completedTodos": [
+    "335/335全量回归与当前源码/候选关联确认",
+    "夜战天气/手电/上下楼梯/高位击杀已有实机证据",
+    "最终文档、COMMIT_PREP和精选图片/引用整理",
+    "正式build、许可1/1、脚本语法、8194 HTTP实体及实际两模式开局验证",
+    "关闭8249/9549独立QA，保留8194并打开正式地址"
+  ],
+  "activeSlice": "completed",
+  "evidenceRefs": [
+    "verification/2026-11-26-environment/REPORT.md",
+    "verification/2026-11-26-environment/production-check.json",
+    "verification/2026-11-26-environment/document-check.json"
+  ],
+  "blockedOn": null,
+  "nextStep": "用户可直接游玩8194；仅在用户继续该项时做跳离高台落地确认",
+  "updatedAt": "2026-11-26"
+}

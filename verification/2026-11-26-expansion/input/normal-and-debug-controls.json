@@ -1,0 +1,30 @@
+[
+  {},
+  {},
+  {
+    "cash": 550,
+    "armor": 100,
+    "message": "已购买 防弹衣 + 头盔 · 花费 $650 · 余额 $550"
+  },
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {
+    "cur": "bren3",
+    "cash": 550,
+    "dead": false,
+    "flags": {
+      "god": true,
+      "infiniteAmmo": false,
+      "freezeBots": true,
+      "freezeTimer": true
+    }
+  }
+]

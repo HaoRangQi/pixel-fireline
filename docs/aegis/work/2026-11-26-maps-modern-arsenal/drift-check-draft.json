@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "aegis.schema.v0",
+  "taskId": "2026-11-26-maps-modern-arsenal",
+  "taskIntentRef": "docs/aegis/work/2026-11-26-maps-modern-arsenal/task-intent-draft.json",
+  "baselineRefs": [
+    "DESIGN.md"
+  ],
+  "scopeStatus": "用户追加三图/准星/AI/狙击/战斗体验和独立README/提交准备，均只FIRELINE",
+  "compatStatus": "旧地图枪械/经济/爆破/规则快照/清晰度契约回归通过",
+  "retirementStatus": "旧模型混合owner、统一回正、错位红屏、横向选图及声音硬切已退役",
+  "newRiskSignals": [],
+  "decision": "continue"
+}

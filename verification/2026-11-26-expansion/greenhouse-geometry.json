@@ -1,0 +1,309 @@
+{
+  "map": "greenhouse",
+  "colliders": 67,
+  "navNodes": 220,
+  "navEdges": 2491,
+  "orphans": 0,
+  "portals": [
+    {
+      "id": "nursery--1-north",
+      "width": 3.6,
+      "from": [
+        -14,
+        -18.09
+      ],
+      "to": [
+        -14,
+        -15.91
+      ]
+    },
+    {
+      "id": "nursery--1-south",
+      "width": 3.6,
+      "from": [
+        -14,
+        -10.09
+      ],
+      "to": [
+        -14,
+        -7.91
+      ]
+    },
+    {
+      "id": "nursery-1-north",
+      "width": 3.6,
+      "from": [
+        14,
+        -18.09
+      ],
+      "to": [
+        14,
+        -15.91
+      ]
+    },
+    {
+      "id": "nursery-1-south",
+      "width": 3.6,
+      "from": [
+        14,
+        -10.09
+      ],
+      "to": [
+        14,
+        -7.91
+      ]
+    },
+    {
+      "id": "seed-north",
+      "width": 4,
+      "from": [
+        -17,
+        -6.09
+      ],
+      "to": [
+        -17,
+        -3.91
+      ]
+    },
+    {
+      "id": "seed-south",
+      "width": 4,
+      "from": [
+        -17,
+        14.91
+      ],
+      "to": [
+        -17,
+        17.09
+      ]
+    },
+    {
+      "id": "seed-west",
+      "width": 3.6,
+      "from": [
+        -25.09,
+        3
+      ],
+      "to": [
+        -22.91,
+        3
+      ]
+    },
+    {
+      "id": "seed-east",
+      "width": 4,
+      "from": [
+        -11.09,
+        8
+      ],
+      "to": [
+        -8.91,
+        8
+      ]
+    },
+    {
+      "id": "environment-lab-north",
+      "width": 4,
+      "from": [
+        16,
+        -3.09
+      ],
+      "to": [
+        16,
+        -0.9099999999999999
+      ]
+    },
+    {
+      "id": "environment-lab-south",
+      "width": 4,
+      "from": [
+        16,
+        15.91
+      ],
+      "to": [
+        16,
+        18.09
+      ]
+    },
+    {
+      "id": "environment-lab-west",
+      "width": 4,
+      "from": [
+        8.91,
+        10
+      ],
+      "to": [
+        11.09,
+        10
+      ]
+    }
+  ],
+  "meshes": 52,
+  "triangles": 25460,
+  "assets": [
+    {
+      "id": "nursery-bed",
+      "x": -17.3,
+      "z": -13,
+      "triangles": 1180
+    },
+    {
+      "id": "nursery-bed",
+      "x": -10.7,
+      "z": -13,
+      "triangles": 1180
+    },
+    {
+      "id": "nursery-bed",
+      "x": 10.7,
+      "z": -13,
+      "triangles": 1160
+    },
+    {
+      "id": "nursery-bed",
+      "x": 17.3,
+      "z": -13,
+      "triangles": 1160
+    },
+    {
+      "id": "greenhouse-truss",
+      "x": -17,
+      "z": 5.5,
+      "triangles": 36
+    },
+    {
+      "id": "hydroponic-bed",
+      "x": -21.5,
+      "z": -0.5,
+      "triangles": 1180
+    },
+    {
+      "id": "hydroponic-bed",
+      "x": -12.5,
+      "z": 0,
+      "triangles": 1388
+    },
+    {
+      "id": "hydroponic-bed",
+      "x": -21.5,
+      "z": 12,
+      "triangles": 1160
+    },
+    {
+      "id": "seed-cabinet",
+      "x": -22.8,
+      "z": 6,
+      "triangles": 288
+    },
+    {
+      "id": "seed-cabinet",
+      "x": -22.8,
+      "z": 10,
+      "triangles": 288
+    },
+    {
+      "id": "seed-cabinet",
+      "x": -22.8,
+      "z": 13.5,
+      "triangles": 288
+    },
+    {
+      "id": "lab-bench",
+      "x": 20.8,
+      "z": 3,
+      "triangles": 324
+    },
+    {
+      "id": "lab-bench",
+      "x": 20.8,
+      "z": 14,
+      "triangles": 324
+    },
+    {
+      "id": "lab-bench",
+      "x": 12.6,
+      "z": 3,
+      "triangles": 324
+    },
+    {
+      "id": "climate-control",
+      "x": 22,
+      "z": 9,
+      "triangles": 288
+    },
+    {
+      "id": "garden-cart",
+      "x": -12.5,
+      "z": 13.7,
+      "triangles": 688
+    },
+    {
+      "id": "courtyard-planter",
+      "x": 0,
+      "z": -1,
+      "triangles": 1264
+    },
+    {
+      "id": "courtyard-seat",
+      "x": -7,
+      "z": 14,
+      "triangles": 36
+    },
+    {
+      "id": "courtyard-seat",
+      "x": 7,
+      "z": 14,
+      "triangles": 36
+    },
+    {
+      "id": "courtyard-seat",
+      "x": -7,
+      "z": -11,
+      "triangles": 36
+    },
+    {
+      "id": "courtyard-seat",
+      "x": 7,
+      "z": -11,
+      "triangles": 36
+    }
+  ],
+  "routes": [
+    {
+      "site": "A",
+      "lane": -1,
+      "elapsed": 14.25,
+      "state": "planted"
+    },
+    {
+      "site": "A",
+      "lane": 0,
+      "elapsed": 21.3,
+      "state": "planted"
+    },
+    {
+      "site": "A",
+      "lane": 1,
+      "elapsed": 22.5,
+      "state": "planted"
+    },
+    {
+      "site": "B",
+      "lane": -1,
+      "elapsed": 21.95,
+      "state": "planted"
+    },
+    {
+      "site": "B",
+      "lane": 0,
+      "elapsed": 20.75,
+      "state": "planted"
+    },
+    {
+      "site": "B",
+      "lane": 1,
+      "elapsed": 16.95,
+      "state": "planted"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+✔ clear daytime preserves map lighting, sky, shared materials and gameplay random sequence (2794.562959ms)
+✔ same-map weather and time changes update sky, backdrop and return exactly to the day theme (895.867375ms)
+✔ night has two bounded shadowed fixture lights and an optional shadowed player torch (874.675ms)
+✔ illumination and fog affect visibility, while walls block lamp and flashlight contributions (1015.089375ms)
+✔ rain and snow stop at roofs and raised solid surfaces with bounded persistent geometry (2397.766417ms)
+✔ environment resources are disposed once and never dispose shared world materials (884.190459ms)
+✔ harbor sea and every registered map respond to night without stale daylight assets (8600.438541ms)
+✔ each map exposure survives the complete frame, including switching back to harbor (13.945459ms)
+✔ perspective scene reaches the final composition without a depth-of-field blur (6.583708ms)
+✔ resize uses the high quality pixel budget and maintains perspective proportions (5.560167ms)
+✔ modern first-person material keeps fine normal relief and cannot inherit world snow cover (5.820542ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 17544.824916

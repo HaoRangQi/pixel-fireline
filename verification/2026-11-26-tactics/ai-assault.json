@@ -1,0 +1,89 @@
+[
+  {
+    "map": "railyard",
+    "seed": "0xF1AE",
+    "teamSize": 12,
+    "seconds": 45,
+    "tactics": "assault",
+    "mode": "bomb",
+    "shots": 630,
+    "plants": 0,
+    "defuses": 0,
+    "blocked": 0,
+    "combatFrames": 8460,
+    "stationaryCombatFrames": 1347,
+    "closeTeamFrames": 737,
+    "aliveFrames": 17283,
+    "movingFrames": 8335,
+    "stalledMoveFrames": 6,
+    "attackersReachedMid": [
+      "bot11",
+      "bot14",
+      "bot20",
+      "bot19",
+      "bot13",
+      "bot17",
+      "bot16",
+      "bot12",
+      "bot18",
+      "bot21",
+      "bot22",
+      "bot15"
+    ],
+    "timeline": [
+      {
+        "t": 10,
+        "phase": "live",
+        "bomb": "carried",
+        "atkMeanZ": -14.58
+      },
+      {
+        "t": 20,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -15.03
+      },
+      {
+        "t": 30,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -9.16
+      },
+      {
+        "t": 40,
+        "phase": "live",
+        "bomb": "dropped",
+        "atkMeanZ": -11.79
+      }
+    ],
+    "stalls": [],
+    "stationaryCombat": 0.1592,
+    "closeTeam": 0.0426,
+    "stalledMove": 0.0007,
+    "travel": [
+      93.5,
+      104.4,
+      101.3,
+      110.8,
+      102.8,
+      109.7,
+      117.7,
+      104.1,
+      98.6,
+      107.9,
+      98,
+      123,
+      108.2,
+      129.2,
+      135.1,
+      95.9,
+      115.6,
+      134.1,
+      121.9,
+      130.8,
+      124.1,
+      100.8,
+      115.1
+    ]
+  }
+]
