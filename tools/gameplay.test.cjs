@@ -21,7 +21,7 @@ function game() {
     fxBlood: noop, fxTracer: noop, fxMuzzle: noop, fxImpact: noop, fxExplosion: noop,
   });
   threeScript.runInContext(c);
-  for (const f of ['00-util.js', '01-i18n.js', '02-i18n-core.js', '02-i18n-match.js', '02-i18n-ui.js', '05-data.js', '06-arsenal.js', '07-modern-arsenal.js', '10-gfx.js', '26-map-data.js', '30-world.js', '50-soldier.js', '49-modern-models.js', '49-viewmodels.js', '51-weapon.js', '52-viewmodel-motion.js', '59-bot-tactics.js', '60-bots.js', '61-match.js', '63-mode-objectives.js', '62-debug.js']) {
+  for (const f of ['00-util.js', '01-i18n.js', '02-i18n-core.js', '02-i18n-match.js', '02-i18n-ui.js', '05-data.js','08-objectives.js', '06-arsenal.js', '07-modern-arsenal.js', '10-gfx.js', '26-map-data.js', '30-world.js', '50-soldier.js', '49-modern-models.js', '49-viewmodels.js', '51-weapon.js', '52-viewmodel-motion.js', '59-bot-tactics.js', '60-bots.js', '61-match.js', '63-mode-objectives.js', '62-debug.js']) {
     const p = path.join(ROOT, 'src', f);
     if (fs.existsSync(p)) vm.runInContext(fs.readFileSync(p, 'utf8'), c, { filename: f });
   }
@@ -421,7 +421,7 @@ test('sniper mission rejects combat procurement; TDM equipment is free and bomb 
  assert.equal(run("buyItem('mrad').ok"),false);assert.equal(run('PLAYER.cur'),'scout');
  assert.equal(run("buyItem('m4').ok"),false);assert.equal(run("buyItem('frag').ok"),false);
  run("SETTINGS.mode='tdm';startMatch();PLAYER.cash=0;");assert.equal(run("buyItem('mrad').ok"),true);assert.equal(run('PLAYER.cash'),0);
- run("PLAYER.alive=false;");assert.equal(run("buyItem('awm').ok"),false);
+ run("PLAYER.alive=false;");assert.equal(run("buyItem('awm').ok"),true);
  run("SETTINGS.mode='bomb';startMatch();PLAYER.cash=0;");assert.equal(run('MATCH.phase'),'buy');assert.equal(run('BOMB.state'),'carried');assert.equal(run("buyItem('mrad').ok"),false);
 });
 

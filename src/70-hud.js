@@ -31,7 +31,7 @@ function syncHUD() {
   const def = BOTS.filter(b => b.team === 'def'), atk = BOTS.filter(b => b.team === 'atk');
   setText('teamDefCount', (def.filter(b => b.alive).length + (PLAYER.alive ? 1 : 0)) + ' / ' + (def.length + 1));
   setText('teamAtkCount', atk.filter(b => b.alive).length + ' / ' + atk.length);
-  setText('rulesTag', sniper ? t('观察 · 隐蔽 · 射击 · 转移') : rules.mode === 'tdm' ? t('限时团队击杀 · 全员重生 · 免费装备') : t(RESPAWN_LABELS[rules.respawnMode]));
+  setText('rulesTag', sniper ? t('观察 · 隐蔽 · 射击 · 转移') : rules.mode === 'tdm' ? t('限时团队击杀 · 全员重生 · 免费选择重生装备') : t(RESPAWN_LABELS[rules.respawnMode]));
   setText('radarMap', MAP.name ? t(MAP.name.split(' · ')[0]) : t('地图'));
   syncMissionHUD();
   EL.debugBadge.classList.toggle('hidden', !SETTINGS.debugMode);
@@ -85,7 +85,7 @@ function updateScoreboard() {
   if (!EL.scoreBody || typeof BOTS === 'undefined') return;
   setText('scoreMap', t(MAP.name));
   const rules = MATCH.rules || SETTINGS;
-  setText('scoreRules', ruleSummary(rules) + (rules.mode === 'sniper' ? ' · ' + t('消灭指挥官并撤离') : rules.mode === 'tdm' ? ' · ' + t('限时团队击杀 · 全员重生 · 免费装备') : ' · ' + t('先赢 {n} 回合', { n: GAME.winRounds })));
+  setText('scoreRules', ruleSummary(rules) + (rules.mode === 'sniper' ? ' · ' + t('消灭指挥官并撤离') : rules.mode === 'tdm' ? ' · ' + t('限时团队击杀 · 全员重生 · 免费选择重生装备') : ' · ' + t('先赢 {n} 回合', { n: GAME.winRounds })));
   const rows = [];
   rows.push({ name: '玩家 · 你', team: 'def', kills: PLAYER.kills, deaths: PLAYER.deaths, alive: PLAYER.alive, respawnT: PLAYER.respawnT, me: true });
   for (const b of BOTS) rows.push({ name: b.name, team: b.team, kills: b.kills, deaths: b.deaths, alive: b.alive, respawnT: b.respawnT, me: false });
@@ -161,12 +161,12 @@ function drawRadar() {
     g.fillStyle = '#f4ead8'; g.font = 'bold 12px monospace'; g.fillText('C4', px(BOMB.x), pz(BOMB.z) - 12);
   }
   if (sniper && MATCH.mission) {
-    const m = MATCH.mission, p = m.stage === 'target' ? m.intel : m.extract;
+    const m = MATCH.mission, p = m.stage === 'extract' || m.stage === 'done' ? m.extract : m.intel;
     if (p) {
       g.strokeStyle = m.stage === 'target' ? '#e0a54c' : '#a0c98a';
       g.beginPath(); g.arc(px(p.x), pz(p.z), (m.stage === 'target' ? 5 : p.r) * S, 0, TAU); g.stroke();
       g.fillStyle = g.strokeStyle; g.font = 'bold 14px monospace'; g.textAlign = 'center';
-      g.fillText(m.stage === 'target' ? '?' : 'E', px(p.x), pz(p.z) - 8);
+      g.fillText(m.stage === 'target' ? '?' : m.stage === 'secure' ? 'I' : 'E', px(p.x), pz(p.z) - 8);
     }
   }
   // 队友
@@ -259,9 +259,14 @@ function hudTick(dt) {
   // 拆弹提示与进度
   const defusing = rules.mode === 'bomb' && MATCH.playerDefuse > 0;
   const c4Near = rules.mode === 'bomb' && MATCH.phase === 'planted' && PLAYER.alive && dist2(PLAYER.x, PLAYER.z, BOMB.x, BOMB.z) < 1.6 * 1.6 && Math.abs(PLAYER.y - BOMB.y) < .65;
-  const mission = sniper && MATCH.mission, extracting = mission?.stage === 'extract' && PLAYER.alive && Math.hypot(PLAYER.x - mission.extract.x, PLAYER.z - mission.extract.z) <= mission.extract.r;
-  EL.defuseBox.classList.toggle('on', defusing || c4Near || extracting);
-  if (extracting) { EL.defuseBar.firstElementChild.style.width = Math.min(100, mission.extractT / 2 * 100) + '%'; setText('defuseTxt', mission.extractT > 0 ? msg('正在撤离 · 剩余 {seconds} 秒', {seconds: Math.max(0,2-mission.extractT).toFixed(1)}) : '按住 E 2 秒撤离'); }
+  const action = missionInteractionStatus(sniper ? MATCH.mission : null, PLAYER), interacting = action.active && action.near;
+  EL.defuseBox.classList.toggle('on', defusing || c4Near || interacting);
+  if (interacting) {
+    EL.defuseBar.firstElementChild.style.width = Math.min(100, action.elapsed / action.duration * 100) + '%';
+    setText('defuseTxt', action.reason === 'ground' ? '回到目标所在的地面' : action.reason === 'moving' ? '停止移动后按住 E'
+      : action.elapsed > 0 ? msg(action.secure ? '正在回收 · 剩余 {seconds} 秒' : '正在撤离 · 剩余 {seconds} 秒', {seconds: action.remaining.toFixed(1)})
+      : msg(action.secure ? '按住 E {seconds} 秒回收情报' : '按住 E {seconds} 秒撤离', {seconds: action.duration}));
+  }
   if (defusing) { EL.defuseBar.firstElementChild.style.width = (MATCH.playerDefuse * 100).toFixed(0) + '%'; setText('defuseTxt', t('正在拆弹 · 剩余 {seconds} 秒', { seconds: ((1 - MATCH.playerDefuse) * GAME.defuseTime).toFixed(1) })); }
   else if (c4Near) { EL.defuseBar.firstElementChild.style.width = '0%'; setText('defuseTxt', t('按住 E 拆除炸弹')); }
   // 横幅
@@ -272,7 +277,7 @@ function hudTick(dt) {
   } else EL.banner.classList.remove('on');
   // 击杀信息
   syncKillFeed();
-  const hint = !alive || overlay || c4Near || extracting ? '' : UI.noticeUntil > now ? UI.notice
+  const hint = !alive || overlay || c4Near || interacting ? '' : UI.noticeUntil > now ? UI.notice
     : MATCH.phase === 'buy' ? t('B 采购 · 关闭采购后倒计时继续')
     : sniper && SETTINGS.showHints && now < UI.hintUntil ? t('右键开镜 · Ctrl 蹲伏 · 保持隐蔽，避免反复暴露阵地')
     : w.id === 'frag' ? t('左键投掷 · 鼠标调整方向与仰角')
@@ -282,7 +287,7 @@ function hudTick(dt) {
   UI.radarT -= dt;
   if (UI.radarT <= 0) { UI.radarT = 0.12; drawRadar(); }
   // 商店计时器
-  if (UI.scoreOpen) { if (t - (UI.scoreT || 0) > 0.5) { UI.scoreT = t; updateScoreboard(); } }
+  if (UI.scoreOpen) { if (now - (UI.scoreT || 0) > 0.5) { UI.scoreT = now; updateScoreboard(); } }
   // 比赛结束
   if (MATCH.phase === 'matchover' && EL.over.classList.contains('hidden')) showOver();
   // 鼠标锁定提示
@@ -295,9 +300,9 @@ function syncMissionHUD() {
   const m = MATCH.rules?.mode === 'sniper' ? MATCH.mission : null;
   EL.missionBox.classList.toggle('hidden', !m || MATCH.phase !== 'live');
   if (!m) return;
-  const extracting = m.stage === 'extract';
-  setText('missionTitle', extracting ? '目标已清除 · 返回起点撤离' : msg('清除指挥官 {name}', {name: m.targetName}));
-  setText('missionDetail', extracting ? msg('撤离点距离 {distance} 米 · 按住 E 2 秒', {distance: Math.ceil(Math.hypot(PLAYER.x-m.extract.x,PLAYER.z-m.extract.z))}) : '雷达 ? 为最后情报区域；目视确认后以 T 标记');
+  const action = missionInteractionStatus(m, PLAYER);
+  setText('missionTitle', m.stage === 'secure' ? '前往目标位置回收情报' : m.stage === 'extract' ? '情报已回收 · 返回起点撤离' : msg('清除指挥官 {name}', {name: m.targetName}));
+  setText('missionDetail', action.active ? msg(action.secure ? '情报距离 {distance} 米 · I 标记' : '撤离点距离 {distance} 米 · E 标记', {distance: Math.ceil(action.distance)}) : '雷达 ? 为最后情报区域；目视确认后以 T 标记');
 }
 
 function syncMissionTarget(hidden) {

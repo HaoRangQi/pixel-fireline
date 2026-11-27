@@ -1,0 +1,675 @@
+{
+  "checked_at": "2026-11-27T11:38:06.976048+00:00",
+  "related_running_processes": 0,
+  "listening_ports": {
+    "8194": "closed",
+    "9534": "closed",
+    "9536": "closed"
+  },
+  "removed_entries": 130,
+  "remaining_system_temporary_entries": [],
+  "removed": [
+    {
+      "name": "fireline-acceptance-control.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-ai-after.json",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-ai-baseline.json",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-ai-before",
+      "kind": "directory",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-ai-build.py",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-ai-record.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-ai-regression.txt",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-ai-sim.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-aim-before",
+      "kind": "directory",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-aim-capture.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-aim-rays.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-all-green.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-all-tests.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-arsenal-green.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-catalog-green.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-cleanup-inventory.json",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-combined.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-contract-tests.py",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-docs-update.py",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-en-130-launch.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-en-130-menu.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-en-130-settings.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-en-bomb-shop.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-en-menu.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-en-settings.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-en-sniper-help.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-en-tdm-shop.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-expansion-features.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-expansion-input.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-final-script.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-final-tests.txt",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-final-ui.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-grenade-direction.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-grenade-tests.txt",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-i18n-polish.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-integrate-green.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-integrate-ui.py",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-locale-states.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-mode-baseline.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-modern-tests.txt",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-natural-contact.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-natural-engagement.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-natural-failure.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-natural-flank.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-natural-guard.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-natural-input.jsonl",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-natural-intel-partial.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-natural-intel-secured.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-natural-mission-complete.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-natural-run.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-natural-secure-stage.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-natural-single-target.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-natural-west.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-outdoor-detailed.txt",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-outdoor-green.txt",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-outdoor-red.txt",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-outdoor-vistas.txt",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-pine-green.txt",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-play.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-preview-8194.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-preview-browser.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-preview-cdp.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-qa.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-quarry-green.txt",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-repair-test-index.txt",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-repair-tests.py",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-repairs-browser.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-repairs-first.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-repairs-full.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-repairs-green1.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-repairs-menu-en-final.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-repairs-menu.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-repairs-red.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-repairs-scoreboard.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-repairs-tdm-final.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-repairs-tdm-selected.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-repairs-weapon-green.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-restart-20261127.json",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-restart-settings.json",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-resume-check.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-scope-12x.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-scope-4x.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell-before-ui.html",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell-debugOverlay-1.3.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell-debugOverlay-1.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell-fixture.html",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell-hud-1.3.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell-hud-1.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell-layout-check.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell-menu-1.3.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell-menu-1.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell-score-1.3.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell-score-1.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell-settingsOverlay-1.3.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell-settingsOverlay-1.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell-shop-1.3.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell-shop-1.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shell.py",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-shutdown-push-20261127.json",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-sightline-tests.txt",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-sniper-complete.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-sniper-extract.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-sniper-live.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-sniper-target.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-staged-whitespace.txt",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-stop-inventory.json",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-ui-browser.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-ui-cdp.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-ui-errors.json",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-ui-final-layout.json",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-ui-original-20261125",
+      "kind": "directory",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-ui-panel-original.js",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-ui-qa.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-ui-red.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-vis-cdp.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-visibility",
+      "kind": "directory",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-visibility-browser.cjs",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-visibility-build.py",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-visible-browser.log",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-water-no-sky.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-weapon-baseline-20261125",
+      "kind": "directory",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-zh-menu.png",
+      "kind": "file",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-combat-baseline-i9wx3xu7",
+      "kind": "directory",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-expansion-baseline-20261126-004701-od59eabh",
+      "kind": "directory",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-expansion-baseline-20261126-004711-4gh2a402",
+      "kind": "directory",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-final-source-7kvtbs38",
+      "kind": "directory",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-tactics-baseline-76xa65sa",
+      "kind": "directory",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-weapon-feel-_a_ch916",
+      "kind": "directory",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "fireline-work-record-thq04qpo",
+      "kind": "directory",
+      "location": "system temporary directory"
+    },
+    {
+      "name": "tools/__pycache__",
+      "location": "repository cache"
+    }
+  ],
+  "retained": "Repository source, version history, acceptance evidence, reference material and recovery artifacts",
+  "tests_reused": {
+    "full": {
+      "pass": 360,
+      "fail": 0
+    },
+    "final_ui_i18n_build": {
+      "pass": 58,
+      "fail": 0
+    }
+  },
+  "source_build_equal": true,
+  "source_changed_this_push_round": false
+}

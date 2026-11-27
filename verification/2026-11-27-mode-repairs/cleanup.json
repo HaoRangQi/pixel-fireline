@@ -1,0 +1,10 @@
+{
+  "qa_processes_before": 8,
+  "qa_processes_after": 0,
+  "temporary_profile_removed": true,
+  "ports": {
+    "8194": "closed",
+    "9536": "closed"
+  },
+  "scope": "Dedicated FIRELINE repair QA browser only"
+}

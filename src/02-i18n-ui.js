@@ -1,5 +1,7 @@
 // English catalog: ui. Chinese sources are stable translation keys.
 Object.assign(I18N.en, {
+  "已选择": "Selected",
+  "4 切换 · 左键投掷 · 每次重生 1 颗": "Press 4 · left-click to throw · 1 per respawn",
   "行动开始":"Action begins",
   "没有手雷":"No grenades",
   "在购买阶段按 B 采购":"Press B to buy during the buy phase",
@@ -339,4 +341,39 @@ Object.assign(I18N.en, {
   "铁栈": "Iron Siding",
   "盐城": "Salt City",
   "雪线": "Snowline"
+});
+
+Object.assign(I18N.en, {
+  "限时团队击杀 · 全员重生 · 免费选择重生装备": "Timed team kills · respawn · choose next loadout",
+  "击毙指挥官 · 回收情报 · 返回撤离": "Eliminate commander · recover intel · extract",
+  "比赛进行时可选择重生装备": "Choose a respawn loadout during the match",
+  "已选为重生装备": "Selected for respawn",
+  "已选择 {item} · 下次重生生效": "Selected {item} · applies on next respawn",
+  "前往目标位置，按住 E 回收情报": "Move to the target and hold E to recover intel",
+  "情报已回收": "Intel secured",
+  "回到目标所在的地面": "Return to the objective ground level",
+  "停止移动后按住 E": "Stop moving, then hold E",
+  "正在回收 · 剩余 {seconds} 秒": "Recovering intel · {seconds} sec remaining",
+  "按住 E {seconds} 秒回收情报": "Hold E for {seconds} seconds to recover intel",
+  "按住 E {seconds} 秒撤离": "Hold E for {seconds} seconds to extract",
+  "前往目标位置回收情报": "Recover intel from the commander",
+  "情报已回收 · 返回起点撤离": "Intel secured · return to insertion",
+  "情报距离 {distance} 米 · I 标记": "Intel {distance} m · I marker",
+  "撤离点距离 {distance} 米 · E 标记": "Extraction {distance} m · E marker",
+  "选择下次重生装备": "Choose next respawn loadout",
+  "按住回收情报 / 撤离": "Hold to recover intel / extract",
+  "击毙指挥官后，靠近目标位置回收情报，再返回起点撤离。队友负责入口掩护。": "Eliminate the commander, recover intel at the body, then return to insertion. Your squad covers the approach.",
+  "率先达到目标击杀数的一方获胜。装备免费选择，在下次重生生效。": "Reach the team kill target first. Loadouts are free and apply on your next respawn.",
+  "8 分钟 · 不重生 · 回收情报需 E 1.5 秒，撤离需 E 2 秒。": "8 minutes · no respawn · hold E for 1.5 sec to secure intel, 2 sec to extract.",
+  "双方全员重生 · 选择重生装备 · 比赛限时。": "Both teams respawn · choose your next loadout · timed match.",
+  "按 {keys} 选择装备，下次重生时领取。": "Press {keys} to choose equipment for your next respawn.",
+  "选择不会改变当前装备；下次重生时应用并补充弹药。": "Your current equipment stays in use. The selected loadout and full ammunition arrive on your next respawn.",
+  "重生装备": "Respawn loadout",
+  "保存选择": "Save selection",
+  "免费选择 · 下次重生生效 · 已暂停": "Free selection · next respawn · paused",
+  "下次重生生效": "Applies on next respawn",
+  "比赛进行时按 B 选择重生装备": "Press B during the match to choose your next loadout",
+  "按 B 选择下次重生装备": "Press B to choose your next respawn loadout",
+  "开战前狙击装备": "Starting sniper rifle",
+  "开镜时减小 / 增大倍率": "Decrease / increase zoom while scoped"
 });

@@ -17,7 +17,7 @@ const GAME = {
   botHp: 100,
   buyTime: 12, roundTime: 100, bombTime: 40, plantTime: 3.2, defuseTime: 5.0,
   tdmTarget: 30, tdmTime: 300,
-  sniperTime: 480, winRounds: 6, teamSize: 6, maxTeamSize: 12, respawnDelay: 3,
+  sniperTime: 480, intelTime: 1.5, extractTime: 2, winRounds: 6, teamSize: 6, maxTeamSize: 12, respawnDelay: 3,
   cashStart: 1200, cashKill: 300, cashWin: 3000, cashLoss: 1400, cashPlant: 300, cashDefuse: 300, cashCap: 9000,
 };
 
@@ -115,9 +115,9 @@ const DIFFICULTY = {
 
 const MODE_LABELS = { tdm: '团队竞技', bomb: '经典爆破', sniper: '隐蔽狙击' };
 const MODE_DESCRIPTIONS = {
-  tdm: '限时团队击杀 · 全员重生 · 免费装备',
+  tdm: '限时团队击杀 · 全员重生 · 免费选择重生装备',
   bomb: '经典战术爆破 · 采购、安放与拆除 C4',
-  sniper: '消灭指定指挥官并撤离 · 暴露会招来搜索',
+  sniper: '击毙指挥官 · 回收情报 · 返回撤离',
 };
 const WEATHER_LABELS = { clear: '晴天', rain: '雨天', fog: '薄雾', snow: '飘雪' };
 const TIME_LABELS = { day: '日间', night: '夜战' };
@@ -133,7 +133,7 @@ const BOT_TITLES = {
 const SETTINGS_KEY = 'fireline.settings.v1';
 const SETTINGS_DEFAULT = {
   sens: 1.0, volume: 0.8, difficulty: 'veteran', quality: 1.0, crosshair: '#a8ff8a',
-  language: 'zh-CN', scopeZoom: 4,
+  language: 'zh-CN', scopeZoom: 4, sniperWeapon: 'scout',
   crosshairSize: 1, crosshairThickness: 2, crosshairGap: 6, crosshairOutline: true, crosshairGlow: true, crosshairDot: true, crosshairDynamic: false,
   mode: 'bomb', botTactics: 'balanced', weather: 'clear', timeOfDay: 'day',
   defSize: 6, atkSize: 6, respawnMode: 'off', debugMode: false, mapId: 'harbor',
@@ -150,6 +150,7 @@ function normalizeSettings(raw) {
   return {
     sens: n('sens', 0.3, 2.2), volume: n('volume', 0, 1), quality: n('quality', 0.55, 1),
     language: r.language === 'en' ? 'en' : 'zh-CN', scopeZoom: Math.round(n('scopeZoom', 2, 12) * 2) / 2,
+    sniperWeapon: SNIPER_WEAPONS.includes(r.sniperWeapon) ? r.sniperWeapon : 'scout',
     difficulty: Object.hasOwn(DIFFICULTY, r.difficulty) ? r.difficulty : SETTINGS_DEFAULT.difficulty,
     crosshair: typeof r.crosshair === 'string' && /^#[0-9a-f]{6}$/i.test(r.crosshair) ? r.crosshair : SETTINGS_DEFAULT.crosshair,
     defSize: n('defSize', 1, GAME.maxTeamSize, true), atkSize: n('atkSize', 1, GAME.maxTeamSize, true),

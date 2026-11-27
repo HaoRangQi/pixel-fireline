@@ -122,6 +122,7 @@ test('vertical look limit only accrues the recoil angle actually applied', () =>
 test('switching to knife or frag settles the fired weapon without resetting the camera or breaking ADS rules', () => {
   for (const id of ['knife', 'frag']) {
     const { run } = makeGame('awm');
+    if (id === 'frag') run("giveWeapon('frag');");
     run(`tryFire();var before=PLAYER.pitch;switchWeapon('${id}');setAds(true);`);
     assert.equal(run('PLAYER.ads'), false);
     assert.equal(run('PLAYER.pitch'), run('before'));

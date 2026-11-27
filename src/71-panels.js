@@ -39,6 +39,7 @@ function initHUD() {
     SETTINGS.difficulty = b.dataset.diff; applyDifficulty(); saveSettings(); syncRuleSettings();
   });
   for (const suffix of ['', '2']) {
+    for (const id of SNIPER_WEAPONS) { const option = document.createElement('option'); option.value = id; option.textContent = t(WEAPONS[id].name); EL['sniperWeapon' + suffix].appendChild(option); }
     const selector = EL['mapId' + suffix]; selector.innerHTML = '';
     for (const map of Object.values(MAPS)) {
       const option = document.createElement('option'); option.value = map.id; option.textContent = t(map.name);
@@ -51,7 +52,7 @@ function initHUD() {
         EL[key + suffix].appendChild(option);
       }
     }
-    for (const key of ['defSize', 'atkSize', 'respawnMode', 'mapId', 'mode', 'botTactics', 'weather', 'timeOfDay']) on(key + suffix, 'change', e => {
+    for (const key of ['defSize', 'atkSize', 'respawnMode', 'mapId', 'mode', 'botTactics', 'weather', 'timeOfDay', 'sniperWeapon']) on(key + suffix, 'change', e => {
       SETTINGS[key] = e.target.value; saveSettings(); syncRuleSettings();
     });
     for (const b of EL['teamPresets' + suffix].querySelectorAll('button')) b.addEventListener('click', () => {
@@ -118,11 +119,11 @@ function applyUIPreferences() { EL.ui.style.setProperty('--ui-scale', SETTINGS.u
 function ruleSummary(r) {
   const map = t(MAPS[r.mapId].name.split(' · ')[0]);
   const respawn = r.mode === 'sniper' || r.mode === 'tdm' ? '' : ' · ' + t(RESPAWN_LABELS[r.respawnMode]);
-  return map + ' · ' + r.defSize + 'v' + r.atkSize + ' · ' + t(MODE_LABELS[r.mode]) + ' · ' + t(TIME_LABELS[r.timeOfDay]) + ' / ' + t(WEATHER_LABELS[r.weather]) + ' · ' + t(BOT_TACTICS_LABELS[r.botTactics]) + respawn;
+  return map + ' · ' + r.defSize + 'v' + r.atkSize + ' · ' + t(MODE_LABELS[r.mode]) + ' · ' + t(TIME_LABELS[r.timeOfDay]) + ' / ' + t(WEATHER_LABELS[r.weather]) + ' · ' + t(BOT_TACTICS_LABELS[r.botTactics]) + respawn + (r.mode === 'sniper' ? ' · ' + t(WEAPONS[r.sniperWeapon].name) : '');
 }
 function syncRuleSettings() {
   for (const suffix of ['', '2']) {
-    for (const key of ['defSize', 'atkSize', 'respawnMode', 'mapId', 'mode', 'botTactics', 'weather', 'timeOfDay']) EL[key + suffix].value = SETTINGS[key];
+    for (const key of ['defSize', 'atkSize', 'respawnMode', 'mapId', 'mode', 'botTactics', 'weather', 'timeOfDay', 'sniperWeapon']) EL[key + suffix].value = SETTINGS[key];
     for (const map of Object.values(MAPS)) {
       const option = [...EL['mapId' + suffix].children].find(e => e.value === map.id);
       if (option) option.textContent = t(map.name);
@@ -130,6 +131,8 @@ function syncRuleSettings() {
     for (const [key, labels] of [['mode', MODE_LABELS], ['botTactics', BOT_TACTICS_LABELS], ['weather', WEATHER_LABELS], ['timeOfDay', TIME_LABELS]]) {
       for (const option of EL[key + suffix].children) option.textContent = t(labels[option.value]);
     }
+    EL['sniperLoadout' + suffix].classList.toggle('hidden', SETTINGS.mode !== 'sniper');
+    for (const option of EL['sniperWeapon' + suffix].children) option.textContent = t(WEAPONS[option.value].name);
     const fixedRespawn = SETTINGS.mode === 'sniper' || SETTINGS.mode === 'tdm';
     EL['respawnMode' + suffix].disabled = fixedRespawn;
     if (fixedRespawn) EL['respawnMode' + suffix].value = SETTINGS.mode === 'tdm' ? 'all' : 'off';
@@ -168,7 +171,7 @@ function syncRuleSettings() {
   setText('menuSummary', ruleSummary(SETTINGS) + ' · ' + t(DIFFICULTY[SETTINGS.difficulty].name));
   const current = MATCH.rules || SETTINGS;
   setText('pauseSummary', ruleSummary(current));
-  const different = ['mapId', 'defSize', 'atkSize', 'respawnMode', 'mode', 'botTactics', 'weather', 'timeOfDay'].some(k => current[k] !== SETTINGS[k]);
+  const different = ['mapId', 'defSize', 'atkSize', 'respawnMode', 'mode', 'botTactics', 'weather', 'timeOfDay', 'sniperWeapon'].some(k => current[k] !== SETTINGS[k]);
   setText('pendingRules', !UI.menuOpen && different
     ? t('本场：{current}。已保存下场：{next}', { current: ruleSummary(current), next: ruleSummary(SETTINGS) })
     : t('已保存：{rules}。下次新比赛生效。', { rules: ruleSummary(SETTINGS) }));
@@ -237,12 +240,12 @@ function showHelp(on) {
 function syncHelp() {
   const mode = (UI.menuOpen ? SETTINGS : MATCH.rules || SETTINGS).mode;
   const sniper = mode === 'sniper', bomb = mode === 'bomb';
-  setText('helpBuy', t(sniper ? '任务中不可换装' : mode === 'tdm' ? '存活时免费换装' : '采购（购买阶段）'));
+  setText('helpBuy', t(sniper ? '任务中不可换装' : mode === 'tdm' ? '选择下次重生装备' : '采购（购买阶段）'));
   EL.helpDefuse.classList.toggle('hidden', !bomb && !sniper);
-  setText('helpUse', t(sniper ? '在撤离点按住 2 秒撤离' : '按住拆除炸弹'));
+  setText('helpUse', t(sniper ? '按住回收情报 / 撤离' : '按住拆除炸弹'));
   setText('helpRulesTitle', t(mode === 'sniper' ? '隐蔽狙击 · 指定目标与撤离' : mode === 'tdm' ? '团队竞技 · 限时团队击杀' : '守住 A/B 点，阻止爆破'));
-  setText('helpRulesBody', t(mode === 'sniper' ? '隐蔽狙击任务：消灭指定指挥官并撤离；暴露会招来搜索。' : mode === 'tdm' ? '限时内率先达到目标击杀数的一方获胜。双方持续重生，装备免费。' : '你是保卫者。C4 安放后，靠近炸弹并按住 E 拆除；先赢 {n} 回合的一方获胜。', { n: GAME.winRounds }));
-  setText('helpRulesTiming', t(sniper ? '8 分钟 · 不重生 · 完成目标后返回起点，按住 E 2 秒撤离。' : mode === 'tdm' ? '双方全员重生 · 装备免费 · 比赛限时。' : '购买阶段 12 秒 · 行动阶段 100 秒 · C4 倒计时 40 秒 · 拆除需要 5 秒。'));
+  setText('helpRulesBody', t(mode === 'sniper' ? '击毙指挥官后，靠近目标位置回收情报，再返回起点撤离。队友负责入口掩护。' : mode === 'tdm' ? '率先达到目标击杀数的一方获胜。装备免费选择，在下次重生生效。' : '你是保卫者。C4 安放后，靠近炸弹并按住 E 拆除；先赢 {n} 回合的一方获胜。', { n: GAME.winRounds }));
+  setText('helpRulesTiming', t(sniper ? '8 分钟 · 不重生 · 回收情报需 E 1.5 秒，撤离需 E 2 秒。' : mode === 'tdm' ? '双方全员重生 · 选择重生装备 · 比赛限时。' : '购买阶段 12 秒 · 行动阶段 100 秒 · C4 倒计时 40 秒 · 拆除需要 5 秒。'));
 }
 function toggleDebug(force) {
   const on = force === undefined ? !UI.debugOpen : !!force;
@@ -359,11 +362,14 @@ function renderOver() {
 }
 function hideOver() { EL.over.classList.add('hidden'); }
 
+function shopDescription(item) {
+  return t(item.id === 'frag' && (MATCH.rules || SETTINGS).mode === 'tdm' ? '4 切换 · 左键投掷 · 每次重生 1 颗' : item.desc);
+}
 function buildShop() {
   EL.shopList.innerHTML = '';
   for (const it of SHOP) {
     const row = document.createElement('button'); row.type = 'button'; row.className = 'shopItem'; row.dataset.id = it.id;
-    row.innerHTML = '<span class="key">' + it.key + '</span><span class="shopCopy"><span class="nm">' + t(it.name) + '</span><span class="ds">' + t(it.desc) + '</span></span><div class="pr"></div>';
+    row.innerHTML = '<span class="key">' + it.key + '</span><span class="shopCopy"><span class="nm">' + t(it.name) + '</span><span class="ds">' + shopDescription(it) + '</span></span><div class="pr"></div>';
     const image = document.createElement('img'); image.className = 'shopThumb'; image.alt = '';
     image.src = UI_EQUIPMENT_SHOTS[it.id]; image.width = 96; image.height = 58; image.draggable = false;
     row.insertBefore(image, row.querySelector('.shopCopy'));
@@ -392,7 +398,7 @@ function selectShopPage(page) {
   if (UI.shopSelected) showShopDetail(UI.shopSelected);
   const keys = items.map(it => it.key), shortcuts = keys.every((key, i) => +key === i + 1) ? '1–' + keys.length : keys.join(' / ');
   setText('shopMessage', (MATCH.rules || SETTINGS).mode === 'tdm'
-    ? t('团队换装 · 按 {keys} 或点击免费换装。', { keys: shortcuts })
+    ? t('按 {keys} 选择装备，下次重生时领取。', { keys: shortcuts })
     : t('数字键 {keys} 采购本页装备；关闭后继续倒计时。', { keys: shortcuts }));
 }
 function shopBuyKey(key) {
@@ -410,12 +416,13 @@ function showShopDetail(id) {
   EL.shopDetailImage.alt = t(item.name) + t('装备预览');
   setText('shopDetailName', t(item.name));
   setText('shopDetailType', t(item.kind === 'armor' ? '防护装备' : item.kind === 'nade' ? '投掷装备' : w.bolt ? '栓动狙击枪' : w.auto ? '全自动武器' : '半自动武器'));
-  setText('shopDetailDesc', t(item.desc));
+  setText('shopDetailDesc', shopDescription(item));
   const stats = item.kind === 'armor' ? [[t('护甲'), GAME.playerArmor], [t('作用'), t('吸收部分伤害')]]
     : item.kind === 'nade' ? [[t('携带'), '1' + t(' 颗')], [t('引信'), t('{seconds} 秒', { seconds: WEAPONS.frag.fuse })]]
     : [[t('弹匣'), w.mag + t(' 发')], [t('换弹'), w.reloadMode === 'shell' ? t('逐发 · {seconds} 秒/发', { seconds: w.reloadInsert }) : t('{seconds} 秒', { seconds: w.reload })], [t('瞄具'), t(w.scope ? '瞄准镜' : '机械瞄准')]];
   const html = stats.map(([key, value]) => '<div><dt>' + key + '</dt><dd>' + value + '</dd></div>').join('');
   if (EL.shopDetailStats.innerHTML !== html) EL.shopDetailStats.innerHTML = html;
+  if ((MATCH.rules || SETTINGS).mode === 'tdm') { setText('shopReplaceHint', '选择不会改变当前装备；下次重生时应用并补充弹药。'); return; }
   const previous = w && PLAYER.slots[w.slot];
   setText('shopReplaceHint', item.kind === 'weapon' && previous && previous !== id
     ? t((MATCH.rules || SETTINGS).mode === 'tdm' ? '换装后替换当前' : '购买后替换当前') + (w.slot === 1 ? t('主武器：') : t('副武器：')) + t(WEAPONS[previous].name)
@@ -423,23 +430,23 @@ function showShopDetail(id) {
 }
 function syncShop() {
   const tdm = (MATCH.rules || SETTINGS).mode === 'tdm', free = SETTINGS.debugMode || tdm;
-  setText('shopTitle', t(tdm ? '战术换装' : '战术采购'));
-  setText('shopClose', t(tdm ? '完成换装' : '完成采购'));
+  setText('shopTitle', t(tdm ? '重生装备' : '战术采购'));
+  setText('shopClose', t(tdm ? '保存选择' : '完成采购'));
   setText('shopCash', free ? '∞' : '$' + PLAYER.cash);
-  setText('shopMode', t(tdm ? '团队换装 · 免费 · 已暂停' : SETTINGS.debugMode ? '调试采购 · 免费 · 已暂停' : '采购中 · 已暂停'));
+  setText('shopMode', t(tdm ? '免费选择 · 下次重生生效 · 已暂停' : SETTINGS.debugMode ? '调试采购 · 免费 · 已暂停' : '采购中 · 已暂停'));
   setText('shopClockLabel', t(tdm ? '本场剩余' : '准备时间'));
   for (const row of EL.shopList.children) {
     const it = SHOP.find(s => s.id === row.dataset.id);
     row.querySelector('.nm').textContent = t(it.name);
-    row.querySelector('.ds').textContent = t(it.desc);
-    const owned = it.kind === 'weapon' ? PLAYER.slots[1] === it.id || PLAYER.slots[2] === it.id
+    row.querySelector('.ds').textContent = shopDescription(it);
+    const owned = tdm ? loadoutHasItem(PLAYER.nextLoadout || DEFAULT_TDM_LOADOUT, it) : it.kind === 'weapon' ? PLAYER.slots[1] === it.id || PLAYER.slots[2] === it.id
       : it.kind === 'armor' ? PLAYER.armor >= GAME.playerArmor : PLAYER.nades > 0;
     const poor = !free && PLAYER.cash < it.price && !owned;
     row.classList.toggle('poor', poor); row.classList.toggle('owned', owned);
     row.setAttribute('aria-disabled', String(owned || poor));
-    const price = owned ? t(it.kind === 'armor' ? '护甲已满' : it.kind === 'nade' ? '已有手雷' : '已装备') : free ? t('免费') : '$' + it.price;
-    const detail = owned ? t('无需购买') : poor ? t('还差 ${amount}', { amount: it.price - PLAYER.cash }) : free ? t('点击领取') : t('点击购买');
-    const html = '<span class="price">' + price + '</span><small>' + detail + '</small>';
+    const price = owned && tdm ? t('已选择') : owned ? t(it.kind === 'armor' ? '护甲已满' : it.kind === 'nade' ? '已有手雷' : '已装备') : free ? t('免费') : '$' + it.price;
+    const detail = tdm ? '' : owned ? t('无需购买') : poor ? t('还差 ${amount}', { amount: it.price - PLAYER.cash }) : free ? t('点击领取') : t('点击购买');
+    const html = '<span class="price">' + price + '</span>' + (detail ? '<small>' + detail + '</small>' : '');
     const p = row.querySelector('.pr'); if (p.innerHTML !== html) p.innerHTML = html;
   }
   setText('shopTimer', tdm ? fmtClock(MATCH.timer) : t('{seconds} 秒', { seconds: Math.max(0, Math.ceil(MATCH.phase === 'buy' ? MATCH.phaseT : 0)) }));
@@ -448,8 +455,8 @@ function syncShop() {
 function openShop() {
   const mode = (MATCH.rules || SETTINGS).mode, tdm = mode === 'tdm';
   if (mode === 'sniper') { UI.notice = msg('任务中不可换装；按 R 装填现有弹药'); UI.noticeUntil = SH.uTime.value + 3; return; }
-  if ((tdm ? MATCH.phase !== 'live' || !PLAYER.alive : MATCH.phase !== 'buy') || UI.menuOpen || UI.paused || UI.debugOpen || UI.settingsOpen || UI.helpOpen || UI.scoreOpen) {
-    UI.notice = msg(tdm ? '存活时按 B 免费更换装备' : '本回合采购已结束'); UI.noticeUntil = SH.uTime.value + 2; return;
+  if ((tdm ? MATCH.phase !== 'live' : MATCH.phase !== 'buy') || UI.menuOpen || UI.paused || UI.debugOpen || UI.settingsOpen || UI.helpOpen || UI.scoreOpen) {
+    UI.notice = msg(tdm ? '比赛进行时按 B 选择重生装备' : '本回合采购已结束'); UI.noticeUntil = SH.uTime.value + 2; return;
   }
   UI.shopOpen = true; releasePlayInput(); EL.shop.classList.remove('hidden');
   selectShopPage('classic'); EL.shopMessage.classList.remove('error');

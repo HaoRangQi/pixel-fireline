@@ -1,6 +1,8 @@
 # FIRELINE 提交准备
 
-2026-11-27 更新：本次提交包含三模式任务、2–12×狙击镜倍率和中英文切换，证据见 [本轮报告](verification/2026-11-27-modes-i18n/REPORT.md)。用户已明确要求关闭相关进程及遗留，并提交到现有远程仓库。
+2026-11-27 模式修复：本批提交修复装备所有权、记分板刷新、狙击回收流程、团队竞技重生装备和交互提示，并加入开战前选狙击枪、镜内倍率快捷键。完整回归 **360/360**，最后文案调整后的 UI/国际化/构建检查 **58/58**；证据见 [模式修复报告](verification/2026-11-27-mode-repairs/REPORT.md)。用户已追加要求清理所有相关进程和临时遗留，并推送到现有 `origin/main`；正式预览保持关闭。
+
+此前三模式、2–12×狙击镜倍率和中英文切换已按用户要求提交到远程 `main`，提交为 `533d9a07a5780e39d9e97e1a9136287865847471`；历史证据见 [国际化报告](verification/2026-11-27-modes-i18n/REPORT.md)。
 
 2026-11-26 首次交付范围：11 图、15 枪、爆破/狙击、准星和装备预览、操控/AI/声音/死亡复盘，以及四天气、日间/夜战、手电和每图双入口高台。最新证据见 [最终报告](verification/2026-11-26-environment/REPORT.md)。交付收口后，用户追加授权关闭相关进程并完成提交推送；本文件列明独立仓库的提交与分发边界。
 
@@ -40,7 +42,7 @@ node --test tools/*.test.cjs
 
 检查 `git status --short`、`git diff --cached --stat` 和 `git diff --cached --name-only`，确认源码、vendor、基线 JSON、正式单文件、许可和文档齐全，没有研究下载、QA 候选、私人存档或其他游戏文件。
 
-当前三模式版本的 [完整回归](verification/2026-11-27-modes-i18n/tests.txt) **350/350 通过**；最后布局修改后的 [UI 与构建检查](verification/2026-11-27-modes-i18n/layout-checks.txt) **51/51 通过**。提交前再次确认正式单文件与当前源码重建逐字一致，2,554,845 字节；本次关停与提交准备没有修改游戏源码，这些验证仍适用。
+当前修复候选的 [完整回归](verification/2026-11-27-mode-repairs/tests.txt) **360/360 通过**；最后文案修改后的 [UI、国际化与构建检查](verification/2026-11-27-mode-repairs/final-ui-tests.txt) **58/58 通过**。正式单文件与当前源码重建逐字节一致，UTF-8 大小为 **2,563,478 字节**。修复前已推送版本的 350/350 全量及 51/51 布局检查保留在国际化报告中。
 
 2026-11-26 天气夜战版本已有 **335/335 全量通过**记录：[完整输出](verification/2026-11-26-environment/final-tests-green.txt)。正式构建另核对源码重建一致性、内嵌许可、8194 的 HTTP 实体与实际浏览器开局，结果见 [production-check.json](verification/2026-11-26-environment/production-check.json)。
 
@@ -52,4 +54,4 @@ node --test tools/*.test.cjs
 
 预览使用 `python3 tools/serve.py --port 8194`，地址为 **http://127.0.0.1:8194/**，禁用页面缓存。服务直接读取正式 `index.html`，已有服务无须为新构建重启。旧单文件恢复副本位于本机 `verification/2026-11-26-environment/index-before-final.html`；它不进入提交，正常情况下应从已保存源码重新构建。
 
-按用户最后要求，本次推送前已关闭正式预览和遗留验收进程；游戏服务保持关闭，后续需要游玩时再手动启动上述命令。跳离高台落地确认仍按原安排延后。
+前轮推送前已按用户要求关闭正式预览和遗留验收进程。本轮修复使用独立浏览器读取离线文件，验收后关闭浏览器并移除其临时 profile，8194 保持关闭。推送前复核进程归属、清理系统临时目录中的 FIRELINE 测试遗留及 Python 缓存，保留仓库内的验收证据与恢复材料；记录见 [推送前清理](verification/2026-11-27-mode-repairs/shutdown-before-push.json)。后续需要在线预览时再手动启动上述命令。跳离高台落地确认仍按原安排延后。

@@ -32,7 +32,7 @@ function makeGame() {
   const run = expression => vm.runInContext(expression, context);
   run('var R={cam:new THREE.PerspectiveCamera(66,1,0.03,400),scene:new THREE.Scene()}; R.cam.position.set(0,1.3,0); var MAT={world:new THREE.MeshBasicMaterial({vertexColors:true}),viewmodel:new THREE.MeshBasicMaterial({vertexColors:true})};');
   const load = file => vm.runInContext(fs.readFileSync(path.join(ROOT, 'src', file), 'utf8'), context, { filename: file });
-  load('00-util.js'); load('01-i18n.js'); load('05-data.js');
+  load('00-util.js'); load('01-i18n.js'); load('05-data.js'); load('08-objectives.js');
   const originalWeapons = JSON.parse(run('JSON.stringify(WEAPONS)'));
   const originalShop = JSON.parse(run('JSON.stringify(SHOP)'));
   for (const file of ['06-arsenal.js', '07-modern-arsenal.js', '10-gfx.js', '26-map-data.js', '49-modern-models.js', '49-viewmodels.js', '51-weapon.js', '52-viewmodel-motion.js', '61-match.js', '62-debug.js']) load(file);

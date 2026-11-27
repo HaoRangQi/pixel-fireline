@@ -7,7 +7,7 @@ const PLAYER = {
   x: 0, y: 0, z: 23.6, vx: 0, vy: 0, vz: 0,
   yaw: 0, pitch: 0, hp: 100, armor: 0, alive: true, team: 'def',
   crouch: 0, onGround: true, moveSpeed: 0, walkPhase: 0,
-  slots: { 1: null, 2: 'pistol', 3: 'knife', 4: null }, cur: 'pistol', curSlot: 2,
+  slots: { 1: null, 2: 'pistol', 3: 'knife', 4: null }, cur: 'pistol', curSlot: 2, nextLoadout: null,
   mag: { pistol: 12 }, res: { pistol: 48 },
   nades: 0, ads: false, scoped: false, firing: false,
   fireCd: 0, reloadT: 0, reloadMax: 0, reloadPhase: null, switchT: 0, bloom: 0,
@@ -133,6 +133,7 @@ function initWeapons() {
   resetPlayerForRound(true);
 }
 function resetPlayerForRound(full) {
+  PLAYER.last = null;
   PLAYER.x = MAP.playerSpawn.x; PLAYER.z = MAP.playerSpawn.z; PLAYER.y = 0;
   PLAYER.vx = PLAYER.vy = PLAYER.vz = 0; PLAYER.yaw = MAP.playerSpawn.yaw; PLAYER.pitch = 0;
   PLAYER.hp = GAME.playerHp; PLAYER.alive = true; PLAYER.deathT = 0; PLAYER.respawnT = 0; PLAYER.firing = false;
@@ -172,16 +173,21 @@ function giveWeapon(id) {
   return true;
 }
 function switchWeapon(id) {
-  if (!WEAPONS[id]) return;
+  if (!ownsWeapon(id)) return;
   if (id === PLAYER.cur) return;
   if (PLAYER.switchT > 0) return;
-  PLAYER.last = PLAYER.cur;
+  PLAYER.last = ownsWeapon(PLAYER.cur) ? PLAYER.cur : null;
   PLAYER.cur = id; PLAYER.curSlot = WEAPONS[id].slot;
   cancelReload(); PLAYER.ads = false; PLAYER.scoped = false;
   PLAYER.switchT = 0.4; WEAPON.switchK = 1;
   WEAPON.recoilShots = 0;
   showcaseWeapon(id);
   if (typeof syncHUD === 'function') syncHUD();
+}
+function ownsWeapon(id) {
+  const w = WEAPONS[id];
+  return !!w?.slot && PLAYER.slots[w.slot] === id && (id !== 'frag' || PLAYER.nades > 0)
+    && !(typeof MATCH !== 'undefined' && MATCH.rules?.mode === 'sniper' && !SNIPER_WEAPONS.includes(id));
 }
 function currentWeapon() { return WEAPONS[PLAYER.cur] || WEAPONS.knife; }
 function cancelReload() {

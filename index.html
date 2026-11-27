@@ -560,7 +560,7 @@
       <section class="launchPanel panel" aria-labelledby="launchTitle">
         <div class="launchHeading"><h2 id="launchTitle" data-i18n="部署行动">部署行动</h2></div>
         <div class="field"><div class="fieldLabel"><span data-i18n="双方人数">双方人数</span><b id="menuTeams">6 v 6</b></div><div class="seg" id="teamPresets" role="group" aria-label="双方人数预设" data-i18n="双方人数预设" data-i18n-attr="aria-label"><button data-team-size="4">4 v 4</button><button data-team-size="6">6 v 6</button><button data-team-size="8">8 v 8</button><button data-team-size="12">12 v 12</button></div><details id="customTeams"><summary data-i18n="自定义人数">自定义人数</summary><div class="teamInputs"><div class="field"><label for="defSize" data-i18n="保卫者（含玩家）">保卫者（含玩家）</label><input type="number" id="defSize" min="1" max="12" step="1" value="6"></div><div class="field"><label for="atkSize" data-i18n="潜伏者">潜伏者</label><input type="number" id="atkSize" min="1" max="12" step="1" value="6"></div></div></details></div>
-        <div><div class="rulePair"><div class="field"><label for="mode" data-i18n="作战模式">作战模式</label><select id="mode" aria-describedby="modeHint"></select></div><div class="field"><label for="respawnMode" data-i18n="重生规则">重生规则</label><select id="respawnMode"><option value="all" data-i18n="全员重生 · 3 秒">全员重生 · 3 秒</option><option value="player" data-i18n="仅玩家 · 3 秒">仅玩家 · 3 秒</option><option value="off" data-i18n="关闭 · 等待回合">关闭 · 等待回合</option></select></div></div><p class="ruleHint" id="modeHint"></p></div>
+        <div><div class="rulePair"><div class="field"><label for="mode" data-i18n="作战模式">作战模式</label><select id="mode" aria-describedby="modeHint"></select></div><div class="field"><label for="respawnMode" data-i18n="重生规则">重生规则</label><select id="respawnMode"><option value="all" data-i18n="全员重生 · 3 秒">全员重生 · 3 秒</option><option value="player" data-i18n="仅玩家 · 3 秒">仅玩家 · 3 秒</option><option value="off" data-i18n="关闭 · 等待回合">关闭 · 等待回合</option></select></div></div><p class="ruleHint" id="modeHint"></p><div class="field hidden" id="sniperLoadout"><label for="sniperWeapon" data-i18n="开战前狙击装备">开战前狙击装备</label><select id="sniperWeapon"></select></div></div>
         <div class="rulePair"><div class="field"><label for="weather" data-i18n="天气">天气</label><select id="weather"></select></div><div class="field"><label for="timeOfDay" data-i18n="作战时段">作战时段</label><select id="timeOfDay"></select></div></div>
         <div><div class="rulePair"><div class="field"><div class="fieldLabel"><span data-i18n="难度">难度</span><b id="diffName">老兵</b></div><div class="seg" id="diffSeg" role="group" aria-label="人机难度" data-i18n="人机难度" data-i18n-attr="aria-label"><button data-diff="rookie" data-i18n="新兵">新兵</button><button data-diff="veteran" class="on" data-i18n="老兵">老兵</button><button data-diff="elite" data-i18n="精英">精英</button></div></div><div class="field"><label for="botTactics" data-i18n="AI 战术">AI 战术</label><select id="botTactics" aria-describedby="botTacticsHint"></select></div></div><p class="ruleHint" id="botTacticsHint"></p></div>
         <footer class="launchFoot"><p id="menuSummary">灰港 · 6v6 · 老兵 · 全员重生</p><button class="btn primary" id="menuStart" data-i18n="开始行动">开始行动</button></footer>
@@ -595,7 +595,7 @@
         </div>
         <div id="settingsRules" data-settings-page="rules" class="hidden" role="tabpanel" aria-label="下场比赛" data-i18n="下场比赛" data-i18n-attr="aria-label">
           <p class="rulesIntro" data-i18n="以下选择在开始新比赛时生效。本场规则见下方摘要。">以下选择在开始新比赛时生效。本场规则见下方摘要。</p>
-          <div class="rulesFields"><div class="field"><label for="mapId2" data-i18n="作战地图">作战地图</label><select id="mapId2"></select></div><div class="field"><div class="fieldLabel" data-i18n="双方人数">双方人数</div><div class="seg" id="teamPresets2" role="group" aria-label="下场双方人数预设" data-i18n="下场双方人数预设" data-i18n-attr="aria-label"><button data-team-size="4">4 v 4</button><button data-team-size="6">6 v 6</button><button data-team-size="8">8 v 8</button><button data-team-size="12">12 v 12</button></div></div><div class="teamInputs"><div class="field"><label for="defSize2" data-i18n="保卫者（含玩家）">保卫者（含玩家）</label><input type="number" id="defSize2" min="1" max="12" step="1" value="6"></div><div class="field"><label for="atkSize2" data-i18n="潜伏者">潜伏者</label><input type="number" id="atkSize2" min="1" max="12" step="1" value="6"></div></div><div><div class="rulePair"><div class="field"><label for="mode2" data-i18n="作战模式">作战模式</label><select id="mode2" aria-describedby="modeHint2"></select></div><div class="field"><label for="respawnMode2" data-i18n="重生规则">重生规则</label><select id="respawnMode2"><option value="all" data-i18n="全员重生 · 3 秒">全员重生 · 3 秒</option><option value="player" data-i18n="仅玩家重生 · 3 秒">仅玩家重生 · 3 秒</option><option value="off" data-i18n="关闭重生 · 等待下一回合">关闭重生 · 等待下一回合</option></select></div></div><p class="ruleHint" id="modeHint2"></p></div><div class="rulePair"><div class="field"><label for="weather2" data-i18n="天气">天气</label><select id="weather2"></select></div><div class="field"><label for="timeOfDay2" data-i18n="作战时段">作战时段</label><select id="timeOfDay2"></select></div></div><div class="field"><label for="botTactics2" data-i18n="AI 战术">AI 战术</label><select id="botTactics2" aria-describedby="botTacticsHint2"></select><p class="ruleHint" id="botTacticsHint2"></p></div></div>
+          <div class="rulesFields"><div class="field"><label for="mapId2" data-i18n="作战地图">作战地图</label><select id="mapId2"></select></div><div class="field"><div class="fieldLabel" data-i18n="双方人数">双方人数</div><div class="seg" id="teamPresets2" role="group" aria-label="下场双方人数预设" data-i18n="下场双方人数预设" data-i18n-attr="aria-label"><button data-team-size="4">4 v 4</button><button data-team-size="6">6 v 6</button><button data-team-size="8">8 v 8</button><button data-team-size="12">12 v 12</button></div></div><div class="teamInputs"><div class="field"><label for="defSize2" data-i18n="保卫者（含玩家）">保卫者（含玩家）</label><input type="number" id="defSize2" min="1" max="12" step="1" value="6"></div><div class="field"><label for="atkSize2" data-i18n="潜伏者">潜伏者</label><input type="number" id="atkSize2" min="1" max="12" step="1" value="6"></div></div><div><div class="rulePair"><div class="field"><label for="mode2" data-i18n="作战模式">作战模式</label><select id="mode2" aria-describedby="modeHint2"></select></div><div class="field"><label for="respawnMode2" data-i18n="重生规则">重生规则</label><select id="respawnMode2"><option value="all" data-i18n="全员重生 · 3 秒">全员重生 · 3 秒</option><option value="player" data-i18n="仅玩家重生 · 3 秒">仅玩家重生 · 3 秒</option><option value="off" data-i18n="关闭重生 · 等待下一回合">关闭重生 · 等待下一回合</option></select></div></div><p class="ruleHint" id="modeHint2"></p><div class="field hidden" id="sniperLoadout2"><label for="sniperWeapon2" data-i18n="开战前狙击装备">开战前狙击装备</label><select id="sniperWeapon2"></select></div></div><div class="rulePair"><div class="field"><label for="weather2" data-i18n="天气">天气</label><select id="weather2"></select></div><div class="field"><label for="timeOfDay2" data-i18n="作战时段">作战时段</label><select id="timeOfDay2"></select></div></div><div class="field"><label for="botTactics2" data-i18n="AI 战术">AI 战术</label><select id="botTactics2" aria-describedby="botTacticsHint2"></select><p class="ruleHint" id="botTacticsHint2"></p></div></div>
           <div id="pendingRules" role="status"></div>
         </div>
       </div>
@@ -605,7 +605,7 @@
 
   <section id="help" class="panel hidden" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
     <header class="dialogHeader"><div><h2 id="helpTitle" data-i18n="操作说明">操作说明</h2><p class="sub" data-i18n="点击游戏画面取得鼠标控制，Esc 暂停。">点击游戏画面取得鼠标控制，Esc 暂停。</p></div><button class="btn ghost" id="helpClose" data-i18n="明白">明白</button></header>
-    <div class="helpBody scrollArea"><div class="helpGrid"><div><span class="kbd">WASD</span><span data-i18n="移动">移动</span></div><div><span class="kbd">Shift</span><span data-i18n="冲刺">冲刺</span></div><div><span class="kbd">Ctrl</span><span data-i18n="蹲伏">蹲伏</span></div><div><span class="kbd">Space</span><span data-i18n="跳跃">跳跃</span></div><div><span class="kbd" data-i18n="左键">左键</span><span data-i18n="射击 / 挥刀 / 投雷">射击 / 挥刀 / 投雷</span></div><div><span class="kbd" data-i18n="右键">右键</span><span data-i18n="瞄准 / 开镜">瞄准 / 开镜</span></div><div><span class="kbd">R</span><span data-i18n="换弹">换弹</span></div><div><span class="kbd">1–4</span><span data-i18n="主武器 / 手枪 / 刀 / 手雷">主武器 / 手枪 / 刀 / 手雷</span></div><div><span class="kbd">B</span><span id="helpBuy">采购（购买阶段）</span></div><div><span class="kbd">Tab</span><span data-i18n="按住查看记分板">按住查看记分板</span></div><div id="helpDefuse"><span class="kbd">E</span><span id="helpUse">按住拆除炸弹</span></div><div><span class="kbd">F2</span><span data-i18n="调试面板（需先开启）">调试面板（需先开启）</span></div></div><div class="helpRules"><h3 id="helpRulesTitle">守住 A/B 点，阻止爆破</h3><p id="helpRulesBody">你是保卫者。C4 安放后，靠近炸弹并按住 E 拆除；先赢 6 回合的一方获胜。</p><p id="helpRulesTiming">购买阶段 12 秒 · 行动阶段 100 秒 · C4 倒计时 40 秒 · 拆除需要 5 秒。</p></div></div>
+    <div class="helpBody scrollArea"><div class="helpGrid"><div><span class="kbd">WASD</span><span data-i18n="移动">移动</span></div><div><span class="kbd">Shift</span><span data-i18n="冲刺">冲刺</span></div><div><span class="kbd">Ctrl</span><span data-i18n="蹲伏">蹲伏</span></div><div><span class="kbd">Space</span><span data-i18n="跳跃">跳跃</span></div><div><span class="kbd" data-i18n="左键">左键</span><span data-i18n="射击 / 挥刀 / 投雷">射击 / 挥刀 / 投雷</span></div><div><span class="kbd" data-i18n="右键">右键</span><span data-i18n="瞄准 / 开镜">瞄准 / 开镜</span></div><div><span class="kbd">R</span><span data-i18n="换弹">换弹</span></div><div><span class="kbd">1–4</span><span data-i18n="主武器 / 手枪 / 刀 / 手雷">主武器 / 手枪 / 刀 / 手雷</span></div><div><span class="kbd">B</span><span id="helpBuy">采购（购买阶段）</span></div><div><span class="kbd">Tab</span><span data-i18n="按住查看记分板">按住查看记分板</span></div><div id="helpDefuse"><span class="kbd">E</span><span id="helpUse">按住拆除炸弹</span></div><div><span class="kbd">[ / ]</span><span data-i18n="开镜时减小 / 增大倍率">开镜时减小 / 增大倍率</span></div><div><span class="kbd">F2</span><span data-i18n="调试面板（需先开启）">调试面板（需先开启）</span></div></div><div class="helpRules"><h3 id="helpRulesTitle">守住 A/B 点，阻止爆破</h3><p id="helpRulesBody">你是保卫者。C4 安放后，靠近炸弹并按住 E 拆除；先赢 6 回合的一方获胜。</p><p id="helpRulesTiming">购买阶段 12 秒 · 行动阶段 100 秒 · C4 倒计时 40 秒 · 拆除需要 5 秒。</p></div></div>
   </section>
 
   <div id="debugOverlay" class="hidden">
@@ -1158,6 +1158,8 @@ Object.assign(I18N.en, {
 
 // English catalog: ui. Chinese sources are stable translation keys.
 Object.assign(I18N.en, {
+  "已选择": "Selected",
+  "4 切换 · 左键投掷 · 每次重生 1 颗": "Press 4 · left-click to throw · 1 per respawn",
   "行动开始":"Action begins",
   "没有手雷":"No grenades",
   "在购买阶段按 B 采购":"Press B to buy during the buy phase",
@@ -1499,6 +1501,41 @@ Object.assign(I18N.en, {
   "雪线": "Snowline"
 });
 
+Object.assign(I18N.en, {
+  "限时团队击杀 · 全员重生 · 免费选择重生装备": "Timed team kills · respawn · choose next loadout",
+  "击毙指挥官 · 回收情报 · 返回撤离": "Eliminate commander · recover intel · extract",
+  "比赛进行时可选择重生装备": "Choose a respawn loadout during the match",
+  "已选为重生装备": "Selected for respawn",
+  "已选择 {item} · 下次重生生效": "Selected {item} · applies on next respawn",
+  "前往目标位置，按住 E 回收情报": "Move to the target and hold E to recover intel",
+  "情报已回收": "Intel secured",
+  "回到目标所在的地面": "Return to the objective ground level",
+  "停止移动后按住 E": "Stop moving, then hold E",
+  "正在回收 · 剩余 {seconds} 秒": "Recovering intel · {seconds} sec remaining",
+  "按住 E {seconds} 秒回收情报": "Hold E for {seconds} seconds to recover intel",
+  "按住 E {seconds} 秒撤离": "Hold E for {seconds} seconds to extract",
+  "前往目标位置回收情报": "Recover intel from the commander",
+  "情报已回收 · 返回起点撤离": "Intel secured · return to insertion",
+  "情报距离 {distance} 米 · I 标记": "Intel {distance} m · I marker",
+  "撤离点距离 {distance} 米 · E 标记": "Extraction {distance} m · E marker",
+  "选择下次重生装备": "Choose next respawn loadout",
+  "按住回收情报 / 撤离": "Hold to recover intel / extract",
+  "击毙指挥官后，靠近目标位置回收情报，再返回起点撤离。队友负责入口掩护。": "Eliminate the commander, recover intel at the body, then return to insertion. Your squad covers the approach.",
+  "率先达到目标击杀数的一方获胜。装备免费选择，在下次重生生效。": "Reach the team kill target first. Loadouts are free and apply on your next respawn.",
+  "8 分钟 · 不重生 · 回收情报需 E 1.5 秒，撤离需 E 2 秒。": "8 minutes · no respawn · hold E for 1.5 sec to secure intel, 2 sec to extract.",
+  "双方全员重生 · 选择重生装备 · 比赛限时。": "Both teams respawn · choose your next loadout · timed match.",
+  "按 {keys} 选择装备，下次重生时领取。": "Press {keys} to choose equipment for your next respawn.",
+  "选择不会改变当前装备；下次重生时应用并补充弹药。": "Your current equipment stays in use. The selected loadout and full ammunition arrive on your next respawn.",
+  "重生装备": "Respawn loadout",
+  "保存选择": "Save selection",
+  "免费选择 · 下次重生生效 · 已暂停": "Free selection · next respawn · paused",
+  "下次重生生效": "Applies on next respawn",
+  "比赛进行时按 B 选择重生装备": "Press B during the match to choose your next loadout",
+  "按 B 选择下次重生装备": "Press B to choose your next respawn loadout",
+  "开战前狙击装备": "Starting sniper rifle",
+  "开镜时减小 / 增大倍率": "Decrease / increase zoom while scoped"
+});
+
 // ─────────────────────────────────────────────────────────────
 // 05-data.js — 全部可调数据：队伍、武器、经济、回合、AI 难度
 // 数据先于此文件之前的只有数学工具；模型/逻辑都在其后。
@@ -1518,7 +1555,7 @@ const GAME = {
   botHp: 100,
   buyTime: 12, roundTime: 100, bombTime: 40, plantTime: 3.2, defuseTime: 5.0,
   tdmTarget: 30, tdmTime: 300,
-  sniperTime: 480, winRounds: 6, teamSize: 6, maxTeamSize: 12, respawnDelay: 3,
+  sniperTime: 480, intelTime: 1.5, extractTime: 2, winRounds: 6, teamSize: 6, maxTeamSize: 12, respawnDelay: 3,
   cashStart: 1200, cashKill: 300, cashWin: 3000, cashLoss: 1400, cashPlant: 300, cashDefuse: 300, cashCap: 9000,
 };
 
@@ -1616,9 +1653,9 @@ const DIFFICULTY = {
 
 const MODE_LABELS = { tdm: '团队竞技', bomb: '经典爆破', sniper: '隐蔽狙击' };
 const MODE_DESCRIPTIONS = {
-  tdm: '限时团队击杀 · 全员重生 · 免费装备',
+  tdm: '限时团队击杀 · 全员重生 · 免费选择重生装备',
   bomb: '经典战术爆破 · 采购、安放与拆除 C4',
-  sniper: '消灭指定指挥官并撤离 · 暴露会招来搜索',
+  sniper: '击毙指挥官 · 回收情报 · 返回撤离',
 };
 const WEATHER_LABELS = { clear: '晴天', rain: '雨天', fog: '薄雾', snow: '飘雪' };
 const TIME_LABELS = { day: '日间', night: '夜战' };
@@ -1634,7 +1671,7 @@ const BOT_TITLES = {
 const SETTINGS_KEY = 'fireline.settings.v1';
 const SETTINGS_DEFAULT = {
   sens: 1.0, volume: 0.8, difficulty: 'veteran', quality: 1.0, crosshair: '#a8ff8a',
-  language: 'zh-CN', scopeZoom: 4,
+  language: 'zh-CN', scopeZoom: 4, sniperWeapon: 'scout',
   crosshairSize: 1, crosshairThickness: 2, crosshairGap: 6, crosshairOutline: true, crosshairGlow: true, crosshairDot: true, crosshairDynamic: false,
   mode: 'bomb', botTactics: 'balanced', weather: 'clear', timeOfDay: 'day',
   defSize: 6, atkSize: 6, respawnMode: 'off', debugMode: false, mapId: 'harbor',
@@ -1651,6 +1688,7 @@ function normalizeSettings(raw) {
   return {
     sens: n('sens', 0.3, 2.2), volume: n('volume', 0, 1), quality: n('quality', 0.55, 1),
     language: r.language === 'en' ? 'en' : 'zh-CN', scopeZoom: Math.round(n('scopeZoom', 2, 12) * 2) / 2,
+    sniperWeapon: SNIPER_WEAPONS.includes(r.sniperWeapon) ? r.sniperWeapon : 'scout',
     difficulty: Object.hasOwn(DIFFICULTY, r.difficulty) ? r.difficulty : SETTINGS_DEFAULT.difficulty,
     crosshair: typeof r.crosshair === 'string' && /^#[0-9a-f]{6}$/i.test(r.crosshair) ? r.crosshair : SETTINGS_DEFAULT.crosshair,
     defSize: n('defSize', 1, GAME.maxTeamSize, true), atkSize: n('atkSize', 1, GAME.maxTeamSize, true),
@@ -1775,6 +1813,27 @@ SHOP.push(
   {page:'modern',key:'5',id:'evolys',name:'FN EVOLYS',price:4500,kind:'weapon',desc:'80发持续火力 · 弹链装填 · 重型'},
   {page:'modern',key:'6',id:'mrad',name:'Barrett MRAD',price:4200,kind:'weapon',desc:'精密栓动 · 10发 · 高倍瞄准'}
 );
+
+// Stateless rules shared by the match and its presentation.
+const DEFAULT_TDM_LOADOUT = Object.freeze({ primary: 'm4', secondary: 'pistol', armor: false, frag: false });
+
+function loadoutHasItem(loadout, item) {
+  if (item.kind === 'armor') return loadout.armor;
+  if (item.kind === 'nade') return loadout.frag;
+  return loadout.primary === item.id || loadout.secondary === item.id;
+}
+
+function missionInteractionStatus(mission, player) {
+  if (!mission || !['secure', 'extract'].includes(mission.stage) || !player.alive) return { active: false };
+  const secure = mission.stage === 'secure', point = secure ? mission.intel : mission.extract;
+  const distance = Math.hypot(player.x - point.x, player.z - point.z);
+  const near = distance <= point.r;
+  const reason = !near ? 'distance' : Math.abs(player.y - point.y) >= .65 || player.onGround === false ? 'ground'
+    : Math.hypot(player.vx, player.vz) >= .6 ? 'moving' : 'ready';
+  const duration = secure ? GAME.intelTime : GAME.extractTime;
+  const elapsed = (secure ? mission.secureT : mission.extractT) || 0;
+  return { active: true, secure, point, distance, near, reason, ready: reason === 'ready', duration, elapsed, remaining: Math.max(0, duration - elapsed) };
+}
 
 // ─────────────────────────────────────────────────────────────
 // 10-gfx.js — 程序化纹理数组、litMaterial、Soup 几何体
@@ -7048,7 +7107,7 @@ const PLAYER = {
   x: 0, y: 0, z: 23.6, vx: 0, vy: 0, vz: 0,
   yaw: 0, pitch: 0, hp: 100, armor: 0, alive: true, team: 'def',
   crouch: 0, onGround: true, moveSpeed: 0, walkPhase: 0,
-  slots: { 1: null, 2: 'pistol', 3: 'knife', 4: null }, cur: 'pistol', curSlot: 2,
+  slots: { 1: null, 2: 'pistol', 3: 'knife', 4: null }, cur: 'pistol', curSlot: 2, nextLoadout: null,
   mag: { pistol: 12 }, res: { pistol: 48 },
   nades: 0, ads: false, scoped: false, firing: false,
   fireCd: 0, reloadT: 0, reloadMax: 0, reloadPhase: null, switchT: 0, bloom: 0,
@@ -7174,6 +7233,7 @@ function initWeapons() {
   resetPlayerForRound(true);
 }
 function resetPlayerForRound(full) {
+  PLAYER.last = null;
   PLAYER.x = MAP.playerSpawn.x; PLAYER.z = MAP.playerSpawn.z; PLAYER.y = 0;
   PLAYER.vx = PLAYER.vy = PLAYER.vz = 0; PLAYER.yaw = MAP.playerSpawn.yaw; PLAYER.pitch = 0;
   PLAYER.hp = GAME.playerHp; PLAYER.alive = true; PLAYER.deathT = 0; PLAYER.respawnT = 0; PLAYER.firing = false;
@@ -7213,16 +7273,21 @@ function giveWeapon(id) {
   return true;
 }
 function switchWeapon(id) {
-  if (!WEAPONS[id]) return;
+  if (!ownsWeapon(id)) return;
   if (id === PLAYER.cur) return;
   if (PLAYER.switchT > 0) return;
-  PLAYER.last = PLAYER.cur;
+  PLAYER.last = ownsWeapon(PLAYER.cur) ? PLAYER.cur : null;
   PLAYER.cur = id; PLAYER.curSlot = WEAPONS[id].slot;
   cancelReload(); PLAYER.ads = false; PLAYER.scoped = false;
   PLAYER.switchT = 0.4; WEAPON.switchK = 1;
   WEAPON.recoilShots = 0;
   showcaseWeapon(id);
   if (typeof syncHUD === 'function') syncHUD();
+}
+function ownsWeapon(id) {
+  const w = WEAPONS[id];
+  return !!w?.slot && PLAYER.slots[w.slot] === id && (id !== 'frag' || PLAYER.nades > 0)
+    && !(typeof MATCH !== 'undefined' && MATCH.rules?.mode === 'sniper' && !SNIPER_WEAPONS.includes(id));
 }
 function currentWeapon() { return WEAPONS[PLAYER.cur] || WEAPONS.knife; }
 function cancelReload() {
@@ -7718,7 +7783,8 @@ function botEye(b) { return b.y + (b.crouch > 0.5 ? 1.12 : 1.52); }
 function botCanSee(b, tx, ty, tz) {
   const dx = tx - b.x, dz = tz - b.z, d = Math.hypot(dx, dz);
   const visibility = typeof environmentVisibilityAt === 'function' ? environmentVisibilityAt(tx, ty, tz) : 1;
-  if (d > 36 * (.35 + .65 * visibility)) return false;
+  const range = botSniperMode() && b.alertT <= 0 ? 24 : 36;
+  if (d > range * (.35 + .65 * visibility)) return false;
   if (d > 4.5 && b.alertT <= 0) {
     const fw = Math.atan2(dx, dz), df = Math.abs(angDiff(fw, b.yaw));
     if (df > 1.15) return false;
@@ -7734,6 +7800,8 @@ function findTargetFor(b) {
     const eye = c.y + (c.crouch > 0.5 ? 1.18 : 1.56);
     if (!botCanSee(b, c.x, eye, c.z)) continue;
     const d = Math.hypot(c.x - b.x, c.z - b.z);
+    // Quiet mission teams do not start a distant firefight before the infiltrator acts.
+    if (botSniperMode() && c.kind === 'bot' && d > 10 && b.alertT <= 0) continue;
     let s = d;
     if (botSniperMode() && botIsMissionTarget(c.ref)) s *= .35;
     if (b.target && b.target.ref === c.ref) s *= 0.85;
@@ -7926,13 +7994,14 @@ function relocateSniper(b, dt) {
 function chooseSniperPost(b) {
   const routes = MAP.tactics.attackLanes;
   const lane = routes[((b.lane || 0) + 1 + routes.length) % routes.length] || [];
-  const anchor = b.team === 'def' ? b.post : lane[Math.floor(lane.length / 2)];
+  const anchor = b.team === 'def' || b.isMissionTarget ? b.spawn : lane[0];
   if (!anchor) return [b.x, b.z];
   const opposing = MAP.spawns[b.team === 'def' ? 'atk' : 'def'] || [];
   let best = null, score = Infinity;
   for (const n of MAP.navNodes) {
     const p = [n.x, n.z], d = Math.hypot(p[0] - anchor[0], p[1] - anchor[1]);
-    if (d < 2.5 || d > 14 || botBlocked(...p, .35) || !botTravelClear(b.x, b.z, ...p)) continue;
+    const depth = b.team === 'def' ? p[1] : -p[1];
+    if (d > (b.isMissionTarget ? 6 : 10) || depth < (b.team === 'def' ? 16 : 10) || botBlocked(...p, .35) || !botTravelClear(b.x, b.z, ...p)) continue;
     const hidden = opposing.reduce((count, s) => count + !losClear(s[0], groundHeightAt(...s) + 1.4, s[1], p[0], groundHeightAt(...p) + 1.15, p[1]), 0);
     const occupied = BOTS.some(o => o !== b && o.alive && o.team === b.team &&
       (o.sniperPos && dist2(...p, ...o.sniperPos) < 2.5 * 2.5 || dist2(...p, o.x, o.z) < 1.5 * 1.5));
@@ -7951,6 +8020,11 @@ function sniperNoiseGoal(b) {
 function botSniperInvestigateNoise(b, dt) {
   const clue = b.lastSeen || (b.heardT > 0 ? b.heard : null);
   if (!clue) return false;
+  // Insertion support observes from its cover; the player performs the infiltration.
+  if (b.team === 'def' && dist2(b.x, b.z, clue.x, clue.z) > 10 * 10) {
+    botStop(b, dt); b.crouch = damp(b.crouch, 1, 5, dt);
+    botAimAt(b, clue.x, (clue.y || 0) + 1.1, clue.z, dt); return true;
+  }
   const nearer = BOTS.some(o => o !== b && o.alive && o.team === b.team && o.heardT > 0 && o.heard &&
     dist2(o.x, o.z, clue.x, clue.z) < dist2(b.x, b.z, clue.x, clue.z));
   if (nearer) return false;
@@ -8589,6 +8663,7 @@ function startMatch() {
   MATCH.defScore = 0; MATCH.atkScore = 0; MATCH.round = 0; MATCH.winner = null; MATCH.reason = '';
   MATCH.feed.length = 0; MATCH.started = true; MATCH.pendingOver = false;
   MATCH.mission = null;
+  PLAYER.nextLoadout = null;
   for (const b of BOTS) b.isMissionTarget = false;
   PLAYER.cash = GAME.cashStart; PLAYER.kills = 0; PLAYER.deaths = 0; PLAYER.damageDealt = 0;
   PLAYER.armor = 0; PLAYER.lostLoadout = false; PLAYER.respawnT = 0;
@@ -8641,12 +8716,9 @@ function startTeamDeathmatch() {
   MATCH.round = 1;
   MATCH.mission = null;
   for (const b of BOTS) { b.isMissionTarget = false; b.bombCarrier = false; }
-  PLAYER.slots = { 1: 'm4', 2: 'pistol', 3: 'knife', 4: null };
-  PLAYER.cur = 'm4'; PLAYER.curSlot = 1; PLAYER.nades = 0; PLAYER.armor = 0;
-  PLAYER.mag = { m4: WEAPONS.m4.mag, pistol: WEAPONS.pistol.mag };
-  PLAYER.res = { m4: WEAPONS.m4.reserve, pistol: WEAPONS.pistol.reserve };
+  PLAYER.nextLoadout = { ...DEFAULT_TDM_LOADOUT };
+  applyTeamLoadout();
   PLAYER.cash = GAME.cashStart; PLAYER.lostLoadout = false;
-  giveWeapon('m4'); PLAYER.switchT = 0; WEAPON.switchK = 0;
   BOMB.state = 'none'; BOMB.carrier = null; BOMB.site = null; BOMB.timer = 0; BOMB.defuser = null;
   clearBombVisual(); publishBombState();
   MATCH.phase = 'live'; MATCH.phaseT = 0; MATCH.timer = GAME.tdmTime; MATCH.beepT = 0;
@@ -8655,13 +8727,23 @@ function startTeamDeathmatch() {
   if (typeof syncHUD === 'function') syncHUD();
 }
 
+function applyTeamLoadout() {
+  const kit = PLAYER.nextLoadout;
+  PLAYER.slots = { 1: kit.primary, 2: kit.secondary, 3: 'knife', 4: kit.frag ? 'frag' : null };
+  PLAYER.mag = {}; PLAYER.res = {};
+  for (const id of [kit.primary, kit.secondary]) { PLAYER.mag[id] = WEAPONS[id].mag; PLAYER.res[id] = WEAPONS[id].reserve; }
+  PLAYER.cur = kit.primary; PLAYER.curSlot = 1; PLAYER.last = null;
+  PLAYER.armor = kit.armor ? GAME.playerArmor : 0; PLAYER.nades = kit.frag ? 1 : 0;
+  PLAYER.switchT = 0; WEAPON.switchK = 0; showcaseWeapon(PLAYER.cur);
+}
+
 function startSniperRound() {
   const target = BOTS.find(b => b.team !== PLAYER.team);
   for (const b of BOTS) b.isMissionTarget = b === target;
   MATCH.mission = { stage: 'target', targetId: target?.id || null, targetName: target?.name || '',
-    intel: {x: target.x, z: target.z},
+    intel: {x: target.x, y: target.y, z: target.z, r: 2.3}, secureT: 0,
     extract: { x: MAP.playerSpawn.x, y: groundHeightAt(MAP.playerSpawn.x, MAP.playerSpawn.z), z: MAP.playerSpawn.z, r: 2.5 }, extractT: 0 };
-  PLAYER.slots = { 1: 'scout', 2: null, 3: null, 4: null };
+  PLAYER.slots = { 1: MATCH.rules.sniperWeapon, 2: null, 3: null, 4: null };
   PLAYER.last = null; PLAYER.nades = 0; PLAYER.armor = 0;
   giveWeapon(PLAYER.slots[1]);
   PLAYER.switchT = 0; WEAPON.switchK = 0;
@@ -8682,8 +8764,9 @@ function recordMatchKill(attacker, victim) {
     return;
   }
   if (!modeIs('sniper') || !MATCH.mission || MATCH.mission.stage !== 'target' || victim.id !== MATCH.mission.targetId) return;
-  MATCH.mission.stage = 'extract'; MATCH.mission.extractT = 0;
-  announce(msg('目标已清除'), msg('返回撤离点并按住 E'), 4, '#a8ff8a');
+  MATCH.mission.stage = 'secure'; MATCH.mission.secureT = 0;
+  MATCH.mission.intel = { x: victim.x, y: victim.y, z: victim.z, r: 2.3 };
+  announce(msg('目标已清除'), msg('前往目标位置，按住 E 回收情报'), 4, '#a8ff8a');
   if (typeof syncHUD === 'function') syncHUD();
 }
 function endSniperMatch(winner, reason, stage) {
@@ -8774,10 +8857,7 @@ function respawnPlayer() {
   resetPlayerForRound(false);
   PLAYER.mag = ammo.mag; PLAYER.res = ammo.res; PLAYER.nades = ammo.nades;
   if (isTeamDeathmatch()) {
-    for (const slot of [1,2]) {
-      const id = PLAYER.slots[slot];
-      if (id) { PLAYER.mag[id] = WEAPONS[id].mag; PLAYER.res[id] = WEAPONS[id].reserve; }
-    }
+    applyTeamLoadout();
   }
   PLAYER.x = p[0]; PLAYER.z = p[1]; PLAYER.lostLoadout = false;
   if (typeof syncHUD === 'function') syncHUD();
@@ -8907,9 +8987,18 @@ function updateBomb(dt, t) {
 function buyItem(id) {
   const sniper = modeIs('sniper'), tdm = isTeamDeathmatch();
   if (sniper) return { ok: false, msg: msg('任务中不可换装；按 R 装填现有弹药') };
-  if (tdm && (MATCH.phase !== 'live' || !PLAYER.alive)) return { ok: false, msg: msg('存活时可更换装备') };
+  if (tdm && MATCH.phase !== 'live') return { ok: false, msg: msg('比赛进行时可选择重生装备') };
   if (!tdm && MATCH.phase !== 'buy') return { ok: false, msg: msg('现在不能购买') };
   const item = SHOP.find(s => s.id === id); if (!item) return { ok: false, msg: msg('无此商品') };
+  if (tdm) {
+    const kit = PLAYER.nextLoadout;
+    if (loadoutHasItem(kit, item)) return { ok: false, msg: msg('已选为重生装备') };
+    if (item.kind === 'armor') kit.armor = true;
+    else if (item.kind === 'nade') kit.frag = true;
+    else kit[WEAPONS[id].slot === 1 ? 'primary' : 'secondary'] = id;
+    if (typeof syncShop === 'function') syncShop();
+    return { ok: true, msg: msg('已选择 {item} · 下次重生生效', {item: item.name}) };
+  }
   const free = SETTINGS.debugMode || tdm;
   if (!free && PLAYER.cash < item.price) return { ok: false, msg: msg('资金不足') };
   if (item.kind === 'weapon') {
@@ -8935,13 +9024,18 @@ function buyItem(id) {
 function updateMissionObjective(dt) {
   const mission = MATCH.mission;
   if (UI.paused || UI.shopOpen || UI.debugOpen) return;
-  if (!modeIs('sniper') || MATCH.phase !== 'live' || !mission || mission.stage !== 'extract' || !PLAYER.alive) return;
-  const e = mission.extract;
-  const near = Math.hypot(PLAYER.x - e.x, PLAYER.z - e.z) <= e.r && Math.abs(PLAYER.y - e.y) < .65;
-  const holding = typeof INPUT !== 'undefined' && INPUT.use && Math.hypot(PLAYER.vx, PLAYER.vz) < .6;
-  if (!near || !holding) { mission.extractT = 0; return; }
-  mission.extractT += dt;
-  if (mission.extractT >= 2) {
+  if (!modeIs('sniper') || MATCH.phase !== 'live') return;
+  const action = missionInteractionStatus(mission, PLAYER);
+  if (!action.active) return;
+  const key = action.secure ? 'secureT' : 'extractT';
+  if (!action.ready || !INPUT.use) { mission[key] = 0; return; }
+  mission[key] += dt;
+  if (mission[key] < action.duration) return;
+  if (action.secure) {
+    mission.stage = 'extract'; mission.extractT = 0;
+    announce(msg('情报已回收'), msg('返回撤离点并按住 E'), 4, '#a8ff8a');
+    if (typeof syncHUD === 'function') syncHUD();
+  } else {
     endSniperMatch('def', msg('任务完成'), 'done');
     if (typeof syncHUD === 'function') syncHUD();
   }
@@ -9160,7 +9254,7 @@ function syncHUD() {
   const def = BOTS.filter(b => b.team === 'def'), atk = BOTS.filter(b => b.team === 'atk');
   setText('teamDefCount', (def.filter(b => b.alive).length + (PLAYER.alive ? 1 : 0)) + ' / ' + (def.length + 1));
   setText('teamAtkCount', atk.filter(b => b.alive).length + ' / ' + atk.length);
-  setText('rulesTag', sniper ? t('观察 · 隐蔽 · 射击 · 转移') : rules.mode === 'tdm' ? t('限时团队击杀 · 全员重生 · 免费装备') : t(RESPAWN_LABELS[rules.respawnMode]));
+  setText('rulesTag', sniper ? t('观察 · 隐蔽 · 射击 · 转移') : rules.mode === 'tdm' ? t('限时团队击杀 · 全员重生 · 免费选择重生装备') : t(RESPAWN_LABELS[rules.respawnMode]));
   setText('radarMap', MAP.name ? t(MAP.name.split(' · ')[0]) : t('地图'));
   syncMissionHUD();
   EL.debugBadge.classList.toggle('hidden', !SETTINGS.debugMode);
@@ -9214,7 +9308,7 @@ function updateScoreboard() {
   if (!EL.scoreBody || typeof BOTS === 'undefined') return;
   setText('scoreMap', t(MAP.name));
   const rules = MATCH.rules || SETTINGS;
-  setText('scoreRules', ruleSummary(rules) + (rules.mode === 'sniper' ? ' · ' + t('消灭指挥官并撤离') : rules.mode === 'tdm' ? ' · ' + t('限时团队击杀 · 全员重生 · 免费装备') : ' · ' + t('先赢 {n} 回合', { n: GAME.winRounds })));
+  setText('scoreRules', ruleSummary(rules) + (rules.mode === 'sniper' ? ' · ' + t('消灭指挥官并撤离') : rules.mode === 'tdm' ? ' · ' + t('限时团队击杀 · 全员重生 · 免费选择重生装备') : ' · ' + t('先赢 {n} 回合', { n: GAME.winRounds })));
   const rows = [];
   rows.push({ name: '玩家 · 你', team: 'def', kills: PLAYER.kills, deaths: PLAYER.deaths, alive: PLAYER.alive, respawnT: PLAYER.respawnT, me: true });
   for (const b of BOTS) rows.push({ name: b.name, team: b.team, kills: b.kills, deaths: b.deaths, alive: b.alive, respawnT: b.respawnT, me: false });
@@ -9290,12 +9384,12 @@ function drawRadar() {
     g.fillStyle = '#f4ead8'; g.font = 'bold 12px monospace'; g.fillText('C4', px(BOMB.x), pz(BOMB.z) - 12);
   }
   if (sniper && MATCH.mission) {
-    const m = MATCH.mission, p = m.stage === 'target' ? m.intel : m.extract;
+    const m = MATCH.mission, p = m.stage === 'extract' || m.stage === 'done' ? m.extract : m.intel;
     if (p) {
       g.strokeStyle = m.stage === 'target' ? '#e0a54c' : '#a0c98a';
       g.beginPath(); g.arc(px(p.x), pz(p.z), (m.stage === 'target' ? 5 : p.r) * S, 0, TAU); g.stroke();
       g.fillStyle = g.strokeStyle; g.font = 'bold 14px monospace'; g.textAlign = 'center';
-      g.fillText(m.stage === 'target' ? '?' : 'E', px(p.x), pz(p.z) - 8);
+      g.fillText(m.stage === 'target' ? '?' : m.stage === 'secure' ? 'I' : 'E', px(p.x), pz(p.z) - 8);
     }
   }
   // 队友
@@ -9388,9 +9482,14 @@ function hudTick(dt) {
   // 拆弹提示与进度
   const defusing = rules.mode === 'bomb' && MATCH.playerDefuse > 0;
   const c4Near = rules.mode === 'bomb' && MATCH.phase === 'planted' && PLAYER.alive && dist2(PLAYER.x, PLAYER.z, BOMB.x, BOMB.z) < 1.6 * 1.6 && Math.abs(PLAYER.y - BOMB.y) < .65;
-  const mission = sniper && MATCH.mission, extracting = mission?.stage === 'extract' && PLAYER.alive && Math.hypot(PLAYER.x - mission.extract.x, PLAYER.z - mission.extract.z) <= mission.extract.r;
-  EL.defuseBox.classList.toggle('on', defusing || c4Near || extracting);
-  if (extracting) { EL.defuseBar.firstElementChild.style.width = Math.min(100, mission.extractT / 2 * 100) + '%'; setText('defuseTxt', mission.extractT > 0 ? msg('正在撤离 · 剩余 {seconds} 秒', {seconds: Math.max(0,2-mission.extractT).toFixed(1)}) : '按住 E 2 秒撤离'); }
+  const action = missionInteractionStatus(sniper ? MATCH.mission : null, PLAYER), interacting = action.active && action.near;
+  EL.defuseBox.classList.toggle('on', defusing || c4Near || interacting);
+  if (interacting) {
+    EL.defuseBar.firstElementChild.style.width = Math.min(100, action.elapsed / action.duration * 100) + '%';
+    setText('defuseTxt', action.reason === 'ground' ? '回到目标所在的地面' : action.reason === 'moving' ? '停止移动后按住 E'
+      : action.elapsed > 0 ? msg(action.secure ? '正在回收 · 剩余 {seconds} 秒' : '正在撤离 · 剩余 {seconds} 秒', {seconds: action.remaining.toFixed(1)})
+      : msg(action.secure ? '按住 E {seconds} 秒回收情报' : '按住 E {seconds} 秒撤离', {seconds: action.duration}));
+  }
   if (defusing) { EL.defuseBar.firstElementChild.style.width = (MATCH.playerDefuse * 100).toFixed(0) + '%'; setText('defuseTxt', t('正在拆弹 · 剩余 {seconds} 秒', { seconds: ((1 - MATCH.playerDefuse) * GAME.defuseTime).toFixed(1) })); }
   else if (c4Near) { EL.defuseBar.firstElementChild.style.width = '0%'; setText('defuseTxt', t('按住 E 拆除炸弹')); }
   // 横幅
@@ -9401,7 +9500,7 @@ function hudTick(dt) {
   } else EL.banner.classList.remove('on');
   // 击杀信息
   syncKillFeed();
-  const hint = !alive || overlay || c4Near || extracting ? '' : UI.noticeUntil > now ? UI.notice
+  const hint = !alive || overlay || c4Near || interacting ? '' : UI.noticeUntil > now ? UI.notice
     : MATCH.phase === 'buy' ? t('B 采购 · 关闭采购后倒计时继续')
     : sniper && SETTINGS.showHints && now < UI.hintUntil ? t('右键开镜 · Ctrl 蹲伏 · 保持隐蔽，避免反复暴露阵地')
     : w.id === 'frag' ? t('左键投掷 · 鼠标调整方向与仰角')
@@ -9411,7 +9510,7 @@ function hudTick(dt) {
   UI.radarT -= dt;
   if (UI.radarT <= 0) { UI.radarT = 0.12; drawRadar(); }
   // 商店计时器
-  if (UI.scoreOpen) { if (t - (UI.scoreT || 0) > 0.5) { UI.scoreT = t; updateScoreboard(); } }
+  if (UI.scoreOpen) { if (now - (UI.scoreT || 0) > 0.5) { UI.scoreT = now; updateScoreboard(); } }
   // 比赛结束
   if (MATCH.phase === 'matchover' && EL.over.classList.contains('hidden')) showOver();
   // 鼠标锁定提示
@@ -9424,9 +9523,9 @@ function syncMissionHUD() {
   const m = MATCH.rules?.mode === 'sniper' ? MATCH.mission : null;
   EL.missionBox.classList.toggle('hidden', !m || MATCH.phase !== 'live');
   if (!m) return;
-  const extracting = m.stage === 'extract';
-  setText('missionTitle', extracting ? '目标已清除 · 返回起点撤离' : msg('清除指挥官 {name}', {name: m.targetName}));
-  setText('missionDetail', extracting ? msg('撤离点距离 {distance} 米 · 按住 E 2 秒', {distance: Math.ceil(Math.hypot(PLAYER.x-m.extract.x,PLAYER.z-m.extract.z))}) : '雷达 ? 为最后情报区域；目视确认后以 T 标记');
+  const action = missionInteractionStatus(m, PLAYER);
+  setText('missionTitle', m.stage === 'secure' ? '前往目标位置回收情报' : m.stage === 'extract' ? '情报已回收 · 返回起点撤离' : msg('清除指挥官 {name}', {name: m.targetName}));
+  setText('missionDetail', action.active ? msg(action.secure ? '情报距离 {distance} 米 · I 标记' : '撤离点距离 {distance} 米 · E 标记', {distance: Math.ceil(action.distance)}) : '雷达 ? 为最后情报区域；目视确认后以 T 标记');
 }
 
 function syncMissionTarget(hidden) {
@@ -9480,6 +9579,7 @@ function initHUD() {
     SETTINGS.difficulty = b.dataset.diff; applyDifficulty(); saveSettings(); syncRuleSettings();
   });
   for (const suffix of ['', '2']) {
+    for (const id of SNIPER_WEAPONS) { const option = document.createElement('option'); option.value = id; option.textContent = t(WEAPONS[id].name); EL['sniperWeapon' + suffix].appendChild(option); }
     const selector = EL['mapId' + suffix]; selector.innerHTML = '';
     for (const map of Object.values(MAPS)) {
       const option = document.createElement('option'); option.value = map.id; option.textContent = t(map.name);
@@ -9492,7 +9592,7 @@ function initHUD() {
         EL[key + suffix].appendChild(option);
       }
     }
-    for (const key of ['defSize', 'atkSize', 'respawnMode', 'mapId', 'mode', 'botTactics', 'weather', 'timeOfDay']) on(key + suffix, 'change', e => {
+    for (const key of ['defSize', 'atkSize', 'respawnMode', 'mapId', 'mode', 'botTactics', 'weather', 'timeOfDay', 'sniperWeapon']) on(key + suffix, 'change', e => {
       SETTINGS[key] = e.target.value; saveSettings(); syncRuleSettings();
     });
     for (const b of EL['teamPresets' + suffix].querySelectorAll('button')) b.addEventListener('click', () => {
@@ -9559,11 +9659,11 @@ function applyUIPreferences() { EL.ui.style.setProperty('--ui-scale', SETTINGS.u
 function ruleSummary(r) {
   const map = t(MAPS[r.mapId].name.split(' · ')[0]);
   const respawn = r.mode === 'sniper' || r.mode === 'tdm' ? '' : ' · ' + t(RESPAWN_LABELS[r.respawnMode]);
-  return map + ' · ' + r.defSize + 'v' + r.atkSize + ' · ' + t(MODE_LABELS[r.mode]) + ' · ' + t(TIME_LABELS[r.timeOfDay]) + ' / ' + t(WEATHER_LABELS[r.weather]) + ' · ' + t(BOT_TACTICS_LABELS[r.botTactics]) + respawn;
+  return map + ' · ' + r.defSize + 'v' + r.atkSize + ' · ' + t(MODE_LABELS[r.mode]) + ' · ' + t(TIME_LABELS[r.timeOfDay]) + ' / ' + t(WEATHER_LABELS[r.weather]) + ' · ' + t(BOT_TACTICS_LABELS[r.botTactics]) + respawn + (r.mode === 'sniper' ? ' · ' + t(WEAPONS[r.sniperWeapon].name) : '');
 }
 function syncRuleSettings() {
   for (const suffix of ['', '2']) {
-    for (const key of ['defSize', 'atkSize', 'respawnMode', 'mapId', 'mode', 'botTactics', 'weather', 'timeOfDay']) EL[key + suffix].value = SETTINGS[key];
+    for (const key of ['defSize', 'atkSize', 'respawnMode', 'mapId', 'mode', 'botTactics', 'weather', 'timeOfDay', 'sniperWeapon']) EL[key + suffix].value = SETTINGS[key];
     for (const map of Object.values(MAPS)) {
       const option = [...EL['mapId' + suffix].children].find(e => e.value === map.id);
       if (option) option.textContent = t(map.name);
@@ -9571,6 +9671,8 @@ function syncRuleSettings() {
     for (const [key, labels] of [['mode', MODE_LABELS], ['botTactics', BOT_TACTICS_LABELS], ['weather', WEATHER_LABELS], ['timeOfDay', TIME_LABELS]]) {
       for (const option of EL[key + suffix].children) option.textContent = t(labels[option.value]);
     }
+    EL['sniperLoadout' + suffix].classList.toggle('hidden', SETTINGS.mode !== 'sniper');
+    for (const option of EL['sniperWeapon' + suffix].children) option.textContent = t(WEAPONS[option.value].name);
     const fixedRespawn = SETTINGS.mode === 'sniper' || SETTINGS.mode === 'tdm';
     EL['respawnMode' + suffix].disabled = fixedRespawn;
     if (fixedRespawn) EL['respawnMode' + suffix].value = SETTINGS.mode === 'tdm' ? 'all' : 'off';
@@ -9609,7 +9711,7 @@ function syncRuleSettings() {
   setText('menuSummary', ruleSummary(SETTINGS) + ' · ' + t(DIFFICULTY[SETTINGS.difficulty].name));
   const current = MATCH.rules || SETTINGS;
   setText('pauseSummary', ruleSummary(current));
-  const different = ['mapId', 'defSize', 'atkSize', 'respawnMode', 'mode', 'botTactics', 'weather', 'timeOfDay'].some(k => current[k] !== SETTINGS[k]);
+  const different = ['mapId', 'defSize', 'atkSize', 'respawnMode', 'mode', 'botTactics', 'weather', 'timeOfDay', 'sniperWeapon'].some(k => current[k] !== SETTINGS[k]);
   setText('pendingRules', !UI.menuOpen && different
     ? t('本场：{current}。已保存下场：{next}', { current: ruleSummary(current), next: ruleSummary(SETTINGS) })
     : t('已保存：{rules}。下次新比赛生效。', { rules: ruleSummary(SETTINGS) }));
@@ -9678,12 +9780,12 @@ function showHelp(on) {
 function syncHelp() {
   const mode = (UI.menuOpen ? SETTINGS : MATCH.rules || SETTINGS).mode;
   const sniper = mode === 'sniper', bomb = mode === 'bomb';
-  setText('helpBuy', t(sniper ? '任务中不可换装' : mode === 'tdm' ? '存活时免费换装' : '采购（购买阶段）'));
+  setText('helpBuy', t(sniper ? '任务中不可换装' : mode === 'tdm' ? '选择下次重生装备' : '采购（购买阶段）'));
   EL.helpDefuse.classList.toggle('hidden', !bomb && !sniper);
-  setText('helpUse', t(sniper ? '在撤离点按住 2 秒撤离' : '按住拆除炸弹'));
+  setText('helpUse', t(sniper ? '按住回收情报 / 撤离' : '按住拆除炸弹'));
   setText('helpRulesTitle', t(mode === 'sniper' ? '隐蔽狙击 · 指定目标与撤离' : mode === 'tdm' ? '团队竞技 · 限时团队击杀' : '守住 A/B 点，阻止爆破'));
-  setText('helpRulesBody', t(mode === 'sniper' ? '隐蔽狙击任务：消灭指定指挥官并撤离；暴露会招来搜索。' : mode === 'tdm' ? '限时内率先达到目标击杀数的一方获胜。双方持续重生，装备免费。' : '你是保卫者。C4 安放后，靠近炸弹并按住 E 拆除；先赢 {n} 回合的一方获胜。', { n: GAME.winRounds }));
-  setText('helpRulesTiming', t(sniper ? '8 分钟 · 不重生 · 完成目标后返回起点，按住 E 2 秒撤离。' : mode === 'tdm' ? '双方全员重生 · 装备免费 · 比赛限时。' : '购买阶段 12 秒 · 行动阶段 100 秒 · C4 倒计时 40 秒 · 拆除需要 5 秒。'));
+  setText('helpRulesBody', t(mode === 'sniper' ? '击毙指挥官后，靠近目标位置回收情报，再返回起点撤离。队友负责入口掩护。' : mode === 'tdm' ? '率先达到目标击杀数的一方获胜。装备免费选择，在下次重生生效。' : '你是保卫者。C4 安放后，靠近炸弹并按住 E 拆除；先赢 {n} 回合的一方获胜。', { n: GAME.winRounds }));
+  setText('helpRulesTiming', t(sniper ? '8 分钟 · 不重生 · 回收情报需 E 1.5 秒，撤离需 E 2 秒。' : mode === 'tdm' ? '双方全员重生 · 选择重生装备 · 比赛限时。' : '购买阶段 12 秒 · 行动阶段 100 秒 · C4 倒计时 40 秒 · 拆除需要 5 秒。'));
 }
 function toggleDebug(force) {
   const on = force === undefined ? !UI.debugOpen : !!force;
@@ -9800,11 +9902,14 @@ function renderOver() {
 }
 function hideOver() { EL.over.classList.add('hidden'); }
 
+function shopDescription(item) {
+  return t(item.id === 'frag' && (MATCH.rules || SETTINGS).mode === 'tdm' ? '4 切换 · 左键投掷 · 每次重生 1 颗' : item.desc);
+}
 function buildShop() {
   EL.shopList.innerHTML = '';
   for (const it of SHOP) {
     const row = document.createElement('button'); row.type = 'button'; row.className = 'shopItem'; row.dataset.id = it.id;
-    row.innerHTML = '<span class="key">' + it.key + '</span><span class="shopCopy"><span class="nm">' + t(it.name) + '</span><span class="ds">' + t(it.desc) + '</span></span><div class="pr"></div>';
+    row.innerHTML = '<span class="key">' + it.key + '</span><span class="shopCopy"><span class="nm">' + t(it.name) + '</span><span class="ds">' + shopDescription(it) + '</span></span><div class="pr"></div>';
     const image = document.createElement('img'); image.className = 'shopThumb'; image.alt = '';
     image.src = UI_EQUIPMENT_SHOTS[it.id]; image.width = 96; image.height = 58; image.draggable = false;
     row.insertBefore(image, row.querySelector('.shopCopy'));
@@ -9833,7 +9938,7 @@ function selectShopPage(page) {
   if (UI.shopSelected) showShopDetail(UI.shopSelected);
   const keys = items.map(it => it.key), shortcuts = keys.every((key, i) => +key === i + 1) ? '1–' + keys.length : keys.join(' / ');
   setText('shopMessage', (MATCH.rules || SETTINGS).mode === 'tdm'
-    ? t('团队换装 · 按 {keys} 或点击免费换装。', { keys: shortcuts })
+    ? t('按 {keys} 选择装备，下次重生时领取。', { keys: shortcuts })
     : t('数字键 {keys} 采购本页装备；关闭后继续倒计时。', { keys: shortcuts }));
 }
 function shopBuyKey(key) {
@@ -9851,12 +9956,13 @@ function showShopDetail(id) {
   EL.shopDetailImage.alt = t(item.name) + t('装备预览');
   setText('shopDetailName', t(item.name));
   setText('shopDetailType', t(item.kind === 'armor' ? '防护装备' : item.kind === 'nade' ? '投掷装备' : w.bolt ? '栓动狙击枪' : w.auto ? '全自动武器' : '半自动武器'));
-  setText('shopDetailDesc', t(item.desc));
+  setText('shopDetailDesc', shopDescription(item));
   const stats = item.kind === 'armor' ? [[t('护甲'), GAME.playerArmor], [t('作用'), t('吸收部分伤害')]]
     : item.kind === 'nade' ? [[t('携带'), '1' + t(' 颗')], [t('引信'), t('{seconds} 秒', { seconds: WEAPONS.frag.fuse })]]
     : [[t('弹匣'), w.mag + t(' 发')], [t('换弹'), w.reloadMode === 'shell' ? t('逐发 · {seconds} 秒/发', { seconds: w.reloadInsert }) : t('{seconds} 秒', { seconds: w.reload })], [t('瞄具'), t(w.scope ? '瞄准镜' : '机械瞄准')]];
   const html = stats.map(([key, value]) => '<div><dt>' + key + '</dt><dd>' + value + '</dd></div>').join('');
   if (EL.shopDetailStats.innerHTML !== html) EL.shopDetailStats.innerHTML = html;
+  if ((MATCH.rules || SETTINGS).mode === 'tdm') { setText('shopReplaceHint', '选择不会改变当前装备；下次重生时应用并补充弹药。'); return; }
   const previous = w && PLAYER.slots[w.slot];
   setText('shopReplaceHint', item.kind === 'weapon' && previous && previous !== id
     ? t((MATCH.rules || SETTINGS).mode === 'tdm' ? '换装后替换当前' : '购买后替换当前') + (w.slot === 1 ? t('主武器：') : t('副武器：')) + t(WEAPONS[previous].name)
@@ -9864,23 +9970,23 @@ function showShopDetail(id) {
 }
 function syncShop() {
   const tdm = (MATCH.rules || SETTINGS).mode === 'tdm', free = SETTINGS.debugMode || tdm;
-  setText('shopTitle', t(tdm ? '战术换装' : '战术采购'));
-  setText('shopClose', t(tdm ? '完成换装' : '完成采购'));
+  setText('shopTitle', t(tdm ? '重生装备' : '战术采购'));
+  setText('shopClose', t(tdm ? '保存选择' : '完成采购'));
   setText('shopCash', free ? '∞' : '$' + PLAYER.cash);
-  setText('shopMode', t(tdm ? '团队换装 · 免费 · 已暂停' : SETTINGS.debugMode ? '调试采购 · 免费 · 已暂停' : '采购中 · 已暂停'));
+  setText('shopMode', t(tdm ? '免费选择 · 下次重生生效 · 已暂停' : SETTINGS.debugMode ? '调试采购 · 免费 · 已暂停' : '采购中 · 已暂停'));
   setText('shopClockLabel', t(tdm ? '本场剩余' : '准备时间'));
   for (const row of EL.shopList.children) {
     const it = SHOP.find(s => s.id === row.dataset.id);
     row.querySelector('.nm').textContent = t(it.name);
-    row.querySelector('.ds').textContent = t(it.desc);
-    const owned = it.kind === 'weapon' ? PLAYER.slots[1] === it.id || PLAYER.slots[2] === it.id
+    row.querySelector('.ds').textContent = shopDescription(it);
+    const owned = tdm ? loadoutHasItem(PLAYER.nextLoadout || DEFAULT_TDM_LOADOUT, it) : it.kind === 'weapon' ? PLAYER.slots[1] === it.id || PLAYER.slots[2] === it.id
       : it.kind === 'armor' ? PLAYER.armor >= GAME.playerArmor : PLAYER.nades > 0;
     const poor = !free && PLAYER.cash < it.price && !owned;
     row.classList.toggle('poor', poor); row.classList.toggle('owned', owned);
     row.setAttribute('aria-disabled', String(owned || poor));
-    const price = owned ? t(it.kind === 'armor' ? '护甲已满' : it.kind === 'nade' ? '已有手雷' : '已装备') : free ? t('免费') : '$' + it.price;
-    const detail = owned ? t('无需购买') : poor ? t('还差 ${amount}', { amount: it.price - PLAYER.cash }) : free ? t('点击领取') : t('点击购买');
-    const html = '<span class="price">' + price + '</span><small>' + detail + '</small>';
+    const price = owned && tdm ? t('已选择') : owned ? t(it.kind === 'armor' ? '护甲已满' : it.kind === 'nade' ? '已有手雷' : '已装备') : free ? t('免费') : '$' + it.price;
+    const detail = tdm ? '' : owned ? t('无需购买') : poor ? t('还差 ${amount}', { amount: it.price - PLAYER.cash }) : free ? t('点击领取') : t('点击购买');
+    const html = '<span class="price">' + price + '</span>' + (detail ? '<small>' + detail + '</small>' : '');
     const p = row.querySelector('.pr'); if (p.innerHTML !== html) p.innerHTML = html;
   }
   setText('shopTimer', tdm ? fmtClock(MATCH.timer) : t('{seconds} 秒', { seconds: Math.max(0, Math.ceil(MATCH.phase === 'buy' ? MATCH.phaseT : 0)) }));
@@ -9889,8 +9995,8 @@ function syncShop() {
 function openShop() {
   const mode = (MATCH.rules || SETTINGS).mode, tdm = mode === 'tdm';
   if (mode === 'sniper') { UI.notice = msg('任务中不可换装；按 R 装填现有弹药'); UI.noticeUntil = SH.uTime.value + 3; return; }
-  if ((tdm ? MATCH.phase !== 'live' || !PLAYER.alive : MATCH.phase !== 'buy') || UI.menuOpen || UI.paused || UI.debugOpen || UI.settingsOpen || UI.helpOpen || UI.scoreOpen) {
-    UI.notice = msg(tdm ? '存活时按 B 免费更换装备' : '本回合采购已结束'); UI.noticeUntil = SH.uTime.value + 2; return;
+  if ((tdm ? MATCH.phase !== 'live' : MATCH.phase !== 'buy') || UI.menuOpen || UI.paused || UI.debugOpen || UI.settingsOpen || UI.helpOpen || UI.scoreOpen) {
+    UI.notice = msg(tdm ? '比赛进行时按 B 选择重生装备' : '本回合采购已结束'); UI.noticeUntil = SH.uTime.value + 2; return;
   }
   UI.shopOpen = true; releasePlayInput(); EL.shop.classList.remove('hidden');
   selectShopPage('classic'); EL.shopMessage.classList.remove('error');
@@ -10318,6 +10424,9 @@ function onKeyDown(e) {
     return;
   }
   if (editing || e.target?.matches('button, summary')) return;
+  if ((c === 'BracketLeft' || c === 'BracketRight') && INPUT.locked && PLAYER.alive && PLAYER.scoped && SNIPER_WEAPONS.includes(PLAYER.cur)) {
+    e.preventDefault(); SETTINGS.scopeZoom = clamp(SETTINGS.scopeZoom + (c === 'BracketRight' ? .5 : -.5), 2, 12); saveSettings(); setText('scopeZoomVal', SETTINGS.scopeZoom + '×'); return;
+  }
   if (c === 'Tab') { e.preventDefault(); setScoreboard(true); return; }
   if (c === 'KeyB') { UI.shopOpen ? closeShop() : openShop(); return; }
   if (c === 'KeyR') { startReload(); return; }
@@ -10329,7 +10438,7 @@ function onKeyDown(e) {
   if (c === 'Digit3') { if (PLAYER.slots[3]) switchWeapon(PLAYER.slots[3]); return; }
   if (c === 'Digit4') {
     if (PLAYER.nades > 0) { PLAYER.slots[4] = 'frag'; switchWeapon('frag'); }
-    else announce('没有手雷', MATCH.rules?.mode === 'tdm' ? '按 B 免费领取装备' : '在购买阶段按 B 采购', 1.2, '#e0553a');
+    else announce('没有手雷', MATCH.rules?.mode === 'tdm' ? '按 B 选择下次重生装备' : '在购买阶段按 B 采购', 1.2, '#e0553a');
     return;
   }
   if (c === 'KeyQ') { if (PLAYER.last) switchWeapon(PLAYER.last); return; }
@@ -10560,7 +10669,7 @@ function debugState() {
       respawnT: +(PLAYER.respawnT || 0).toFixed(2),
       cur: PLAYER.cur, mag: PLAYER.mag[PLAYER.cur], res: PLAYER.res[PLAYER.cur],
       fov: R.cam.fov, scopeZoom: SETTINGS.scopeZoom,
-      scoped: PLAYER.scoped, ads: +WEAPON.adsK.toFixed(2), cash: PLAYER.cash, kills: PLAYER.kills, deaths: PLAYER.deaths,
+      scoped: PLAYER.scoped, ads: +WEAPON.adsK.toFixed(2), cash: PLAYER.cash, nextLoadout: PLAYER.nextLoadout ? {...PLAYER.nextLoadout} : null, kills: PLAYER.kills, deaths: PLAYER.deaths,
       defuse: +MATCH.playerDefuse.toFixed(2), yaw: +PLAYER.yaw.toFixed(2), pitch: +PLAYER.pitch.toFixed(2),
     },
     bomb: { state: BOMB.state, x: +BOMB.x.toFixed(1), z: +BOMB.z.toFixed(1), timer: +BOMB.timer.toFixed(1) },

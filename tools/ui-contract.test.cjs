@@ -82,7 +82,7 @@ function fixture(saved) {
     localStorage: { getItem: k => store.get(k) || null, setItem: (k, v) => store.set(k, v) },
     requestAnimationFrame() {}, setTimeout() {}, THREE: { Color: class {}, Vector3: class {} } });
   const run = code => vm.runInContext(code, c);
-  for (const f of ['00-util.js', '05-data.js', '06-arsenal.js', '07-modern-arsenal.js', '26-map-data.js', '27-map-previews.js', '28-expansion-maps.js', '28-outdoor-maps.js', '48-equipment-previews.js', '01-i18n.js', '02-i18n-core.js', '02-i18n-match.js', '02-i18n-ui.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, 'src', f), 'utf8'), c, { filename: f });
+  for (const f of ['00-util.js', '05-data.js','08-objectives.js', '06-arsenal.js', '07-modern-arsenal.js', '26-map-data.js', '27-map-previews.js', '28-expansion-maps.js', '28-outdoor-maps.js', '48-equipment-previews.js', '01-i18n.js', '02-i18n-core.js', '02-i18n-match.js', '02-i18n-ui.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, 'src', f), 'utf8'), c, { filename: f });
   run(`
     const DEBUG = { god:false, infiniteAmmo:false, freezeBots:false, freezeTimer:false };
     const PLAYER = { team:'def', alive:true, hp:100, armor:0, cash:1200, kills:0, deaths:0, respawnT:0, deathT:0,
@@ -160,7 +160,7 @@ test('language and scope zoom settings persist and locale refresh translates dyn
   assert.equal(f.get('mode').querySelectorAll('option').length, 3);
   f.run("MATCH.rules.mode='bomb';SETTINGS.mode='tdm';setLocale('en');");
   assert.equal(f.get('mode').querySelectorAll('option').map(o => o.textContent).join('|'), 'Team Deathmatch|Classic Demolition|Stealth Sniper');
-  assert.equal(f.get('modeHint').textContent, 'Team kills · 3 sec respawn · free loadout');
+  assert.equal(f.get('modeHint').textContent, 'Timed team kills · respawn · choose next loadout');
   assert.equal(f.get('pauseResume').textContent, 'Resume');
   assert.equal(f.run('MATCH.rules.mode'), 'bomb', 'changing locale does not alter active match snapshot');
   f.get('scopeZoom').value = '12'; f.get('scopeZoom').dispatch('input');
@@ -315,7 +315,7 @@ test('TDM offers free live equipment with page shortcuts; sniper mission refuses
   assert.equal(f.run('UI.shopOpen'), false);
   assert.match(f.run('text(UI.notice)'), /任务.*换装/);
   f.run('MATCH.rules.mode="tdm";PLAYER.alive=false;openShop();');
-  assert.equal(f.run('UI.shopOpen'), false);
+  assert.equal(f.run('UI.shopOpen'), true, 'dead players can choose the next kit');
 });
 
 test('sniper help describes objective, no respawn and E extraction', () => {
@@ -334,6 +334,26 @@ test('scope reticle hides with gameplay overlays and on death', () => {
   assert.equal(f.get('scope').classList.contains('on'), true);
   f.run('UI.paused=true;hudTick(0);'); assert.equal(f.get('scope').classList.contains('on'), false);
   f.run('UI.paused=false;PLAYER.alive=false;hudTick(0);'); assert.equal(f.get('scope').classList.contains('on'), false);
+});
+
+test('an open scoreboard refreshes changed statistics after half a second', () => {
+ const f=fixture();f.run('UI.menuOpen=false;setScoreboard(true);var oldRows=EL.scoreBody.innerHTML;PLAYER.kills=9;SH.uTime.value=5;hudTick(.05);');
+ assert.equal(f.run('oldRows===EL.scoreBody.innerHTML'),false);assert.equal(f.run('UI.scoreT'),5);
+});
+
+test('objective prompts use the same height and movement requirements as mission progress', () => {
+ const f=fixture();f.run('UI.menuOpen=false;MATCH.rules.mode="sniper";MATCH.mission={stage:"extract",extract:{x:0,y:0,z:25,r:2.5},extractT:0};PLAYER.x=0;PLAYER.z=25;PLAYER.y=2.4;hudTick(0);');
+ assert.match(f.get('defuseTxt').textContent,/地面/);
+ f.run('PLAYER.y=0;PLAYER.vx=1;hudTick(0);');assert.match(f.get('defuseTxt').textContent,/停止/);
+ f.run('PLAYER.vx=0;hudTick(0);');assert.match(f.get('defuseTxt').textContent,/E.*2/);
+});
+
+test('brackets adjust scope zoom only during scoped play, respecting bounds and focus', () => {
+ const f=fixture();f.run('UI.menuOpen=false;INPUT.locked=true;PLAYER.cur="scout";PLAYER.scoped=true;SETTINGS.scopeZoom=4;');
+ key(f,'BracketRight');assert.equal(f.run('SETTINGS.scopeZoom'),4.5);
+ key(f,'BracketLeft');assert.equal(f.run('SETTINGS.scopeZoom'),4);
+ f.run('SETTINGS.scopeZoom=12;');key(f,'BracketRight');assert.equal(f.run('SETTINGS.scopeZoom'),12);
+ f.run('UI.settingsOpen=true;SETTINGS.scopeZoom=4;');key(f,'BracketRight');assert.equal(f.run('SETTINGS.scopeZoom'),4);
 });
 
 test('sniper radar excludes bomb sites and C4 while retaining the actual current map', () => {

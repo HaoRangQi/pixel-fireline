@@ -103,3 +103,10 @@ __pycache__/
 !/verification/2026-11-27-modes-i18n/bomb-purchase.png
 !/verification/2026-11-27-modes-i18n/menu-1280-130.png
 !/verification/2026-11-27-modes-i18n/launch-1280-130.png
+
+# Selected evidence for the audited mode repairs.
+!/verification/2026-11-27-mode-repairs/menu-en.png
+!/verification/2026-11-27-mode-repairs/intel-recovery.png
+!/verification/2026-11-27-mode-repairs/mission-complete.png
+!/verification/2026-11-27-mode-repairs/tdm-loadout.png
+!/verification/2026-11-27-mode-repairs/scoreboard.png

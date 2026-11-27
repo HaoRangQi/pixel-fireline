@@ -41,7 +41,7 @@ test('locale refresh changes static text or just the requested attribute', () =>
 
 test('all registered UI, mode, map and equipment copy has an English entry with matching placeholders', () => {
   const c=vm.createContext({THREE:{Color:class{}}});
-  const names=['00-util.js','01-i18n.js','02-i18n-core.js','02-i18n-match.js','02-i18n-ui.js','05-data.js','06-arsenal.js','07-modern-arsenal.js','26-map-data.js','28-expansion-maps.js','28-outdoor-maps.js'];
+  const names=['00-util.js','01-i18n.js','02-i18n-core.js','02-i18n-match.js','02-i18n-ui.js','05-data.js','08-objectives.js','06-arsenal.js','07-modern-arsenal.js','26-map-data.js','28-expansion-maps.js','28-outdoor-maps.js'];
   for(const f of names)vm.runInContext(fs.readFileSync(path.join(ROOT,'src',f),'utf8'),c);
   const catalog=vm.runInContext('I18N.en',c),needed=new Set();
   const placeholders=s=>[...s.matchAll(/\{(\w+)\}/g)].map(m=>m[1]).sort();

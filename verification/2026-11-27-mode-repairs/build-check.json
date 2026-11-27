@@ -1,0 +1,58 @@
+{
+  "source_base": "533d9a07a5780e39d9e97e1a9136287865847471",
+  "delivery_at_verification": "local changes; uncommitted and unpushed",
+  "utf8_bytes": 2563478,
+  "source_build_equal": true,
+  "game_script_syntax": "passed",
+  "full_tests": {
+    "passed": 360,
+    "failed": 0,
+    "duration_ms": 150705.862875
+  },
+  "final_ui_i18n_build_tests": {
+    "passed": 58,
+    "failed": 0,
+    "duration_ms": 1147.02925
+  },
+  "browser": {
+    "entry": "file:///…/fireline/index.html",
+    "viewport_css": [
+      1440,
+      913
+    ],
+    "ui_scale": 1,
+    "debug": false
+  },
+  "evidence": "natural-input.json",
+  "successful_sniper_run_start": "2026-11-27T10:53:43.605Z",
+  "successful_sniper_run_end": "2026-11-27T10:56:41.070Z",
+  "successful_sniper_configuration": {
+    "map": "pinefall",
+    "defSize": 1,
+    "atkSize": 1,
+    "difficulty": "rookie",
+    "weapon": "awm"
+  },
+  "tdm_configuration": {
+    "map": "harbor",
+    "defSize": 6,
+    "atkSize": 6,
+    "difficulty": "elite"
+  },
+  "default_sniper_idle_tests": {
+    "maps": [
+      "harbor",
+      "pinefall",
+      "saltcity"
+    ],
+    "defSize": 6,
+    "atkSize": 6,
+    "difficulty": "veteran",
+    "seconds": 60,
+    "passed": 3
+  },
+  "limits": [
+    "Successful native-input sniper mission was 1v1 rookie; previous 6v6 veteran/rookie route attempts failed.",
+    "Default 6v6 sniper idle-win regression passed via real-map simulation; full default-configuration victory was not demonstrated."
+  ]
+}

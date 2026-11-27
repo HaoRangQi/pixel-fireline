@@ -68,7 +68,7 @@ test('teammates stopping around one site reserve different positions instead of 
   assert.ok(result.min > .85, JSON.stringify(result));
 });
 
-test('snipers search without C4', () => {
+test('snipers take nearby observation posts without advancing a bomb route', () => {
   const run = game('saltcity', { mode: 'sniper' });
   assert.equal(run('typeof currentBotWeapon'), 'function');
   run("resetBots();BOMB.state='none';MATCH.phase='live';PLAYER.alive=false;");
@@ -78,7 +78,7 @@ test('snipers search without C4', () => {
     const x=b.x,z=b.z;for(let i=0;i<200;i++)botThink(b,.05);
     return {distance:Math.hypot(b.x-x,b.z-z),bomb:BOMB.state};
   })()`);
-  assert.ok(result.distance > 10, JSON.stringify(result));
+  assert.ok(result.distance > .5 && result.distance < 12, JSON.stringify(result));
   assert.equal(result.bomb, 'none');
 });
 
@@ -159,7 +159,7 @@ test('sniper mission-target death advances extraction once without a respawn', (
     return {scored,stage,dead,aliveAfterUpdate,aliveAfterReset:victim.alive,id,weaponId:victim.weaponId,ammo:victim.ammo,mag:WEAPONS[id].mag,relocateT:victim.relocateT,slot:victim.slot,bomb:BOMB.state};
   })()`);
   assert.equal(result.scored, 0);
-  assert.equal(result.stage, 'extract');
+  assert.equal(result.stage, 'secure');
   assert.equal(result.dead, true);
   assert.equal(result.aliveAfterUpdate, false);
   assert.equal(result.aliveAfterReset, true);
@@ -293,4 +293,16 @@ test('dropped C4 retrieval remains assigned until its executor dies or the C4 st
     botAttack(first,.05);next.z=2.4;let goal=null;botGo=(b,x,z)=>{if(b===first)goal=[x,z];};botAttack(first,.05);
     return goal;})()`);
   assert.deepEqual(Array.from(result),[0,0]);
+});
+
+for (const map of ['harbor', 'pinefall', 'saltcity']) test(map + ': an idle sniper cannot win at insertion and allies remain overwatch', () => {
+  const run=game(map,{mode:'sniper',defSize:6,atkSize:6,difficulty:'veteran'});
+  const result=run(`(()=>{
+    PLAYER.alive=true;PLAYER.hp=100;PLAYER.respawnT=0;INPUT.use=true;
+    const start=[PLAYER.x,PLAYER.z];
+    for(let i=0;i<1200&&MATCH.phase==='live';i++){SH.uTime.value+=.05;updateBots(.05);updateMatch(.05);}
+    return {stage:MATCH.mission.stage,kills:PLAYER.kills,position:[PLAYER.x,PLAYER.z],start,debug:SETTINGS.debugMode,allies:BOTS.filter(b=>b.team==='def').map(b=>b.z),target:BOTS.find(b=>b.isMissionTarget).z};
+  })()`);
+  assert.notEqual(result.stage,'done');assert.notEqual(result.stage,'extract');assert.equal(result.kills,0);assert.deepEqual(Array.from(result.position),Array.from(result.start));assert.equal(result.debug,false);
+  assert.ok(result.allies.every(z=>z>=12),JSON.stringify(result));
 });

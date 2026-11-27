@@ -5,6 +5,7 @@ Entries are workspace records, not authoritative runtime decisions.
 
 | Date | Kind | Path | Title |
 | --- | --- | --- | --- |
+| 2026-11-27 | plan | docs/aegis/plans/2026-11-27-mode-repairs.md | 模式审计缺陷与正常玩法修复 |
 | 2026-11-27 | spec | docs/aegis/specs/2026-11-27-mode-identities-brief.md | 模式玩法区分与可调狙击镜倍率（需求记录与设计建议） |
 | 2026-11-27 | plan | docs/aegis/plans/2026-11-27-modes-scope-i18n.md | 三模式、狙击镜倍率与中英文实施 |
 | 2026-11-26 | work | docs/aegis/work/2026-11-26-maps-modern-arsenal/10-intent.md | 五图六枪完整扩充 intent |

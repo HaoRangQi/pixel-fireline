@@ -90,7 +90,8 @@ function botEye(b) { return b.y + (b.crouch > 0.5 ? 1.12 : 1.52); }
 function botCanSee(b, tx, ty, tz) {
   const dx = tx - b.x, dz = tz - b.z, d = Math.hypot(dx, dz);
   const visibility = typeof environmentVisibilityAt === 'function' ? environmentVisibilityAt(tx, ty, tz) : 1;
-  if (d > 36 * (.35 + .65 * visibility)) return false;
+  const range = botSniperMode() && b.alertT <= 0 ? 24 : 36;
+  if (d > range * (.35 + .65 * visibility)) return false;
   if (d > 4.5 && b.alertT <= 0) {
     const fw = Math.atan2(dx, dz), df = Math.abs(angDiff(fw, b.yaw));
     if (df > 1.15) return false;
@@ -106,6 +107,8 @@ function findTargetFor(b) {
     const eye = c.y + (c.crouch > 0.5 ? 1.18 : 1.56);
     if (!botCanSee(b, c.x, eye, c.z)) continue;
     const d = Math.hypot(c.x - b.x, c.z - b.z);
+    // Quiet mission teams do not start a distant firefight before the infiltrator acts.
+    if (botSniperMode() && c.kind === 'bot' && d > 10 && b.alertT <= 0) continue;
     let s = d;
     if (botSniperMode() && botIsMissionTarget(c.ref)) s *= .35;
     if (b.target && b.target.ref === c.ref) s *= 0.85;
@@ -298,13 +301,14 @@ function relocateSniper(b, dt) {
 function chooseSniperPost(b) {
   const routes = MAP.tactics.attackLanes;
   const lane = routes[((b.lane || 0) + 1 + routes.length) % routes.length] || [];
-  const anchor = b.team === 'def' ? b.post : lane[Math.floor(lane.length / 2)];
+  const anchor = b.team === 'def' || b.isMissionTarget ? b.spawn : lane[0];
   if (!anchor) return [b.x, b.z];
   const opposing = MAP.spawns[b.team === 'def' ? 'atk' : 'def'] || [];
   let best = null, score = Infinity;
   for (const n of MAP.navNodes) {
     const p = [n.x, n.z], d = Math.hypot(p[0] - anchor[0], p[1] - anchor[1]);
-    if (d < 2.5 || d > 14 || botBlocked(...p, .35) || !botTravelClear(b.x, b.z, ...p)) continue;
+    const depth = b.team === 'def' ? p[1] : -p[1];
+    if (d > (b.isMissionTarget ? 6 : 10) || depth < (b.team === 'def' ? 16 : 10) || botBlocked(...p, .35) || !botTravelClear(b.x, b.z, ...p)) continue;
     const hidden = opposing.reduce((count, s) => count + !losClear(s[0], groundHeightAt(...s) + 1.4, s[1], p[0], groundHeightAt(...p) + 1.15, p[1]), 0);
     const occupied = BOTS.some(o => o !== b && o.alive && o.team === b.team &&
       (o.sniperPos && dist2(...p, ...o.sniperPos) < 2.5 * 2.5 || dist2(...p, o.x, o.z) < 1.5 * 1.5));
@@ -323,6 +327,11 @@ function sniperNoiseGoal(b) {
 function botSniperInvestigateNoise(b, dt) {
   const clue = b.lastSeen || (b.heardT > 0 ? b.heard : null);
   if (!clue) return false;
+  // Insertion support observes from its cover; the player performs the infiltration.
+  if (b.team === 'def' && dist2(b.x, b.z, clue.x, clue.z) > 10 * 10) {
+    botStop(b, dt); b.crouch = damp(b.crouch, 1, 5, dt);
+    botAimAt(b, clue.x, (clue.y || 0) + 1.1, clue.z, dt); return true;
+  }
   const nearer = BOTS.some(o => o !== b && o.alive && o.team === b.team && o.heardT > 0 && o.heard &&
     dist2(o.x, o.z, clue.x, clue.z) < dist2(b.x, b.z, clue.x, clue.z));
   if (nearer) return false;
