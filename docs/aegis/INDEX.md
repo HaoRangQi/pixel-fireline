@@ -5,6 +5,8 @@ Entries are workspace records, not authoritative runtime decisions.
 
 | Date | Kind | Path | Title |
 | --- | --- | --- | --- |
+| 2026-11-27 | spec | docs/aegis/specs/2026-11-27-mode-identities-brief.md | 模式玩法区分与可调狙击镜倍率（需求记录与设计建议） |
+| 2026-11-27 | plan | docs/aegis/plans/2026-11-27-modes-scope-i18n.md | 三模式、狙击镜倍率与中英文实施 |
 | 2026-11-26 | work | docs/aegis/work/2026-11-26-maps-modern-arsenal/10-intent.md | 五图六枪完整扩充 intent |
 | 2026-11-26 | work | docs/aegis/work/2026-11-26-maps-modern-arsenal/20-checkpoint.md | 五图六枪完整扩充 checkpoint |
 | 2026-11-26 | work | docs/aegis/work/2026-11-26-maps-modern-arsenal/90-evidence.md | 五图六枪完整扩充 evidence |
@@ -38,3 +40,7 @@ Entries are workspace records, not authoritative runtime decisions.
 | 2026-11-26 | artifact | docs/aegis/work/2026-11-26-weather-night/evidence-bundle-draft-final-delivery.json | 2026-11-26-weather-night evidence final-delivery |
 | 2026-11-26 | artifact | docs/aegis/work/2026-11-26-weather-night/gate-input-pack.json | 2026-11-26-weather-night gate input pack |
 | 2026-11-26 | work | docs/aegis/work/2026-11-26-weather-night/proof-bundle.md | 2026-11-26-weather-night proof bundle |
+| 2026-11-27 | work | docs/aegis/work/2026-11-27-modes-i18n/10-intent.md | 三模式国际化任务基线 |
+| 2026-11-27 | work | docs/aegis/work/2026-11-27-modes-i18n/20-checkpoint.md | 三模式国际化检查点 |
+| 2026-11-27 | work | docs/aegis/work/2026-11-27-modes-i18n/90-evidence.md | 三模式国际化证据 |
+| 2026-11-27 | work | docs/aegis/work/2026-11-27-modes-i18n/99-reflection.md | 三模式国际化收口 |

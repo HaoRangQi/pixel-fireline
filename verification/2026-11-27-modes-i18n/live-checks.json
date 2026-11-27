@@ -1,0 +1,68 @@
+{
+  "browser": "Chrome 158, macOS, offline file URL",
+  "menu_locale_switch": "zh-CN to en without a new match",
+  "reload_persistence": {
+    "language": "en",
+    "scopeZoom": 12
+  },
+  "tdm": {
+    "phase": "live",
+    "c4": "none",
+    "initial_weapon": "m4",
+    "selected_weapon": "awm",
+    "cash_before": 1200,
+    "cash_after": 1200,
+    "input": "B, Digit2 and shop controls"
+  },
+  "bomb": {
+    "phase": "buy",
+    "respawn": "off",
+    "c4": "carried",
+    "bought": "deagle",
+    "cash_before": 1200,
+    "cash_after": 500,
+    "feedback": "Purchased Desert Eagle · spent $700 · $500 remaining"
+  },
+  "scope": {
+    "input": "native right mouse held; native End on zoom slider",
+    "base_fov": 66,
+    "zoom4_fov": 18.520974627237152,
+    "zoom12_fov": 6.210482142881922
+  },
+  "movement": {
+    "input": "W held 700 ms",
+    "z_before": 25,
+    "z_after": 22.36
+  },
+  "sniper": {
+    "map": "pinefall",
+    "teams": "1v4",
+    "setup": "debug invulnerability, frozen bots, teleport to a clear 12.09m firing lane; not a natural difficulty run",
+    "input": "two native mouse shots; E held 2.4 sec at extraction",
+    "target": "bot0",
+    "target_alive": false,
+    "player_kills": 1,
+    "ammo_before": 9,
+    "ammo_after": 7,
+    "intermediate_stage": "extract",
+    "progress_at_1_sec": 1,
+    "result": "done",
+    "phase": "matchover"
+  },
+  "layout": {
+    "viewport": [
+      1280,
+      720
+    ],
+    "uiScale": 1.3,
+    "menu_client_width": 1280,
+    "menu_scroll_width": 1280,
+    "start_button_bounds": {
+      "x": 750.3125,
+      "y": 606.3125,
+      "width": 442.6875,
+      "height": 62.390625
+    }
+  },
+  "visible_page_errors": []
+}

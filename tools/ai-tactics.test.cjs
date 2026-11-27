@@ -82,19 +82,87 @@ test('snipers search without C4', () => {
   assert.equal(result.bomb, 'none');
 });
 
-test('sniper deaths score once and respawn with the assigned sniper capacity and no stale relocation', () => {
+test('TDM rotates through midfield lanes for both teams rather than running a bomb route to spawn', () => {
+  const run = game('harbor', { mode: 'tdm' });
+  const result = run(`(()=>{
+    const b=BOTS.find(o=>o.team==='atk'),d=BOTS.find(o=>o.team==='def');
+    Object.assign(b,{lane:1,tdmLaneStep:0,tdmGoalI:0});
+    Object.assign(d,{lane:1,tdmLaneStep:0,tdmGoalI:0});
+    const first=tdmPatrolGoal(b),defense=tdmPatrolGoal(d);
+    advanceTdmPatrol(b);
+    const next=tdmPatrolGoal(b);
+    advanceTdmPatrol(b);
+    return {first,next,third:tdmPatrolGoal(b),defense};
+  })()`);
+  assert.ok(result.first[1] > -18, JSON.stringify(result.first));
+  assert.notDeepEqual(Array.from(result.first), Array.from(result.next));
+  assert.notDeepEqual(Array.from(result.third), Array.from(result.next));
+  assert.notDeepEqual(Array.from(result.defense), Array.from(result.first));
+});
+
+test('a neutral sniper holds a concealed observation post instead of roaming between arbitrary stations', () => {
+  const run=game('saltcity',{mode:'sniper'});
+  const result=run(`(()=>{for(const o of BOTS)o.alive=false;const b=BOTS[0];
+    Object.assign(b,{alive:true,x:0,z:0,sniperPos:[0,0],target:null,lastSeen:null,heard:null,heardT:0,crouch:0});
+    botSniperSearch(b,.1);return {x:b.x,z:b.z,crouch:b.crouch,post:b.sniperPos};})()`);
+  assert.deepEqual([result.x,result.z], [0,0]);
+  assert.ok(result.crouch>0.5);
+  assert.deepEqual(Array.from(result.post), [0,0]);
+});
+
+test('a sniper investigates only the approximate sound clue, not an unseen live player position', () => {
+  const run=game('saltcity',{mode:'sniper'});
+  const result=run(`(()=>{for(const o of BOTS)o.alive=false;MAP.colliders=[];MAP.navNodes=[];
+    const b=BOTS[0];Object.assign(b,{alive:true,team:'def',teamI:0,x:0,z:0,yaw:Math.PI,thinkT:1,heard:{x:6,z:3},heardT:2.5,target:null,lastSeen:null});
+    PLAYER.alive=true;PLAYER.team='atk';PLAYER.x=30;PLAYER.z=24;PLAYER.crouch=0;
+    const goal=sniperNoiseGoal(b),before=[b.x,b.z];botThink(b,.05);
+    return {goal,before,after:[b.x,b.z],target:b.target};})()`);
+  assert.notDeepEqual(Array.from(result.goal), [6,3]);
+  assert.ok(Math.hypot(result.after[0]-result.before[0],result.after[1]-result.before[1])>0);
+  assert.equal(result.target, null);
+});
+
+test('a clear sightline to the marked sniper mission target outranks a nearer non-objective target', () => {
+  const run=game('saltcity',{mode:'sniper'});
+  const result=run(`(()=>{MAP.colliders=[];for(const o of BOTS)o.alive=false;
+    const hunter=BOTS[0],mission=BOTS[1],other=BOTS[2];
+    Object.assign(hunter,{alive:true,team:'def',x:0,y:0,z:0,yaw:0,alertT:2,target:null});
+    Object.assign(other,{alive:true,team:'atk',x:0,y:0,z:8,crouch:0});
+    Object.assign(mission,{alive:true,team:'atk',x:0,y:0,z:20,crouch:0,isMissionTarget:true});
+    return findTargetFor(hunter)?.ref===mission;})()`);
+  assert.equal(result,true);
+});
+
+test('being hit in sniper mode selects a reachable position concealed from the shooter', () => {
+  const run=game('saltcity',{mode:'sniper'});
+  const result=run(`(()=>{for(const o of BOTS)o.alive=false;MAP.navNodes=[{x:0,z:4},{x:0,z:-4}];
+    MAP.colliders=[{x0:1.5,x1:2.5,z0:2.5,z1:3.5,y0:0,y1:4}];
+    const b=BOTS[0],shooter=BOTS[1];Object.assign(b,{alive:true,x:0,y:0,z:0,team:'def',teamI:0,coverCd:99});
+    Object.assign(shooter,{alive:true,x:8,y:0,z:0,team:'atk'});
+    botHurt(b,5,shooter,false,'awm',0,1,0);
+    return {position:b.relocatePos,remaining:b.relocateT,hidden:b.relocatePos&&!losClear(shooter.x,1.35,shooter.z,b.relocatePos[0],groundHeightAt(...b.relocatePos)+botEye(b)-b.y,b.relocatePos[1])};})()`);
+  assert.ok(result.remaining>0);
+  assert.equal(result.hidden,true);
+});
+
+test('sniper mission-target death advances extraction once without a respawn', () => {
   const run = game('saltcity', { mode: 'sniper' });
   const result = run(`(()=>{
-    const victim=BOTS.find(b=>b.team==='def'),attacker=BOTS.find(b=>b.team==='atk');
+    const victim=BOTS.find(b=>b.id===MATCH.mission.targetId),attacker=BOTS.find(b=>b.team!==victim.team);
     victim.relocateT=2;victim.combatPos=[12,4];victim.slot={key:'old',point:[2,3]};
     const before=MATCH.atkScore,id=victim.weaponId;
     killBot(victim,attacker,false,attacker.weaponId,victim.x,1,victim.z);
     killBot(victim,attacker,false,attacker.weaponId,victim.x,1,victim.z);
-    const scored=MATCH.atkScore-before;updateRespawns(3.1);
-    return {scored,alive:victim.alive,id,weaponId:victim.weaponId,ammo:victim.ammo,mag:WEAPONS[id].mag,relocateT:victim.relocateT,slot:victim.slot,bomb:BOMB.state};
+    const scored=MATCH.atkScore-before,stage=MATCH.mission.stage;updateRespawns(3.1);
+    const dead=victim.alive===false,aliveAfterUpdate=victim.alive;
+    resetBots();
+    return {scored,stage,dead,aliveAfterUpdate,aliveAfterReset:victim.alive,id,weaponId:victim.weaponId,ammo:victim.ammo,mag:WEAPONS[id].mag,relocateT:victim.relocateT,slot:victim.slot,bomb:BOMB.state};
   })()`);
-  assert.equal(result.scored, 1);
-  assert.equal(result.alive, true);
+  assert.equal(result.scored, 0);
+  assert.equal(result.stage, 'extract');
+  assert.equal(result.dead, true);
+  assert.equal(result.aliveAfterUpdate, false);
+  assert.equal(result.aliveAfterReset, true);
   assert.equal(result.weaponId, result.id);
   assert.equal(result.ammo, result.mag);
   assert.equal(result.relocateT, 0);
@@ -105,10 +173,10 @@ test('sniper deaths score once and respawn with the assigned sniper capacity and
 test('sniper fire is a single shot followed by a real relocation before the next shot', () => {
   const run = game('saltcity', { mode: 'sniper' });
   const result = run(`(()=>{
-    resetBots();MATCH.phase='live';MAP.colliders=[];MAP.navNodes=[];BOMB.state='none';
-    for(const o of BOTS)o.alive=false;const b=BOTS[0];Object.assign(b,{alive:true,x:0,z:0,yaw:0,reactT:0,fireT:0,thinkT:0,team:'atk'});
-    PLAYER.alive=true;PLAYER.x=0;PLAYER.z=22;PLAYER.team='def';PLAYER.hp=100000;
-    const x=b.x,z=b.z,ammo=b.ammo;botFire(b,0,1.35,22);
+    resetBots();MATCH.phase='live';MAP.colliders=[{x0:1.5,x1:2.5,z0:2.5,z1:3.5,y0:0,y1:4}];MAP.navNodes=[{x:0,z:4}];BOMB.state='none';
+    for(const o of BOTS)o.alive=false;const b=BOTS[0];Object.assign(b,{alive:true,x:0,z:0,yaw:Math.PI/2,alertT:2,reactT:0,fireT:0,thinkT:0,team:'atk'});
+    PLAYER.alive=true;PLAYER.x=8;PLAYER.z=0;PLAYER.team='def';PLAYER.hp=100000;
+    const x=b.x,z=b.z,ammo=b.ammo;botFire(b,8,1.35,0);
     const first={ammo:b.ammo,fireT:b.fireT};
     for(let i=0;i<14;i++)botThink(b,.05);
     return {weapon:b.weaponId,spent:ammo-first.ammo,cooldown:first.fireT,remainingAmmo:b.ammo,distance:Math.hypot(b.x-x,b.z-z)};
@@ -143,7 +211,7 @@ test('bot footsteps use travelled ground distance and reset on respawn', () => {
     const airborne=steps.length;
     b.y=0;resetBotAwareness(b);b.crouch=1;for(let i=0;i<21;i++)botMove(b,.1,0);
     const crouched=steps.at(-1)?.opt.vol;
-    b.alive=false;b.respawnT=.01;updateRespawns(.02);
+    MATCH.rules.respawnMode='all';b.alive=false;b.respawnT=.01;updateRespawns(.02);
     return {walking,standing,blocked,airborne,crouched,stepAcc:b.stepAcc};
   })()`);
   assert.equal(result.walking, 1);
@@ -188,7 +256,7 @@ test('intermittent sightings cannot repeatedly reset the attack push commitment'
 test('a sniper keeps the selected relocation when the target disappears behind cover', () => {
   const run = game('saltcity', { mode: 'sniper' });
   const result = run(`(()=>{
-    MAP.colliders=[];MAP.navNodes=[];for(const o of BOTS)o.alive=false;
+    MAP.colliders=[{x0:1.5,x1:2.5,z0:8,z1:12,y0:0,y1:4}];MAP.navNodes=[{x:4,z:0}];for(const o of BOTS)o.alive=false;
     const b=BOTS[0];Object.assign(b,{alive:true,team:'atk',x:0,z:0,yaw:0,alertT:2,thinkT:1});
     PLAYER.alive=true;PLAYER.team='def';PLAYER.x=0;PLAYER.z=20;PLAYER.hp=10000;
     b.target={kind:'player',ref:PLAYER,x:0,y:0,z:20,crouch:0};rememberTarget(b,b.target);

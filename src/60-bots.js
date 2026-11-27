@@ -58,6 +58,7 @@ function makeBot(team, name, sp, idx) {
     lastHit: null, hurtT: 0, deathT: 0, respawnT: 0, burstPause: 0, postPlant: null,
     lane: 0, stage: 0, departT: 0, cover: null, coverT: 0, coverCd: 0,
     lastSeen: null, memoryT: 0, heard: null, heardT: 0, combatPos: null, combatT: 0, stageT: 0,
+    tdmLaneStep: 0, tdmGoalI: 0, tdmHoldT: 0, tdmArrived: false,
   };
 }
 
@@ -77,19 +78,20 @@ function resetBots() {
     b.alertT = 0; b.seenT = 99; b.reactT = 0; b.burst = 0; b.fireT = 0; b.ammo = currentBotWeapon(b).mag; b.reloadT = 0;
     b.plantT = 0; b.defuseT = 0; b.bombCarrier = false; b.deathT = 0; b.hurtT = 0; b.thinkT = rnd() * 0.3;
     b.burstPause = 0; b.postPlant = null; b.cover = null; b.coverT = 0; b.coverCd = 0;
+    b.tdmLaneStep = 0; b.tdmGoalI = 0; b.tdmHoldT = 0; b.tdmArrived = false;
     resetBotAwareness(b);
     b.routeI = 0; b.departT = Math.floor(b.teamI / 3) * 0.35 + rnd() * 0.5;
     if (b.team === 'atk') {
       const near = site === 'A' ? -1 : 1;
       const lanes = MATCH.rules?.botTactics === 'assault' ? [near, 0, near] : MATCH.rules?.botTactics === 'flank' ? [near, -near, 0, -near] : [near, 0, -near];
-      b.bombCarrier = atkI === 0 && !botSniperMode();
+      b.bombCarrier = atkI === 0 && !botSniperMode() && !botTdmMode();
       b.site = site; b.lane = lanes[atkI % lanes.length];
       b.role = b.bombCarrier ? 'carrier' : b.lane === near || MATCH.rules?.botTactics === 'assault' ? 'site' : 'flank';
       b.stage = atkI % MAP.tactics.attackStage[site].length;
       atkI++;
     } else {
       b.site = ['A', 'B', 'mid'][defI % 3];
-      b.role = 'hold'; b.lane = defI % 2 ? 1 : -1;
+      b.role = 'hold'; b.lane = botTdmMode() ? defI % 3 - 1 : defI % 2 ? 1 : -1;
       const posts = MAP.tactics.defendPosts[b.site];
       b.post = posts[Math.floor(defI / 3) % posts.length].slice();
       defI++;
@@ -242,9 +244,11 @@ function botFire(b, tx, ty, tz) {
 
 function botEngage(b, tgt, dt, advancing = false) {
   const sniper = botSniperMode();
-  if (!advancing) {
-    if (!sniper || Math.hypot(tgt.x - b.x, tgt.z - b.z) < 10) moveInCombat(b, tgt, dt);
-    else botStop(b, dt);
+  if (sniper) {
+    botStop(b, dt);
+    if (!b.hurtT) b.crouch = damp(b.crouch, 1, 4, dt);
+  } else if (!advancing) {
+    moveInCombat(b, tgt, dt);
   }
   const ty = tgt.y + (tgt.crouch > 0.5 ? 1.05 : 1.35);
   const a = botAimAt(b, tgt.x, ty, tgt.z, dt, b.reactT <= 0);
@@ -273,7 +277,10 @@ function botHurt(b, dmg, attacker, head, weaponId, hx, hy, hz) {
   if (attacker === PLAYER) PLAYER.damageDealt += dmg;
   if (typeof sfx === 'function' && rnd() < 0.5) sfx('flesh', hx, hy, hz, { vol: 0.5 });
   if (b.hp <= 0) killBot(b, attacker, head, weaponId, hx, hy, hz);
-  else if (attacker && attacker.team !== b.team) chooseBotCover(b, attacker);
+  else if (attacker && attacker.team !== b.team) {
+    if (botSniperMode()) { b.cover = null; b.coverT = 0; chooseSniperRelocation(b, attacker); }
+    else chooseBotCover(b, attacker);
+  }
   if (attacker && attacker !== PLAYER) { b.alertT = Math.max(b.alertT, 3); }
   if (PLAYER.alive && attacker === PLAYER) b.alertT = Math.max(b.alertT, 4);
   if (typeof syncHUD === 'function') syncHUD();
@@ -364,6 +371,20 @@ function botDefend(b, dt) {
   }
 }
 
+function botTdmPatrol(b, dt) {
+  const p = tdmPatrolGoal(b);
+  const goal = botPositionFor(b, ...p, 'tdm:' + b.team + ':' + b.lane + ':' + b.tdmLaneStep + ':' + b.tdmGoalI, 2.1);
+  if (Math.hypot(goal[0] - b.x, goal[1] - b.z) > .85) {
+    b.tdmArrived = false; b.tdmHoldT = 0;
+    botGo(b, goal[0], goal[1], dt, 3.6);
+  } else {
+    botStop(b, dt); botWatchApproach(b, dt);
+    if (!b.tdmArrived) { b.tdmArrived = true; b.tdmHoldT = 1.1 + (b.teamI % 3) * .25; }
+    else if (b.tdmHoldT > 0) b.tdmHoldT = Math.max(0, b.tdmHoldT - dt);
+    else { if (rnd() < dt * .1) b.crouch = b.crouch > .5 ? 0 : .45; advanceTdmPatrol(b); }
+  }
+}
+
 function botAttack(b, dt) {
   if (botSniperMode()) { botSniperSearch(b, dt); return; }
   if (typeof BOMB === 'undefined') return;
@@ -450,7 +471,7 @@ function botThink(b, dt) {
   b.reactT = Math.max(0, b.reactT - dt);
   b.burstPause = Math.max(0, b.burstPause - dt);
   b.coverCd = Math.max(0, b.coverCd - dt);
-  const weapon = currentBotWeapon(b), sniper = botSniperMode();
+  const weapon = currentBotWeapon(b), sniper = botSniperMode(), tdm = botTdmMode();
   if (b.reloadT > 0) {
     b.reloadT = Math.max(0, b.reloadT - dt);
     if (!b.reloadT) b.ammo = weapon.mag;
@@ -458,19 +479,19 @@ function botThink(b, dt) {
   // 空枪始终换弹；安全间歇也整理剩余很少的弹药。
   if (!b.reloadT && (b.ammo <= 0 || !b.target && b.seenT > 2 && b.ammo < weapon.mag * .35)) {
     b.reloadT = weapon.reload;
-    if (b.lastSeen) chooseBotCover(b, b.lastSeen);
+    if (b.lastSeen && !sniper) chooseBotCover(b, b.lastSeen);
   }
   let tgt = observeBots(b, dt);
-  const retriever = bombRetriever();
+  const retriever = sniper || tdm ? null : bombRetriever();
   const tactics = botTactics();
-  if (!sniper && b.team === 'atk' && BOMB.state !== 'planted') {
+  if (!sniper && !tdm && b.team === 'atk' && BOMB.state !== 'planted') {
     b.engageT = tgt || b.lastSeen ? (b.engageT || 0) + dt : 0;
     if (b.engageT > tactics.engage && b.pushT <= 0) { b.pushT = tactics.push; b.engageT = 0; }
   }
-  const defuser = !sniper && BOMB.state === 'planted' && b.team === 'def' && bombDefender() === b;
+  const defuser = !sniper && !tdm && BOMB.state === 'planted' && b.team === 'def' && bombDefender() === b;
   const urgentDefuse = defuser && BOMB.timer < GAME.defuseTime + Math.hypot(BOMB.x - b.x, BOMB.z - b.z) / 3.9 + 4;
   // 携包者 / 捡包者 / 临危拆包者：目标太远时优先完成任务，别在远距离对枪
-  if (tgt && !sniper) {
+  if (tgt && !sniper && !tdm) {
     const td = Math.hypot(tgt.x - b.x, tgt.z - b.z);
     if (b.team === 'atk' && b.bombCarrier && BOMB.state === 'carried' && (td > 15 || b.plantT > 0 && td > 6)) tgt = null;
     else if (defuser && (urgentDefuse || b.defuseT > 0 || td > 10)) tgt = null;
@@ -487,17 +508,19 @@ function botThink(b, dt) {
   }
   if (tgt) {
     BOTDBG.targets++; b.seenT = 0; b.plantT = 0; b.defuseT = 0;
-    const pushing = !sniper && b.team === 'atk' && BOMB.state !== 'planted' && Math.hypot(tgt.x - b.x, tgt.z - b.z) > tactics.close;
+    const pushing = !sniper && !tdm && b.team === 'atk' && BOMB.state !== 'planted' && Math.hypot(tgt.x - b.x, tgt.z - b.z) > tactics.close;
     const advancing = pushing && b.pushT > 0;
     if (advancing) botAttack(b, dt);
     botEngage(b, tgt, dt, advancing);
     return;
   }
   b.seenT += dt;
-  const objective = !sniper && (b.bombCarrier || BOMB.state === 'planted' || BOMB.state === 'dropped');
-  if (!objective && !(b.team === 'atk' && b.pushT > 0) && investigateBot(b, dt)) return;
-  if (b.departT > 0 && b.team === 'atk') { b.departT -= dt; botStop(b, dt); return; }
+  const objective = !sniper && !tdm && (b.bombCarrier || BOMB.state === 'planted' || BOMB.state === 'dropped');
+  if (!sniper && !objective && !(b.team === 'atk' && b.pushT > 0) && investigateBot(b, dt)) return;
+  if (!tdm && b.departT > 0 && b.team === 'atk') { b.departT -= dt; botStop(b, dt); return; }
+  if (sniper && botSniperInvestigateNoise(b, dt)) return;
   if (sniper) botSniperSearch(b, dt);
+  else if (tdm) botTdmPatrol(b, dt);
   else if (b.team === 'atk') { BOTDBG.attack++; botAttack(b, dt); }
   else { BOTDBG.defend++; botDefend(b, dt); }
   // 听声观察不暂停推进；否则持续枪声会让全队停在出生路线上。

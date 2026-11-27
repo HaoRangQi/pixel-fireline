@@ -1,0 +1,24 @@
+{
+  "build_matches_source": true,
+  "utf8_bytes": 2554845,
+  "runtime_files": 1,
+  "languages": [
+    "zh-CN",
+    "en"
+  ],
+  "scope_zoom": [
+    2,
+    12,
+    0.5
+  ],
+  "test_suite": {
+    "tests": 350,
+    "pass": 350,
+    "fail": 0
+  },
+  "post_layout_checks": {
+    "tests": 51,
+    "pass": 51,
+    "fail": 0
+  }
+}

@@ -34,8 +34,12 @@ function updateViewmodelMotion(dt) {
   }
   // 摄像机 FOV
   let fov = lerp(GAME.fov, GAME.fovAds, WEAPON.adsK);
-  if (PLAYER.scoped && WEAPON.adsK > 0.5) fov = lerp(GAME.fovAds, w.scope || GAME.scopeFov, clamp((WEAPON.adsK - 0.5) / 0.5, 0, 1));
+  if (PLAYER.scoped && WEAPON.adsK > 0.5) fov = lerp(GAME.fovAds, SNIPER_WEAPONS.includes(w.id) ? scopeFieldOfView(SETTINGS.scopeZoom) : w.scope, clamp((WEAPON.adsK - 0.5) / 0.5, 0, 1));
   if (Math.abs(fov - WEAPON.lastFov) > 0.02) { R.cam.fov = fov; R.cam.updateProjectionMatrix(); WEAPON.lastFov = fov; }
+}
+
+function scopeFieldOfView(zoom = SETTINGS.scopeZoom) {
+  return 2 * Math.atan(Math.tan(GAME.fov * PI / 360) / clamp(Number(zoom) || SETTINGS_DEFAULT.scopeZoom, 2, 12)) * 180 / PI;
 }
 
 function resetViewmodelParts(id) {

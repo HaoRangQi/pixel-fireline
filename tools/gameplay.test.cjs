@@ -21,7 +21,7 @@ function game() {
     fxBlood: noop, fxTracer: noop, fxMuzzle: noop, fxImpact: noop, fxExplosion: noop,
   });
   threeScript.runInContext(c);
-  for (const f of ['00-util.js', '05-data.js', '06-arsenal.js', '07-modern-arsenal.js', '10-gfx.js', '26-map-data.js', '30-world.js', '50-soldier.js', '49-modern-models.js', '49-viewmodels.js', '51-weapon.js', '52-viewmodel-motion.js', '59-bot-tactics.js', '60-bots.js', '61-match.js', '62-debug.js']) {
+  for (const f of ['00-util.js', '01-i18n.js', '02-i18n-core.js', '02-i18n-match.js', '02-i18n-ui.js', '05-data.js', '06-arsenal.js', '07-modern-arsenal.js', '10-gfx.js', '26-map-data.js', '30-world.js', '50-soldier.js', '49-modern-models.js', '49-viewmodels.js', '51-weapon.js', '52-viewmodel-motion.js', '59-bot-tactics.js', '60-bots.js', '61-match.js', '63-mode-objectives.js', '62-debug.js']) {
     const p = path.join(ROOT, 'src', f);
     if (fs.existsSync(p)) vm.runInContext(fs.readFileSync(p, 'utf8'), c, { filename: f });
   }
@@ -33,20 +33,20 @@ function game() {
 test('保卫者开局提示守住包点，不要求安放炸弹', () => {
   const run = game();
   run("MATCH.started=true;MATCH.phase='buy';MATCH.phaseT=0.01;MATCH.rules=normalizeSettings(SETTINGS);updateMatch(0.02);");
-  assert.match(run('MATCH.banner.sub'), /守住.*A.*B/);
-  assert.doesNotMatch(run('MATCH.banner.sub'), /安放炸弹/);
+  assert.match(run('text(MATCH.banner.sub)'), /守住.*A.*B/);
+  assert.doesNotMatch(run('text(MATCH.banner.sub)'), /安放炸弹/);
 });
 
-test('新设置默认6v6、全员重生、调试关闭，并校验旧设置', () => {
+test('新设置默认6v6、爆破不重生、调试关闭，旧重生偏好保留', () => {
   const run = game();
   assert.equal(run('SETTINGS_DEFAULT.defSize'), 6);
   assert.equal(run('SETTINGS_DEFAULT.atkSize'), 6);
-  assert.equal(run('SETTINGS_DEFAULT.respawnMode'), 'all');
+  assert.equal(run('SETTINGS_DEFAULT.respawnMode'), 'off');
   assert.equal(run('SETTINGS_DEFAULT.debugMode'), false);
   assert.equal(run('normalizeSettings({sens:1.2}).defSize'), 6);
   assert.equal(run('normalizeSettings({defSize:99,atkSize:0}).defSize'), 12);
   assert.equal(run('normalizeSettings({defSize:99,atkSize:0}).atkSize'), 1);
-  assert.equal(run('normalizeSettings({respawnMode:"bad", difficulty:"bad"}).respawnMode'), 'all');
+  assert.equal(run('normalizeSettings({respawnMode:"bad", difficulty:"bad"}).respawnMode'), 'off');
   assert.equal(run('normalizeSettings(null).defSize'), 6);
 });
 
@@ -76,7 +76,7 @@ test('重生资格覆盖全员、仅玩家、关闭三档', () => {
 
 test('全员死亡不提前结算，3秒后复活保留统计且不重置C4', () => {
   const run = game();
-  run("startMatch(); MATCH.phase='live'; giveWeapon('m4'); PLAYER.mag.m4=11; PLAYER.kills=2; PLAYER.deaths=3; PLAYER.alive=false; PLAYER.hp=0; PLAYER.respawnT=3; for(const b of BOTS){b.alive=false;b.hp=0;b.respawnT=3;} BOMB.state='dropped'; BOMB.x=7; checkRoundEnd();");
+  run("SETTINGS.respawnMode='all';startMatch(); MATCH.phase='live'; giveWeapon('m4'); PLAYER.mag.m4=11; PLAYER.kills=2; PLAYER.deaths=3; PLAYER.alive=false; PLAYER.hp=0; PLAYER.respawnT=3; for(const b of BOTS){b.alive=false;b.hp=0;b.respawnT=3;} BOMB.state='dropped'; BOMB.x=7; checkRoundEnd();");
   assert.equal(run('MATCH.phase'), 'live');
   run('updateRespawns(2.9);'); assert.equal(run('PLAYER.alive'), false);
   run('updateRespawns(0.2);');
@@ -107,7 +107,7 @@ test('结束阶段不复活，暂停不能推进重生', () => {
 });
 
 test('阵亡只记录一次，携包者掉包，重生不重新分配炸弹', () => {
-  const run = game(); run("startMatch(); MATCH.phase='live'; var c=BOMB.carrier; damageBot(c,999,PLAYER,false,'m4',c.x,1,c.z); damageBot(c,999,PLAYER,false,'m4',c.x,1,c.z);");
+  const run = game(); run("SETTINGS.respawnMode='all';startMatch(); MATCH.phase='live'; var c=BOMB.carrier; damageBot(c,999,PLAYER,false,'m4',c.x,1,c.z); damageBot(c,999,PLAYER,false,'m4',c.x,1,c.z);");
   assert.equal(run('c.deaths'), 1);
   assert.equal(run('PLAYER.kills'), 1);
   assert.equal(run('BOMB.state'), 'dropped');
@@ -180,7 +180,7 @@ test('冻结人机及计时可逆，C4结束不受冻结计时破坏', () => {
 
 test('玩家死亡只排队一次，同回合保留装备备弹，关闭模式丢失装备', () => {
   const run = game();
-  run("startMatch();MATCH.phase='live';giveWeapon('ak');PLAYER.mag.ak=7;PLAYER.res.ak=18;PLAYER.nades=1;PLAYER.slots[4]='frag';hurtPlayer(999,null,false);hurtPlayer(999,null,false);");
+  run("SETTINGS.respawnMode='all';startMatch();MATCH.phase='live';giveWeapon('ak');PLAYER.mag.ak=7;PLAYER.res.ak=18;PLAYER.nades=1;PLAYER.slots[4]='frag';hurtPlayer(999,null,false);hurtPlayer(999,null,false);");
   assert.equal(run('PLAYER.deaths'), 1);
   assert.equal(run('PLAYER.respawnT'), 3);
   run('updateRespawns(3.1);');
@@ -245,7 +245,7 @@ test('调试动作阶段校验、复活、重开与C4流程使用真实状态', 
 });
 
 test('调试冻结计时仍可重生，关闭模式清空全部开关', () => {
-  const run = game();run("startMatch();MATCH.phase='live';setDebugMode(true);debugAction('freezeTimer',true);hurtPlayer(999,null,false);updateMatch(3.1);");
+  const run = game();run("SETTINGS.respawnMode='all';startMatch();MATCH.phase='live';setDebugMode(true);debugAction('freezeTimer',true);hurtPlayer(999,null,false);updateMatch(3.1);");
   assert.equal(run('PLAYER.alive'), true);
   assert.equal(run('MATCH.timer'), 100);
   run("debugAction('god',true);debugAction('infiniteAmmo',true);debugAction('freezeBots',true);setDebugMode(false);");
@@ -344,7 +344,7 @@ test('非携包进攻者到达阶段点后继续推进，不永久停在预设�
 });
 
 test('重生清空目击和声源记忆，不沿用死前目标调查', () => {
-  const run=game();run("startMatch();MATCH.phase='live';var b=BOTS[0];b.alive=false;b.respawnT=.01;b.lastSeen={x:1,z:2};b.memoryT=5;b.heard={x:4,z:5};b.heardT=2;updateRespawns(.02);");
+  const run=game();run("SETTINGS.respawnMode='all';startMatch();MATCH.phase='live';var b=BOTS[0];b.alive=false;b.respawnT=.01;b.lastSeen={x:1,z:2};b.memoryT=5;b.heard={x:4,z:5};b.heardT=2;updateRespawns(.02);");
   assert.equal(run('b.lastSeen'),null);assert.equal(run('b.memoryT'),0);
   assert.equal(run('b.heard'),null);assert.equal(run('b.heardT'),0);
 });
@@ -395,37 +395,38 @@ test('new aim and match settings normalize legacy values and bound user inputs',
 
 test('sniper starts live with a rifle, no C4 and fixed respawn rules without changing saved bomb preferences',()=>{
  const run=game();run("SETTINGS.mode='sniper';SETTINGS.respawnMode='off';SETTINGS.botTactics='assault';startMatch();");
- assert.equal(run('MATCH.phase'),'live');assert.equal(run('MATCH.timer'),300);assert.equal(run('PLAYER.cur'),'scout');
+ assert.equal(run('MATCH.phase'),'live');assert.equal(run('MATCH.timer'),480);assert.equal(run('PLAYER.cur'),'scout');
  assert.equal(run('BOMB.state'),'none');assert.equal(run('BOTS.some(b=>b.bombCarrier)'),false);
- assert.equal(run('MATCH.rules.respawnMode'),'all');assert.equal(run('SETTINGS.respawnMode'),'off');
+ assert.equal(run('MATCH.rules.respawnMode'),'off');assert.equal(run('SETTINGS.respawnMode'),'off');
  assert.equal(run('MATCH.rules.botTactics'),'assault');run("SETTINGS.botTactics='flank';");assert.equal(run('MATCH.rules.botTactics'),'assault');
 });
 
-test('sniper kills score once for either team, respawn restores sniper ammo, and C4 debug is unavailable',()=>{
- const run=game();run("SETTINGS.mode='sniper';startMatch();var target=BOTS.find(b=>b.team==='atk');damageBot(target,999,PLAYER,false,'scout',target.x,1,target.z);damageBot(target,999,PLAYER,false,'scout',target.x,1,target.z);");
+test('TDM kills score once, respawn replenishes ammo and C4 stays unavailable',()=>{
+ const run=game();run("SETTINGS.mode='tdm';startMatch();var target=BOTS.find(b=>b.team==='atk');damageBot(target,999,PLAYER,false,'m4',target.x,1,target.z);damageBot(target,999,PLAYER,false,'m4',target.x,1,target.z);");
  assert.equal(run('MATCH.defScore'),1);assert.equal(run('PLAYER.kills'),1);
- run("PLAYER.mag.scout=0;PLAYER.res.scout=0;hurtPlayer(999,target,false);");assert.equal(run('MATCH.atkScore'),1);assert.equal(run('PLAYER.respawnT'),3);
- run('updateRespawns(3.1);');assert.equal(run('PLAYER.alive'),true);assert.equal(run('PLAYER.mag.scout'),10);assert.equal(run('BOMB.state'),'none');
+ run("PLAYER.mag.m4=0;PLAYER.res.m4=0;hurtPlayer(999,target,false);");assert.equal(run('MATCH.atkScore'),1);assert.equal(run('PLAYER.respawnT'),3);
+ run('updateRespawns(3.1);');assert.equal(run('PLAYER.alive'),true);assert.equal(run('PLAYER.mag.m4'),30);assert.equal(run('BOMB.state'),'none');
  run('setDebugMode(true);');assert.equal(run("debugAction('plant','A').ok"),false);
 });
 
-test('sniper target score and time expiry finish directly, including a drawn game',()=>{
- const run=game();run("SETTINGS.mode='sniper';startMatch();MATCH.defScore=29;var target=BOTS.find(b=>b.team==='atk');damageBot(target,999,PLAYER,false,'scout',target.x,1,target.z);");
+test('TDM target score and time expiry finish directly, including a drawn game',()=>{
+ const run=game();run("SETTINGS.mode='tdm';startMatch();MATCH.defScore=29;var target=BOTS.find(b=>b.team==='atk');damageBot(target,999,PLAYER,false,'m4',target.x,1,target.z);");
  assert.equal(run('MATCH.phase'),'matchover');assert.equal(run('MATCH.defScore'),30);assert.equal(run('MATCH.winner'),'def');
  run("startMatch();MATCH.defScore=2;MATCH.atkScore=3;MATCH.timer=.01;updateMatch(.02);");assert.equal(run('MATCH.phase'),'matchover');assert.equal(run('MATCH.winner'),'atk');
- run("startMatch();MATCH.defScore=MATCH.atkScore=4;MATCH.timer=.01;updateMatch(.02);");assert.equal(run('MATCH.winner'),null);assert.match(run('MATCH.reason'),/平局/);
+ run("startMatch();MATCH.defScore=MATCH.atkScore=4;MATCH.timer=.01;updateMatch(.02);");assert.equal(run('MATCH.winner'),null);assert.match(run('text(MATCH.reason)'),/平局/);
 });
 
-test('sniper procurement is free in live play and rejects automatic weapons; bomb economy remains unchanged',()=>{
+test('sniper mission rejects combat procurement; TDM equipment is free and bomb economy is unchanged',()=>{
  const run=game();run("SETTINGS.mode='sniper';startMatch();PLAYER.cash=0;");
- assert.equal(run("buyItem('mrad').ok"),true);assert.equal(run('PLAYER.cash'),0);assert.equal(run('PLAYER.cur'),'mrad');
+ assert.equal(run("buyItem('mrad').ok"),false);assert.equal(run('PLAYER.cur'),'scout');
  assert.equal(run("buyItem('m4').ok"),false);assert.equal(run("buyItem('frag').ok"),false);
+ run("SETTINGS.mode='tdm';startMatch();PLAYER.cash=0;");assert.equal(run("buyItem('mrad').ok"),true);assert.equal(run('PLAYER.cash'),0);
  run("PLAYER.alive=false;");assert.equal(run("buyItem('awm').ok"),false);
  run("SETTINGS.mode='bomb';startMatch();PLAYER.cash=0;");assert.equal(run('MATCH.phase'),'buy');assert.equal(run('BOMB.state'),'carried');assert.equal(run("buyItem('mrad').ok"),false);
 });
 
 test('death recap captures applied health and armor damage with stable attacker identity',()=>{
- const run=game();run("startMatch();MATCH.phase='live';PLAYER.armor=20;var source={name:'测试敌人',team:'atk',weaponId:'g28',x:PLAYER.x+12,z:PLAYER.z+5};hurtPlayer(30,source,false);hurtPlayer(100,source,true);");
+ const run=game();run("SETTINGS.respawnMode='all';startMatch();MATCH.phase='live';PLAYER.armor=20;var source={name:'测试敌人',team:'atk',weaponId:'g28',x:PLAYER.x+12,z:PLAYER.z+5};hurtPlayer(30,source,false);hurtPlayer(100,source,true);");
  assert.equal(run('PLAYER.alive'),false);
  assert.ok(run('MATCH.deathRecap'));
  assert.equal(run('MATCH.deathRecap.attacker'),'测试敌人');assert.equal(run('MATCH.deathRecap.weaponId'),'g28');

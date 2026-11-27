@@ -33,6 +33,9 @@ class Element {
     this._html = s; this.children = []; this.htmlWrites=(this.htmlWrites||0)+1;
     const price = s.match(/<div class="pr">([\s\S]*?)<\/div>/);
     if (price) { const e = new Element('div', { class: 'pr' }); e.innerHTML = price[1]; this.appendChild(e); }
+    for (const [cls, value] of [['nm', s.match(/<span class="nm">([\s\S]*?)<\/span>/)?.[1]], ['ds', s.match(/<span class="ds">([\s\S]*?)<\/span>/)?.[1]]]) {
+      if (value !== undefined) { const e = new Element('span', { class: cls }); e.textContent = value; this.appendChild(e); }
+    }
     if (s.includes('class="pip"')) this.appendChild(new Element('span', { class: 'pip' }));
   }
   matches(selector) {
@@ -66,6 +69,7 @@ function fixture(saved) {
     if (tag === 'body') document.body = e;
     if (!['meta', 'input', 'br', 'hr', 'img', 'link'].includes(tag)) stack.push(e);
   }
+  document.documentElement = { lang: 'zh-CN' };
   document.getElementById = id => ids.get(id) || null;
   document.createElement = tag => { const e = new Element(tag); e.ownerDocument = document; return e; };
   document.activeElement = document.body; document.pointerLockElement = null;
@@ -78,7 +82,7 @@ function fixture(saved) {
     localStorage: { getItem: k => store.get(k) || null, setItem: (k, v) => store.set(k, v) },
     requestAnimationFrame() {}, setTimeout() {}, THREE: { Color: class {}, Vector3: class {} } });
   const run = code => vm.runInContext(code, c);
-  for (const f of ['00-util.js', '05-data.js', '06-arsenal.js', '07-modern-arsenal.js', '26-map-data.js', '27-map-previews.js', '28-expansion-maps.js', '28-outdoor-maps.js', '48-equipment-previews.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, 'src', f), 'utf8'), c, { filename: f });
+  for (const f of ['00-util.js', '05-data.js', '06-arsenal.js', '07-modern-arsenal.js', '26-map-data.js', '27-map-previews.js', '28-expansion-maps.js', '28-outdoor-maps.js', '48-equipment-previews.js', '01-i18n.js', '02-i18n-core.js', '02-i18n-match.js', '02-i18n-ui.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, 'src', f), 'utf8'), c, { filename: f });
   run(`
     const DEBUG = { god:false, infiniteAmmo:false, freezeBots:false, freezeTimer:false };
     const PLAYER = { team:'def', alive:true, hp:100, armor:0, cash:1200, kills:0, deaths:0, respawnT:0, deathT:0,
@@ -138,12 +142,36 @@ test('main/pause settings, debug groups and scrollable scoreboard exist in the a
 test('settings normalize on load/save, including corrupt/legacy storage', () => {
   const f = fixture('{"defSize":99,"atkSize":0,"respawnMode":"bad","debugMode":"yes","sens":99}');
   assert.equal(f.run('SETTINGS.defSize'), 12); assert.equal(f.run('SETTINGS.atkSize'), 1);
-  assert.equal(f.run('SETTINGS.respawnMode'), 'all'); assert.equal(f.run('SETTINGS.debugMode'), false);
+  assert.equal(f.run('SETTINGS.respawnMode'), 'off'); assert.equal(f.run('SETTINGS.debugMode'), false);
   f.run('SETTINGS.defSize=-8;SETTINGS.atkSize=500;SETTINGS.respawnMode="bad";saveSettings();');
   const saved = JSON.parse(f.store.get('fireline.settings.v1'));
-  assert.equal(saved.defSize, 1); assert.equal(saved.atkSize, 12); assert.equal(saved.respawnMode, 'all');
+  assert.equal(saved.defSize, 1); assert.equal(saved.atkSize, 12); assert.equal(saved.respawnMode, 'off');
   assert.equal(fixture('not json').run('SETTINGS.defSize'), 6);
   assert.equal(fixture('{"sens":1.2}').run('SETTINGS.atkSize'), 6);
+});
+
+test('language and scope zoom settings persist and locale refresh translates dynamic UI without changing match rules', () => {
+  const f = fixture('{"language":"en","scopeZoom":9.5}');
+  assert.equal(f.run('SETTINGS.language'), 'en');
+  assert.equal(f.run('SETTINGS.scopeZoom'), 9.5);
+  assert.equal(f.get('languageSelect').value, 'en');
+  assert.equal(Number(f.get('scopeZoom').value), 9.5);
+  assert.equal(f.get('scopeZoomVal').textContent, '9.5×');
+  assert.equal(f.get('mode').querySelectorAll('option').length, 3);
+  f.run("MATCH.rules.mode='bomb';SETTINGS.mode='tdm';setLocale('en');");
+  assert.equal(f.get('mode').querySelectorAll('option').map(o => o.textContent).join('|'), 'Team Deathmatch|Classic Demolition|Stealth Sniper');
+  assert.equal(f.get('modeHint').textContent, 'Team kills · 3 sec respawn · free loadout');
+  assert.equal(f.get('pauseResume').textContent, 'Resume');
+  assert.equal(f.run('MATCH.rules.mode'), 'bomb', 'changing locale does not alter active match snapshot');
+  f.get('scopeZoom').value = '12'; f.get('scopeZoom').dispatch('input');
+  assert.equal(f.run('SETTINGS.scopeZoom'), 12);
+  assert.equal(f.get('scopeZoomVal').textContent, '12×');
+  assert.equal(JSON.parse(f.store.get('fireline.settings.v1')).scopeZoom, 12);
+  f.get('languageSelect').value = 'zh-CN'; f.get('languageSelect').dispatch('change');
+  assert.equal(f.run('I18N.locale'), 'zh-CN');
+  assert.equal(f.get('pauseResume').textContent, '继续行动');
+  assert.equal(JSON.parse(f.store.get('fireline.settings.v1')).language, 'zh-CN');
+  assert.equal(f.document.documentElement.lang, 'zh-CN');
 });
 
 test('both settings panels sync while the current match rules remain unchanged', () => {
@@ -151,7 +179,7 @@ test('both settings panels sync while the current match rules remain unchanged',
   f.get('defSize2').value = '20'; f.get('defSize2').dispatch('change');
   assert.equal(f.run('SETTINGS.defSize'), 12); assert.equal(Number(f.get('defSize').value), 12);
   f.get('respawnMode2').value = 'off'; f.get('respawnMode2').dispatch('change');
-  assert.equal(f.get('respawnMode').value, 'off'); assert.equal(f.run('MATCH.rules.respawnMode'), 'all');
+  assert.equal(f.get('respawnMode').value, 'off'); assert.equal(f.run('MATCH.rules.respawnMode'), 'off');
   f.get('teamPresets').querySelectorAll('button')[2].dispatch('click');
   assert.equal(f.run('SETTINGS.defSize'), 8); assert.equal(f.run('SETTINGS.atkSize'), 8);
   assert.match(f.get('menuTeams').textContent, /8\s*v\s*8/);
@@ -246,7 +274,7 @@ test('crosshair geometry stays static by default; optional movement feedback nev
 test('mode and tactics selectors persist for the next match while summaries use the active rules', () => {
   const f = fixture(); f.run('UI.menuOpen=false;');
   for (const suffix of ['', '2']) {
-    assert.deepEqual(f.get('mode' + suffix).querySelectorAll('option').map(e => e.value), ['bomb','sniper']);
+    assert.deepEqual(f.get('mode' + suffix).querySelectorAll('option').map(e => e.value), ['tdm','bomb','sniper']);
     assert.deepEqual(f.get('botTactics' + suffix).querySelectorAll('option').map(e => e.value), ['balanced','assault','flank']);
   }
   f.get('mode2').value = 'sniper'; f.get('mode2').dispatch('change');
@@ -256,65 +284,48 @@ test('mode and tactics selectors persist for the next match while summaries use 
   assert.equal(saved.mode, 'sniper'); assert.equal(saved.botTactics, 'flank');
   assert.equal(f.run('MATCH.rules.mode'), 'bomb'); assert.equal(f.run('MATCH.rules.botTactics'), 'balanced');
   assert.match(f.get('pauseSummary').textContent, /爆破.*均衡协同/);
-  assert.match(f.get('pendingRules').textContent, /本场.*爆破.*下场.*狙击精英.*分路包抄/);
-  assert.match(f.get('modeHint').textContent, /30.*5.*3/);
+  assert.match(f.get('pendingRules').textContent, /本场.*爆破.*下场.*隐蔽狙击.*分路包抄/);
+  assert.match(f.get('modeHint').textContent, /指挥官.*撤离/);
   assert.equal(f.get('respawnMode').disabled, true, 'sniper respawn timing is part of the mode');
   assert.equal(f.get('respawnMode2').disabled, true);
 });
 
-test('sniper HUD shows kill target and removes bomb prompts using the current match snapshot', () => {
+test('sniper HUD presents the mission and extraction instead of kill race rules', () => {
   const f = fixture();
-  f.run('UI.menuOpen=false;MATCH.rules.mode="sniper";MATCH.rules.respawnMode="all";MATCH.defScore=14;MATCH.atkScore=11;MATCH.timer=240;SETTINGS.mode="bomb";MATCH.playerDefuse=.5;syncHUD();hudTick(0);updateScoreboard();');
-  assert.equal(f.get('scoreDef').textContent, '14'); assert.equal(f.get('scoreAtk').textContent, '11');
-  assert.match(f.get('roundTag').textContent, /先.*30.*击杀/);
-  assert.match(f.get('phaseLbl').textContent, /狙击/);
-  assert.equal(f.get('defuseBox').classList.contains('on'), false);
-  assert.match(f.get('scoreRules').textContent, /30.*击杀/);
-  assert.doesNotMatch(f.get('scoreRules').textContent, /6.*回合/);
+  f.run('UI.menuOpen=false;MATCH.rules.mode="sniper";MATCH.rules.respawnMode="off";MATCH.mission={stage:"target",targetId:"bot1",targetName:"黑鲨",intel:{x:0,z:-23},extract:{x:0,z:25,r:2.5},extractT:0};SETTINGS.mode="bomb";syncHUD();hudTick(0);updateScoreboard();');
+  assert.match(f.get('missionTitle').textContent, /指挥官.*黑鲨/);
+  assert.doesNotMatch(f.get('roundTag').textContent + f.get('rulesTag').textContent, /30|重生|换装/);
+  assert.doesNotMatch(f.get('scoreRules').textContent, /30.*击杀|6.*回合/);
   assert.equal(f.get('nadePips').classList.contains('hidden'), true);
+  f.run('MATCH.mission.stage="extract";MATCH.mission.extractT=1;PLAYER.x=0;PLAYER.z=25;syncHUD();hudTick(0);');
+  assert.match(f.get('missionTitle').textContent, /撤离/);
+  assert.match(f.get('defuseTxt').textContent, /E|撤离/);
+  assert.equal(f.get('defuseBox').classList.contains('on'), true);
 });
 
-test('sniper procurement keeps the original page keys while only exposing allowed rifles', () => {
+test('TDM offers free live equipment with page shortcuts; sniper mission refuses the shop', () => {
   const f = fixture();
-  f.run('UI.menuOpen=false;MATCH.phase="live";MATCH.rules.mode="sniper";openShop();');
-  assert.deepEqual(f.get('shopList').children.filter(e => !e.classList.contains('hidden')).map(e => e.dataset.id), ['awm','scout']);
-  key(f, 'Digit1'); assert.deepEqual(f.calls.buy, [], 'hidden rifles are not selected by their old keys');
-  key(f, 'Digit2'); key(f, 'Digit9'); assert.deepEqual(f.calls.buy, ['awm','scout']);
-  f.run('selectShopPage("modern");');
-  assert.deepEqual(f.get('shopList').children.filter(e => !e.classList.contains('hidden')).map(e => e.dataset.id), ['g28','mrad']);
-  assert.match(f.get('shopMessage').textContent, /狙击/);
-  f.run('MATCH.rules.mode="bomb";MATCH.phase="buy";closeShop(true);openShop();'); key(f, 'Digit1');
-  assert.equal(f.calls.buy.at(-1), 'm4', 'bomb mode retains the complete catalog');
-});
-
-test('living snipers can change free rifles during combat, with the match paused in procurement', () => {
-  const f = fixture();
-  f.run('UI.menuOpen=false;MATCH.rules.mode="sniper";MATCH.phase="live";PLAYER.cash=0;openShop();');
+  f.run('UI.menuOpen=false;MATCH.phase="live";MATCH.rules.mode="tdm";PLAYER.cash=0;openShop();');
   assert.equal(f.run('UI.shopOpen'), true);
-  assert.match(f.get('shopMode').textContent, /狙击.*免费.*暂停/);
+  assert.match(f.get('shopMode').textContent, /免费.*暂停/);
   assert.equal(f.get('shopCash').textContent, '∞');
-  assert.equal(f.document.activeElement.dataset.id, 'awm', 'first visible rifle receives keyboard focus');
-  assert.match(f.get('shopMessage').textContent, /2 \/ 9/);
-  assert.doesNotMatch(f.get('shopReplaceHint').textContent, /准备阶段/);
-  for (const row of f.get('shopList').children.filter(e => !e.classList.contains('hidden'))) {
-    assert.equal(row.classList.contains('poor'), false);
-    assert.match(row.querySelector('.pr').innerHTML, /免费/);
-  }
-  f.run('closeShop(true);PLAYER.alive=false;openShop();');
-  assert.equal(f.run('UI.shopOpen'), false, 'dead players wait for respawn before changing rifles');
+  key(f, 'Digit1'); assert.equal(f.calls.buy.at(-1), 'm4');
+  f.run('selectShopPage("modern");'); key(f, 'Digit6'); assert.equal(f.calls.buy.at(-1), 'mrad');
+  f.run('closeShop(true);MATCH.rules.mode="sniper";openShop();');
+  assert.equal(f.run('UI.shopOpen'), false);
+  assert.match(f.run('text(UI.notice)'), /任务.*换装/);
+  f.run('MATCH.rules.mode="tdm";PLAYER.alive=false;openShop();');
+  assert.equal(f.run('UI.shopOpen'), false);
 });
 
-test('sniper help uses the current rules and presents its live weapon-change controls', () => {
+test('sniper help describes objective, no respawn and E extraction', () => {
   const f = fixture();
   f.run('UI.menuOpen=false;MATCH.rules.mode="sniper";SETTINGS.mode="bomb";showHelp(true);');
-  assert.match(f.get('helpRulesTitle').textContent, /狙击/);
-  assert.match(f.get('helpRulesBody').textContent, /30.*击杀/);
-  assert.match(f.get('helpRulesTiming').textContent, /5.*分钟.*3.*秒/);
-  assert.match(f.get('helpBuy').textContent, /存活.*免费换装/);
-  assert.equal(f.get('helpDefuse').classList.contains('hidden'), true);
-  f.run('showHelp(false);UI.menuOpen=true;SETTINGS.mode="bomb";showHelp(true);');
-  assert.match(f.get('helpRulesTitle').textContent, /A\/B/);
+  assert.match(f.get('helpRulesBody').textContent, /指挥官.*撤离/);
+  assert.match(f.get('helpRulesTiming').textContent, /8.*分钟.*不重生/);
+  assert.match(f.get('helpBuy').textContent, /不可.*换装/);
   assert.equal(f.get('helpDefuse').classList.contains('hidden'), false);
+  assert.match(f.get('helpUse').textContent, /撤离/);
 });
 
 test('scope reticle hides with gameplay overlays and on death', () => {
@@ -399,7 +410,7 @@ test('every debug action routes through the core contract and failure messages a
 test('HUD uses actual roster/current rules, respawn seconds and gated infinite reserve; scoreboard includes 24 players', () => {
   const f = fixture();
   f.run(`UI.menuOpen=false;for(let i=0;i<23;i++) BOTS.push({name:'bot'+i,team:i<11?'def':'atk',alive:true,kills:0,deaths:0});
-    MATCH.rules.defSize=12;MATCH.rules.atkSize=12;SETTINGS.respawnMode='off';PLAYER.alive=false;PLAYER.hp=0;PLAYER.respawnT=3;
+    MATCH.rules.defSize=12;MATCH.rules.atkSize=12;MATCH.rules.respawnMode='all';SETTINGS.respawnMode='off';PLAYER.alive=false;PLAYER.hp=0;PLAYER.respawnT=3;
     syncHUD();hudTick(0);updateScoreboard();`);
   assert.match(f.get('teamDefCount').textContent, /11\s*\/\s*12/); assert.match(f.get('teamAtkCount').textContent, /12\s*\/\s*12/);
   assert.match(f.get('rulesTag').textContent, /全员/); assert.match(f.get('deadSub').textContent, /3\.0.*重生/);
@@ -414,7 +425,7 @@ test('debugOpen alone freezes the simulation loop, and QA snapshots expose setti
   const f = fixture(); panel(f);
   f.run('UI.menuOpen=false;UI.debugOpen=true;UI.paused=false;updateCamera=()=>{};hudTick=()=>{};syncHUD=()=>{};loop(16);');
   assert.equal(f.calls.updates, 0);
-  const s = f.window.FIRELINE.state(); assert.equal(s.settings.defSize, 6); assert.equal(s.rules.respawnMode, 'all');
+  const s = f.window.FIRELINE.state(); assert.equal(s.settings.defSize, 6); assert.equal(s.rules.respawnMode, 'off');
   assert.equal(s.debug.god, false); assert.equal(s.debugOpen, true); assert.equal(s.player.respawnT, 0);
   f.run('SETTINGS.debugMode=true;'); f.window.FIRELINE.ff(0.1); assert.equal(f.calls.updates, 0);
 });

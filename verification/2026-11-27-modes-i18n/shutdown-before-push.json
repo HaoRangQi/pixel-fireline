@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-27",
+  "remaining_project_processes": [],
+  "listening_ports": {
+    "8187": false,
+    "8194": false,
+    "8234": false,
+    "8249": false,
+    "9487": false,
+    "9534": false,
+    "9535": false,
+    "9549": false
+  },
+  "preview_stopped": true,
+  "closed_game_tabs": 1,
+  "runtime_pid_file_removed": true,
+  "policy": "remain stopped"
+}

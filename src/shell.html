@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>火线 · 灰港 — FIRELINE : GREY HARBOR</title>
+<title data-i18n="火线 · 灰港 — FIRELINE : GREY HARBOR">火线 · 灰港 — FIRELINE : GREY HARBOR</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230c0f12'/%3E%3Cpath d='M10 25V7h14v4H14v4h8v4h-8v6z' fill='%23e0a54c'/%3E%3C/svg%3E">
 <style>
   :root{
@@ -69,10 +69,11 @@
 
   /* 开局：真实地图与一次部署。 */
   #menu{position:absolute;inset:0;z-index:var(--z-menu);display:flex;align-items:safe center;justify-content:center;padding:24px;overflow:auto;overscroll-behavior:contain;pointer-events:auto;background:rgba(5,9,12,.91)}
-  .menuGrid{width:min(1160px,100%);margin:auto;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(390px,.88fr);gap:var(--s16) var(--s24);align-items:start}
-  .menuHeader{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:var(--s24)}
+  .menuGrid{width:min(1160px,100%);min-width:0;margin:auto;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(390px,.88fr);gap:var(--s16) var(--s24);align-items:start}
+  .menuHeader{grid-column:1/-1;min-width:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s24)}
   .brand{display:flex;align-items:baseline;gap:var(--s16)}
-  .brand h1{margin:0;font-size:calc(44px * var(--ui-scale));font-weight:700;line-height:1.15;letter-spacing:.02em;white-space:nowrap}
+  .brand h1{margin:0;font-size:calc(44px * var(--ui-scale));font-weight:700;line-height:1.15;letter-spacing:.02em}
+  html:lang(en) .brand .en{display:none}
   .brand h1 span{color:var(--amber)}
   .brand .en{font:var(--small)/1.4 var(--mono);letter-spacing:.06em;color:var(--ink2)}
   .menuActions{display:flex;gap:var(--s8);flex-shrink:0}
@@ -109,7 +110,7 @@
   .launchFoot{border-top:1px solid var(--line2);padding-top:var(--s16)}
   #menuSummary{margin:0 0 var(--s12);font-size:var(--small);color:var(--ink2);line-height:1.45}
   #menuStart{width:100%;font-size:calc(18px * var(--ui-scale));min-height:calc(48px * var(--ui-scale))}
-  .rulePair{display:grid;grid-template-columns:1fr 1fr;gap:var(--s12)}
+  .rulePair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,calc(190px * var(--ui-scale))),1fr));gap:var(--s12)}
   .ruleHint{margin:4px 0 0;color:var(--ink2);font-size:var(--small);line-height:1.4}
 
   /* HUD 的布局边界与全屏效果分开，UI 大小只影响局部组件。 */
@@ -207,6 +208,11 @@
   #dmg{position:absolute;inset:0;z-index:1;background:radial-gradient(circle at 50% 50%,transparent 45%,rgba(170,30,18,.5) 100%);opacity:0;transition:opacity .18s}
   #scope{position:absolute;inset:0;z-index:1;opacity:0;pointer-events:none;background:radial-gradient(circle at 50% 50%,transparent 0 33.5vmin,rgba(0,0,0,.94) 33.9vmin 100%);transition:opacity .1s}
   #scope.on{opacity:1}
+  #missionTarget{position:absolute;transform:translate(-50%,-100%);padding:3px 6px;color:var(--amber);background:var(--hud);font-size:var(--small);z-index:3;pointer-events:none}
+  #scopeZoomReadout{position:absolute;left:50%;top:calc(50% + 24vmin);transform:translateX(-50%);font:18px var(--mono);color:var(--green)}
+  #missionBox{position:absolute;left:50%;top:calc(145px * var(--ui-scale));transform:translateX(-50%);width:max-content;max-width:48vw;padding:var(--s8) var(--s12);background:var(--hud);font-size:var(--small);text-align:center}
+  #missionTitle{display:block;color:var(--amber);font-size:var(--body);font-weight:500}
+  #missionDetail{margin-top:4px;color:var(--ink2)}
   #scope .ring{position:absolute;left:50%;top:50%;width:min(67vmin,900px);height:min(67vmin,900px);transform:translate(-50%,-50%);border-radius:50%;border:1px solid rgba(120,150,140,.5);box-shadow:inset 0 0 90px rgba(0,0,0,.65)}
   #scope .h,#scope .v{position:absolute;left:50%;top:50%;background:var(--col);box-shadow:var(--outline),var(--glow);transform:translate(-50%,-50%)}
   #scope .h{width:min(67vmin,900px);height:var(--thickness)}
@@ -477,141 +483,143 @@
 </style>
 </head>
 <body>
-<canvas id="gl" aria-label="火线游戏画面"></canvas>
+<canvas id="gl" aria-label="火线游戏画面" data-i18n="火线游戏画面" data-i18n-attr="aria-label"></canvas>
 <div id="ui"><div id="safe">
   <div id="hud" class="hidden">
     <div class="hudFrame">
-      <div class="barTop" aria-label="本场战况">
-        <div class="team def"><div class="teamName">保卫者<small>存活 <span class="num" id="teamDefCount">6 / 6</span></small></div><b id="scoreDef">0</b></div>
+      <div class="barTop" aria-label="本场战况" data-i18n="本场战况" data-i18n-attr="aria-label">
+        <div class="team def"><div class="teamName"><span data-i18n="保卫者">保卫者</span><small><span data-i18n="存活">存活</span> <span class="num" id="teamDefCount">6 / 6</span></small></div><b id="scoreDef">0</b></div>
         <div class="mid"><div id="clock">1:40</div><div id="phaseLbl">购买阶段</div></div>
-        <div class="team atk"><b id="scoreAtk">0</b><div class="teamName">潜伏者<small>存活 <span class="num" id="teamAtkCount">6 / 6</span></small></div></div>
+        <div class="team atk"><b id="scoreAtk">0</b><div class="teamName"><span data-i18n="潜伏者">潜伏者</span><small><span data-i18n="存活">存活</span> <span class="num" id="teamAtkCount">6 / 6</span></small></div></div>
       </div>
-      <div class="roundInfo"><div id="roundTag">第 1 回合</div><div id="rulesTag" class="hidden">全员无限重生</div><div id="environmentTag" class="hidden"></div></div>
-      <div class="radar" id="radarWrap"><div class="cap"><span>战术地图</span><span id="radarMap">灰港</span></div><canvas id="radar" width="320" height="320" aria-label="战术地图，显示包点、队友与视线内敌人"></canvas></div>
-      <div id="debugBadge" class="hidden">调试 · F2</div>
-      <div id="feed" aria-label="击杀记录"></div>
+      <div class="roundInfo"><div id="roundTag">第 1 回合</div><div id="rulesTag" class="hidden" data-i18n="全员无限重生">全员无限重生</div><div id="environmentTag" class="hidden"></div></div>
+      <div class="radar" id="radarWrap"><div class="cap"><span data-i18n="战术地图">战术地图</span><span id="radarMap">灰港</span></div><canvas id="radar" width="320" height="320" aria-label="战术地图，显示包点、队友与视线内敌人" data-i18n="战术地图，显示包点、队友与视线内敌人" data-i18n-attr="aria-label"></canvas></div>
+      <div id="missionBox" class="hidden"><strong id="missionTitle"></strong><div id="missionDetail"></div></div>
+      <div id="debugBadge" class="hidden" data-i18n="调试 · F2">调试 · F2</div>
+      <div id="feed" aria-label="击杀记录" data-i18n="击杀记录" data-i18n-attr="aria-label"></div>
       <div id="banner" role="status"><div id="bTitle"></div><div id="bSub"></div></div>
-      <div class="vitals" aria-label="生命与装备">
-        <div class="row"><div class="hp num" id="hpNum">100</div><div class="cap">生命</div></div>
+      <div class="vitals" aria-label="生命与装备" data-i18n="生命与装备" data-i18n-attr="aria-label">
+        <div class="row"><div class="hp num" id="hpNum">100</div><div class="cap" data-i18n="生命">生命</div></div>
         <div class="meters"><div class="meter hp"><i id="hpFill"></i></div></div>
-        <div class="meters"><div class="armorLine"><span>护甲</span><span class="num" id="arNum">0</span></div><div class="meter ar"><i id="arFill" style="transform:scaleX(0)"></i></div></div>
-        <div class="cashLine"><span>现金</span><span class="num" id="cashNum">$1200</span></div>
+        <div class="meters"><div class="armorLine"><span data-i18n="护甲">护甲</span><span class="num" id="arNum">0</span></div><div class="meter ar"><i id="arFill" style="transform:scaleX(0)"></i></div></div>
+        <div class="cashLine"><span data-i18n="现金">现金</span><span class="num" id="cashNum">$1200</span></div>
       </div>
-      <div class="ammoBox" id="ammoBox" aria-label="当前武器与弹药">
+      <div class="ammoBox" id="ammoBox" aria-label="当前武器与弹药" data-i18n="当前武器与弹药" data-i18n-attr="aria-label">
         <div class="weapon" id="wpnName">USP</div>
         <div class="nums"><div class="mag num" id="ammoMag">12</div><div class="slash">/</div><div class="res num" id="ammoRes">48</div></div>
         <div id="reloadTag"></div><div id="reloadProgress" class="hidden" aria-hidden="true"><i></i></div>
         <div class="under"><div class="grenades" id="nadePips">手雷 0</div><div class="safemode" id="fireMode">半自动</div></div>
       </div>
       <div id="hints" role="status"></div>
-      <div id="lockHint" role="status">点击画面继续控制</div>
+      <div id="lockHint" role="status" data-i18n="点击画面继续控制">点击画面继续控制</div>
     </div>
+    <div id="missionTarget" class="hidden"></div>
     <div id="dmg" aria-hidden="true"></div>
-    <div id="scope" aria-hidden="true"><div class="ring"></div><div class="ticks"></div><div class="h"></div><div class="v"></div><div class="center"></div></div>
+    <div id="scope" aria-hidden="true"><div id="scopeZoomReadout"></div><div class="ring"></div><div class="ticks"></div><div class="h"></div><div class="v"></div><div class="center"></div></div>
     <div class="crosshair" id="crosshair" aria-hidden="true"><i class="l"></i><i class="r"></i><i class="u"></i><i class="d"></i><i class="dot"></i></div>
     <div id="hitmark" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
     <div id="defuseBox"><div id="defuseTxt">正在拆除炸弹</div><div id="defuseBar"><i></i></div></div>
-    <div id="dead"><div><div class="t">你已阵亡</div><div id="deadKiller"></div><div id="deadWeapon"></div><div id="deadDamage"></div><div class="s" id="deadSub">等待回合结束</div></div></div>
+    <div id="dead"><div><div class="t" data-i18n="你已阵亡">你已阵亡</div><div id="deadKiller"></div><div id="deadWeapon"></div><div id="deadDamage"></div><div class="s" id="deadSub">等待回合结束</div></div></div>
   </div>
 
   <section id="shop" class="panel hidden" role="dialog" aria-modal="true" aria-labelledby="shopTitle" aria-describedby="shopMode">
-    <header class="dialogHeader"><div><h2 id="shopTitle">战术采购</h2><p class="sub" id="shopMode">采购中 · 已暂停</p></div><div class="shopClock"><span id="shopClockLabel">准备时间</span><br><b id="shopTimer">12 秒</b></div></header>
-    <div id="shopTabs" class="settingsTabs" role="tablist" aria-label="装备分类"><button class="btn on" data-shop-page="classic" role="tab" aria-selected="true">经典装备</button><button class="btn" data-shop-page="modern" role="tab" aria-selected="false">现代装备</button></div>
+    <header class="dialogHeader"><div><h2 id="shopTitle" data-i18n="战术采购">战术采购</h2><p class="sub" id="shopMode" data-i18n="采购中 · 已暂停">采购中 · 已暂停</p></div><div class="shopClock"><span id="shopClockLabel" data-i18n="准备时间">准备时间</span><br><b id="shopTimer">12 秒</b></div></header>
+    <div id="shopTabs" class="settingsTabs" role="tablist" aria-label="装备分类" data-i18n="装备分类" data-i18n-attr="aria-label"><button class="btn on" data-shop-page="classic" role="tab" aria-selected="true" data-i18n="经典装备">经典装备</button><button class="btn" data-shop-page="modern" role="tab" aria-selected="false" data-i18n="现代装备">现代装备</button></div>
     <div class="shopBody">
-      <div class="shopList" id="shopList" aria-label="按 1–9 或点击采购装备"></div>
-      <aside id="shopDetail" aria-label="装备详情"><figure class="shopPreview"><img id="shopDetailImage" width="640" height="384" alt=""></figure><p id="shopDetailType">主武器</p><h3 id="shopDetailName">选择装备</h3><p id="shopDetailDesc">查看装备详情，按数字或点击即可采购。</p><dl id="shopDetailStats"></dl><p id="shopReplaceHint">购买主武器会替换当前主武器。</p></aside>
+      <div class="shopList" id="shopList" aria-label="按 1–9 或点击采购装备" data-i18n="按 1–9 或点击采购装备" data-i18n-attr="aria-label"></div>
+      <aside id="shopDetail" aria-label="装备详情" data-i18n="装备详情" data-i18n-attr="aria-label"><figure class="shopPreview"><img id="shopDetailImage" width="640" height="384" alt=""></figure><p id="shopDetailType" data-i18n="主武器">主武器</p><h3 id="shopDetailName" data-i18n="选择装备">选择装备</h3><p id="shopDetailDesc" data-i18n="查看装备详情，按数字或点击即可采购。">查看装备详情，按数字或点击即可采购。</p><dl id="shopDetailStats"></dl><p id="shopReplaceHint" data-i18n="购买主武器会替换当前主武器。">购买主武器会替换当前主武器。</p></aside>
     </div>
-    <footer class="dialogFooter" id="shopFoot"><div class="shopBalance"><span>可用现金</span><span id="shopCash">$1200</span></div><div id="shopMessage" role="status" aria-live="polite">1–9 快捷采购 · B 返回</div><button class="btn primary" id="shopClose">完成采购</button></footer>
+    <footer class="dialogFooter" id="shopFoot"><div class="shopBalance"><span data-i18n="可用现金">可用现金</span><span id="shopCash">$1200</span></div><div id="shopMessage" role="status" aria-live="polite" data-i18n="1–9 快捷采购 · B 返回">1–9 快捷采购 · B 返回</div><button class="btn primary" id="shopClose" data-i18n="完成采购">完成采购</button></footer>
   </section>
 
   <section id="score" class="panel hidden" tabindex="0" role="dialog" aria-labelledby="scoreTitle" aria-describedby="scoreRules">
-    <header class="dialogHeader scoreHead"><h2 id="scoreTitle">本场战况</h2><div class="scoreActions"><div class="big"><span id="sbDef">0</span> : <span id="sbAtk">0</span></div><button class="btn ghost" id="scoreClose">关闭</button></div></header>
-    <div class="scoreContext"><span id="scoreMap">灰港 · 3 号泊位</span><span id="scoreRules">先赢 6 回合</span></div>
-    <div class="scoreScroll scrollArea"><table class="scoreTable"><thead><tr><th scope="col">干员</th><th scope="col">阵营</th><th scope="col">击杀</th><th scope="col">死亡</th><th scope="col">状态</th></tr></thead><tbody id="scoreBody"></tbody></table></div>
+    <header class="dialogHeader scoreHead"><h2 id="scoreTitle" data-i18n="本场战况">本场战况</h2><div class="scoreActions"><div class="big"><span id="sbDef">0</span> : <span id="sbAtk">0</span></div><button class="btn ghost" id="scoreClose" data-i18n="关闭">关闭</button></div></header>
+    <div class="scoreContext"><span id="scoreMap" data-i18n="灰港 · 3 号泊位">灰港 · 3 号泊位</span><span id="scoreRules" data-i18n="先赢 6 回合">先赢 6 回合</span></div>
+    <div class="scoreScroll scrollArea"><table class="scoreTable"><thead><tr><th scope="col" data-i18n="干员">干员</th><th scope="col" data-i18n="阵营">阵营</th><th scope="col" data-i18n="击杀">击杀</th><th scope="col" data-i18n="死亡">死亡</th><th scope="col" data-i18n="状态">状态</th></tr></thead><tbody id="scoreBody"></tbody></table></div>
   </section>
 
   <section id="pause" class="panel hidden" role="dialog" aria-modal="true" aria-labelledby="pauseTitle">
-    <h2 id="pauseTitle">行动已暂停</h2><p id="pauseSummary">灰港 · 6v6 · 全员重生</p>
-    <div class="btns"><button class="btn primary" id="pauseResume">继续行动</button><button class="btn" id="pauseSettings">设置</button><button class="btn" id="pauseScore">本场战况</button><button class="btn" id="pauseRules">下场比赛设置</button><button class="btn hidden" id="pauseDebug" disabled>调试面板 · F2</button><button class="btn ghost" id="pauseQuit">返回主菜单</button></div>
-    <p class="quitNote">返回主菜单将结束当前比赛。</p>
+    <h2 id="pauseTitle" data-i18n="行动已暂停">行动已暂停</h2><p id="pauseSummary" data-i18n="灰港 · 6v6 · 全员重生">灰港 · 6v6 · 全员重生</p>
+    <div class="btns"><button class="btn primary" id="pauseResume" data-i18n="继续行动">继续行动</button><button class="btn" id="pauseSettings" data-i18n="设置">设置</button><button class="btn" id="pauseScore" data-i18n="本场战况">本场战况</button><button class="btn" id="pauseRules" data-i18n="下场比赛设置">下场比赛设置</button><button class="btn hidden" id="pauseDebug" disabled data-i18n="调试面板 · F2">调试面板 · F2</button><button class="btn ghost" id="pauseQuit" data-i18n="返回主菜单">返回主菜单</button></div>
+    <p class="quitNote" data-i18n="返回主菜单将结束当前比赛。">返回主菜单将结束当前比赛。</p>
   </section>
 
   <section id="over" class="panel hidden" role="dialog" aria-modal="true" aria-labelledby="overTitle">
-    <div class="cap" id="overCap">比赛结束</div><h2 id="overTitle">保卫者胜利</h2><div id="overScore">6 : 3</div><div id="overSub">灰港 · 3 号泊位</div><div id="overStats"></div>
-    <div class="btns"><button class="btn primary" id="overRestart">再来一局</button><button class="btn ghost" id="overMenu">返回主菜单</button></div>
+    <div class="cap" id="overCap" data-i18n="比赛结束">比赛结束</div><h2 id="overTitle">保卫者胜利</h2><div id="overScore">6 : 3</div><div id="overSub">灰港 · 3 号泊位</div><div id="overStats"></div>
+    <div class="btns"><button class="btn primary" id="overRestart" data-i18n="再来一局">再来一局</button><button class="btn ghost" id="overMenu" data-i18n="返回主菜单">返回主菜单</button></div>
   </section>
 
   <main id="menu">
     <div class="menuGrid">
-      <header class="menuHeader"><div class="brand"><h1>火线<span>·</span>灰港</h1><span class="en">FIRELINE</span></div><nav class="menuActions" aria-label="菜单工具"><button class="btn ghost" id="menuHelp">操作说明</button><button class="btn ghost" id="menuSettings">设置</button></nav></header>
-      <section class="mapStage" aria-label="选择作战地图">
-        <figure class="mapPreviewFrame"><img id="mapPreview" alt="当前选中地图的游戏实景"><figcaption><span id="menuMapSubtitle">灰港 · 3 号泊位</span> · <span id="menuTerrain">灰港甲板</span></figcaption></figure>
-        <div class="mapInfo"><div class="mapSelect"><label for="mapId">作战地图</label><select id="mapId"></select></div><p id="menuBrief">暮色压在集装箱码头。守住两侧仓库与中路，阻止潜伏者炸开灰港的货运咽喉。</p></div>
-        <div class="mapChooser"><div class="mapCatalogHead"><span>地图一览</span><span id="mapCount"></span></div><div id="mapChoices" role="group" aria-label="地图实景选择，滚动查看更多地图"></div></div>
+      <header class="menuHeader"><div class="brand"><h1 data-i18n="火线 · 灰港">火线 · 灰港</h1><span class="en">FIRELINE</span></div><nav class="menuActions" aria-label="菜单工具" data-i18n="菜单工具" data-i18n-attr="aria-label"><select id="menuLanguage" class="btn" aria-label="Language / 语言"><option value="zh-CN">简体中文</option><option value="en">English</option></select><button class="btn ghost" id="menuHelp" data-i18n="操作说明">操作说明</button><button class="btn ghost" id="menuSettings" data-i18n="设置">设置</button></nav></header>
+      <section class="mapStage" aria-label="选择作战地图" data-i18n="选择作战地图" data-i18n-attr="aria-label">
+        <figure class="mapPreviewFrame"><img id="mapPreview" alt="当前选中地图的游戏实景" data-i18n="当前选中地图的游戏实景" data-i18n-attr="alt"><figcaption><span id="menuMapSubtitle">灰港 · 3 号泊位</span> · <span id="menuTerrain">灰港甲板</span></figcaption></figure>
+        <div class="mapInfo"><div class="mapSelect"><label for="mapId" data-i18n="作战地图">作战地图</label><select id="mapId"></select></div><p id="menuBrief">暮色压在集装箱码头。守住两侧仓库与中路，阻止潜伏者炸开灰港的货运咽喉。</p></div>
+        <div class="mapChooser"><div class="mapCatalogHead"><span data-i18n="地图一览">地图一览</span><span id="mapCount"></span></div><div id="mapChoices" role="group" aria-label="地图实景选择，滚动查看更多地图" data-i18n="地图实景选择，滚动查看更多地图" data-i18n-attr="aria-label"></div></div>
       </section>
       <section class="launchPanel panel" aria-labelledby="launchTitle">
-        <div class="launchHeading"><h2 id="launchTitle">部署行动</h2></div>
-        <div class="field"><div class="fieldLabel"><span>双方人数</span><b id="menuTeams">6 v 6</b></div><div class="seg" id="teamPresets" role="group" aria-label="双方人数预设"><button data-team-size="4">4 v 4</button><button data-team-size="6">6 v 6</button><button data-team-size="8">8 v 8</button><button data-team-size="12">12 v 12</button></div><details id="customTeams"><summary>自定义人数</summary><div class="teamInputs"><div class="field"><label for="defSize">保卫者（含玩家）</label><input type="number" id="defSize" min="1" max="12" step="1" value="6"></div><div class="field"><label for="atkSize">潜伏者</label><input type="number" id="atkSize" min="1" max="12" step="1" value="6"></div></div></details></div>
-        <div><div class="rulePair"><div class="field"><label for="mode">作战模式</label><select id="mode" aria-describedby="modeHint"></select></div><div class="field"><label for="respawnMode">重生规则</label><select id="respawnMode"><option value="all">全员重生 · 3 秒</option><option value="player">仅玩家 · 3 秒</option><option value="off">关闭 · 等待回合</option></select></div></div><p class="ruleHint" id="modeHint"></p></div>
-        <div class="rulePair"><div class="field"><label for="weather">天气</label><select id="weather"></select></div><div class="field"><label for="timeOfDay">作战时段</label><select id="timeOfDay"></select></div></div>
-        <div><div class="rulePair"><div class="field"><div class="fieldLabel"><span>难度</span><b id="diffName">老兵</b></div><div class="seg" id="diffSeg" role="group" aria-label="人机难度"><button data-diff="rookie">新兵</button><button data-diff="veteran" class="on">老兵</button><button data-diff="elite">精英</button></div></div><div class="field"><label for="botTactics">AI 战术</label><select id="botTactics" aria-describedby="botTacticsHint"></select></div></div><p class="ruleHint" id="botTacticsHint"></p></div>
-        <footer class="launchFoot"><p id="menuSummary">灰港 · 6v6 · 老兵 · 全员重生</p><button class="btn primary" id="menuStart">开始行动</button></footer>
+        <div class="launchHeading"><h2 id="launchTitle" data-i18n="部署行动">部署行动</h2></div>
+        <div class="field"><div class="fieldLabel"><span data-i18n="双方人数">双方人数</span><b id="menuTeams">6 v 6</b></div><div class="seg" id="teamPresets" role="group" aria-label="双方人数预设" data-i18n="双方人数预设" data-i18n-attr="aria-label"><button data-team-size="4">4 v 4</button><button data-team-size="6">6 v 6</button><button data-team-size="8">8 v 8</button><button data-team-size="12">12 v 12</button></div><details id="customTeams"><summary data-i18n="自定义人数">自定义人数</summary><div class="teamInputs"><div class="field"><label for="defSize" data-i18n="保卫者（含玩家）">保卫者（含玩家）</label><input type="number" id="defSize" min="1" max="12" step="1" value="6"></div><div class="field"><label for="atkSize" data-i18n="潜伏者">潜伏者</label><input type="number" id="atkSize" min="1" max="12" step="1" value="6"></div></div></details></div>
+        <div><div class="rulePair"><div class="field"><label for="mode" data-i18n="作战模式">作战模式</label><select id="mode" aria-describedby="modeHint"></select></div><div class="field"><label for="respawnMode" data-i18n="重生规则">重生规则</label><select id="respawnMode"><option value="all" data-i18n="全员重生 · 3 秒">全员重生 · 3 秒</option><option value="player" data-i18n="仅玩家 · 3 秒">仅玩家 · 3 秒</option><option value="off" data-i18n="关闭 · 等待回合">关闭 · 等待回合</option></select></div></div><p class="ruleHint" id="modeHint"></p></div>
+        <div class="rulePair"><div class="field"><label for="weather" data-i18n="天气">天气</label><select id="weather"></select></div><div class="field"><label for="timeOfDay" data-i18n="作战时段">作战时段</label><select id="timeOfDay"></select></div></div>
+        <div><div class="rulePair"><div class="field"><div class="fieldLabel"><span data-i18n="难度">难度</span><b id="diffName">老兵</b></div><div class="seg" id="diffSeg" role="group" aria-label="人机难度" data-i18n="人机难度" data-i18n-attr="aria-label"><button data-diff="rookie" data-i18n="新兵">新兵</button><button data-diff="veteran" class="on" data-i18n="老兵">老兵</button><button data-diff="elite" data-i18n="精英">精英</button></div></div><div class="field"><label for="botTactics" data-i18n="AI 战术">AI 战术</label><select id="botTactics" aria-describedby="botTacticsHint"></select></div></div><p class="ruleHint" id="botTacticsHint"></p></div>
+        <footer class="launchFoot"><p id="menuSummary">灰港 · 6v6 · 老兵 · 全员重生</p><button class="btn primary" id="menuStart" data-i18n="开始行动">开始行动</button></footer>
       </section>
     </div>
   </main>
 
   <div id="settingsOverlay" class="hidden">
     <section id="settingsPanel" class="panel" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
-      <header class="dialogHeader"><div><h2 id="settingsTitle">设置</h2><p class="sub">调整后自动保存</p></div><button class="btn ghost" id="settingsClose">返回</button></header>
-      <div class="settingsTabs" role="tablist" aria-label="设置分组"><button class="btn on" data-settings-tab="device" role="tab" aria-selected="true" aria-controls="settingsDevice">操作与界面</button><button class="btn" data-settings-tab="rules" role="tab" aria-selected="false" aria-controls="settingsRules">下场比赛</button></div>
+      <header class="dialogHeader"><div><h2 id="settingsTitle" data-i18n="设置">设置</h2><p class="sub" data-i18n="调整后自动保存">调整后自动保存</p></div><button class="btn ghost" id="settingsClose" data-i18n="返回">返回</button></header>
+      <div class="settingsTabs" role="tablist" aria-label="设置分组" data-i18n="设置分组" data-i18n-attr="aria-label"><button class="btn on" data-settings-tab="device" role="tab" aria-selected="true" aria-controls="settingsDevice" data-i18n="操作与界面">操作与界面</button><button class="btn" data-settings-tab="rules" role="tab" aria-selected="false" aria-controls="settingsRules" data-i18n="下场比赛">下场比赛</button></div>
       <div class="settingsBody scrollArea">
-        <div id="settingsDevice" data-settings-page="device" role="tabpanel" aria-label="操作与界面">
+        <div id="settingsDevice" data-settings-page="device" role="tabpanel" aria-label="操作与界面" data-i18n="操作与界面" data-i18n-attr="aria-label">
           <section class="crosshairSettings" aria-labelledby="crosshairTitle">
-            <h3 id="crosshairTitle">准星</h3>
+            <h3 id="crosshairTitle" data-i18n="准星">准星</h3>
             <div class="crosshairEditor">
-              <div><div class="crosshairTargets" aria-label="明暗靶面实时预览"><div class="crosshairTarget"><span>亮处</span><div class="crosshair" id="crosshairPreviewLight" aria-hidden="true"><i class="l"></i><i class="r"></i><i class="u"></i><i class="d"></i><i class="dot"></i></div></div><div class="crosshairTarget dark"><span>暗处</span><div class="crosshair" id="crosshairPreviewDark" aria-hidden="true"><i class="l"></i><i class="r"></i><i class="u"></i><i class="d"></i><i class="dot"></i></div></div></div><p class="settingNote">立即预览 · 中心始终固定</p></div>
+              <div><div class="crosshairTargets" aria-label="明暗靶面实时预览" data-i18n="明暗靶面实时预览" data-i18n-attr="aria-label"><div class="crosshairTarget"><span data-i18n="亮处">亮处</span><div class="crosshair" id="crosshairPreviewLight" aria-hidden="true"><i class="l"></i><i class="r"></i><i class="u"></i><i class="d"></i><i class="dot"></i></div></div><div class="crosshairTarget dark"><span data-i18n="暗处">暗处</span><div class="crosshair" id="crosshairPreviewDark" aria-hidden="true"><i class="l"></i><i class="r"></i><i class="u"></i><i class="d"></i><i class="dot"></i></div></div></div><p class="settingNote" data-i18n="立即预览 · 中心始终固定">立即预览 · 中心始终固定</p></div>
               <div class="crosshairControls">
-                <div class="field crosshairColorField"><div class="fieldLabel" id="crosshairColorLabel">颜色</div><div id="crosshairColors" role="group" aria-labelledby="crosshairColorLabel"><button type="button" class="crosshairColor" data-crosshair="#ffffff" style="--swatch:#ffffff" aria-pressed="false">白</button><button type="button" class="crosshairColor" data-crosshair="#5de8ff" style="--swatch:#5de8ff" aria-pressed="false">青</button><button type="button" class="crosshairColor" data-crosshair="#a8ff8a" style="--swatch:#a8ff8a" aria-pressed="true">绿</button><button type="button" class="crosshairColor" data-crosshair="#ffe45c" style="--swatch:#ffe45c" aria-pressed="false">黄</button><button type="button" class="crosshairColor" data-crosshair="#ff6868" style="--swatch:#ff6868" aria-pressed="false">红</button></div></div>
-                <div class="field"><label for="crosshairSize">尺寸 <b id="crosshairSizeVal">100%</b></label><input type="range" id="crosshairSize" min="0.75" max="2.5" step="0.05" value="1"></div>
-                <div class="field"><label for="crosshairThickness">粗细 <b id="crosshairThicknessVal">2 px</b></label><input type="range" id="crosshairThickness" min="1" max="4" step="0.5" value="2"></div>
-                <div class="field"><label for="crosshairGap">中心间隙 <b id="crosshairGapVal">6 px</b></label><input type="range" id="crosshairGap" min="2" max="16" step="1" value="6"></div>
+                <div class="field crosshairColorField"><div class="fieldLabel" id="crosshairColorLabel" data-i18n="颜色">颜色</div><div id="crosshairColors" role="group" aria-labelledby="crosshairColorLabel"><button type="button" class="crosshairColor" data-crosshair="#ffffff" style="--swatch:#ffffff" aria-pressed="false" data-i18n="白">白</button><button type="button" class="crosshairColor" data-crosshair="#5de8ff" style="--swatch:#5de8ff" aria-pressed="false" data-i18n="青">青</button><button type="button" class="crosshairColor" data-crosshair="#a8ff8a" style="--swatch:#a8ff8a" aria-pressed="true" data-i18n="绿">绿</button><button type="button" class="crosshairColor" data-crosshair="#ffe45c" style="--swatch:#ffe45c" aria-pressed="false" data-i18n="黄">黄</button><button type="button" class="crosshairColor" data-crosshair="#ff6868" style="--swatch:#ff6868" aria-pressed="false" data-i18n="红">红</button></div></div>
+                <div class="field"><label for="crosshairSize"><span data-i18n="尺寸">尺寸</span> <b id="crosshairSizeVal">100%</b></label><input type="range" id="crosshairSize" min="0.75" max="2.5" step="0.05" value="1"></div>
+                <div class="field"><label for="crosshairThickness"><span data-i18n="粗细">粗细</span> <b id="crosshairThicknessVal">2 px</b></label><input type="range" id="crosshairThickness" min="1" max="4" step="0.5" value="2"></div>
+                <div class="field"><label for="crosshairGap"><span data-i18n="中心间隙">中心间隙</span> <b id="crosshairGapVal">6 px</b></label><input type="range" id="crosshairGap" min="2" max="16" step="1" value="6"></div>
               </div>
             </div>
-            <div class="crosshairSwitches"><label class="check" for="crosshairOutline"><input type="checkbox" id="crosshairOutline" checked>深色描边</label><label class="check" for="crosshairGlow"><input type="checkbox" id="crosshairGlow" checked>高亮</label><label class="check" for="crosshairDot"><input type="checkbox" id="crosshairDot" checked>中心点</label><label class="check" for="crosshairDynamic"><input type="checkbox" id="crosshairDynamic">移动时显示散布</label></div>
+            <div class="crosshairSwitches"><label class="check" for="crosshairOutline"><input type="checkbox" id="crosshairOutline" checked><span data-i18n="深色描边">深色描边</span></label><label class="check" for="crosshairGlow"><input type="checkbox" id="crosshairGlow" checked><span data-i18n="高亮">高亮</span></label><label class="check" for="crosshairDot"><input type="checkbox" id="crosshairDot" checked><span data-i18n="中心点">中心点</span></label><label class="check" for="crosshairDynamic"><input type="checkbox" id="crosshairDynamic"><span data-i18n="移动时显示散布">移动时显示散布</span></label></div>
           </section>
           <div class="settingsGrid">
-            <section class="settingsGroup"><h3>操作与声音</h3><div class="field"><label for="sens">鼠标灵敏度 <b id="sensVal">1.00</b></label><input type="range" id="sens" min="0.3" max="2.2" step="0.05" value="1"></div><div class="field"><label for="vol">音量 <b id="volVal">80%</b></label><input type="range" id="vol" min="0" max="1" step="0.02" value="0.8"></div></section>
-            <section class="settingsGroup"><h3>画面与界面</h3><div class="field"><label for="quality">渲染质量 <b id="qualVal">100%</b></label><input type="range" id="quality" min="0.55" max="1" step="0.05" value="1"></div><div class="field"><label for="uiScale">界面大小 <b id="uiScaleVal">100%</b></label><input type="range" id="uiScale" min="0.9" max="1.3" step="0.05" value="1"></div><div class="field"><label class="check" for="showHints"><input type="checkbox" id="showHints" checked>显示教学提示</label></div></section>
+            <section class="settingsGroup"><h3 data-i18n="操作与声音">操作与声音</h3><div class="field"><label for="sens"><span data-i18n="鼠标灵敏度">鼠标灵敏度</span> <b id="sensVal">1.00</b></label><input type="range" id="sens" min="0.3" max="2.2" step="0.05" value="1"></div><div class="field"><label for="scopeZoom"><span data-i18n="狙击镜倍率">狙击镜倍率</span> <b id="scopeZoomVal">4×</b></label><input type="range" id="scopeZoom" min="2" max="12" step="0.5" value="4"></div><div class="field"><label for="vol"><span data-i18n="音量">音量</span> <b id="volVal">80%</b></label><input type="range" id="vol" min="0" max="1" step="0.02" value="0.8"></div></section>
+            <section class="settingsGroup"><h3 data-i18n="画面与界面">画面与界面</h3><div class="field"><label for="quality"><span data-i18n="渲染质量">渲染质量</span> <b id="qualVal">100%</b></label><input type="range" id="quality" min="0.55" max="1" step="0.05" value="1"></div><div class="field"><label for="uiScale"><span data-i18n="界面大小">界面大小</span> <b id="uiScaleVal">100%</b></label><input type="range" id="uiScale" min="0.9" max="1.3" step="0.05" value="1"></div><div class="field"><label for="languageSelect"><span data-i18n="语言">语言</span></label><select id="languageSelect"><option value="zh-CN">简体中文</option><option value="en">English</option></select></div><div class="field"><label class="check" for="showHints"><input type="checkbox" id="showHints" checked><span data-i18n="显示教学提示">显示教学提示</span></label></div></section>
           </div>
-          <div class="settingsExtra"><label class="check" for="debugMode"><input type="checkbox" id="debugMode">开启调试模式</label><p class="settingNote">立即生效。按 F2 打开调试面板；关闭模式会关闭全部调试开关。</p></div>
+          <div class="settingsExtra"><label class="check" for="debugMode"><input type="checkbox" id="debugMode"><span data-i18n="开启调试模式">开启调试模式</span></label><p class="settingNote" data-i18n="立即生效。按 F2 打开调试面板；关闭模式会关闭全部调试开关。">立即生效。按 F2 打开调试面板；关闭模式会关闭全部调试开关。</p></div>
         </div>
-        <div id="settingsRules" data-settings-page="rules" class="hidden" role="tabpanel" aria-label="下场比赛">
-          <p class="rulesIntro">以下选择在开始新比赛时生效。本场规则见下方摘要。</p>
-          <div class="rulesFields"><div class="field"><label for="mapId2">作战地图</label><select id="mapId2"></select></div><div class="field"><div class="fieldLabel">双方人数</div><div class="seg" id="teamPresets2" role="group" aria-label="下场双方人数预设"><button data-team-size="4">4 v 4</button><button data-team-size="6">6 v 6</button><button data-team-size="8">8 v 8</button><button data-team-size="12">12 v 12</button></div></div><div class="teamInputs"><div class="field"><label for="defSize2">保卫者（含玩家）</label><input type="number" id="defSize2" min="1" max="12" step="1" value="6"></div><div class="field"><label for="atkSize2">潜伏者</label><input type="number" id="atkSize2" min="1" max="12" step="1" value="6"></div></div><div><div class="rulePair"><div class="field"><label for="mode2">作战模式</label><select id="mode2" aria-describedby="modeHint2"></select></div><div class="field"><label for="respawnMode2">重生规则</label><select id="respawnMode2"><option value="all">全员重生 · 3 秒</option><option value="player">仅玩家重生 · 3 秒</option><option value="off">关闭重生 · 等待下一回合</option></select></div></div><p class="ruleHint" id="modeHint2"></p></div><div class="rulePair"><div class="field"><label for="weather2">天气</label><select id="weather2"></select></div><div class="field"><label for="timeOfDay2">作战时段</label><select id="timeOfDay2"></select></div></div><div class="field"><label for="botTactics2">AI 战术</label><select id="botTactics2" aria-describedby="botTacticsHint2"></select><p class="ruleHint" id="botTacticsHint2"></p></div></div>
+        <div id="settingsRules" data-settings-page="rules" class="hidden" role="tabpanel" aria-label="下场比赛" data-i18n="下场比赛" data-i18n-attr="aria-label">
+          <p class="rulesIntro" data-i18n="以下选择在开始新比赛时生效。本场规则见下方摘要。">以下选择在开始新比赛时生效。本场规则见下方摘要。</p>
+          <div class="rulesFields"><div class="field"><label for="mapId2" data-i18n="作战地图">作战地图</label><select id="mapId2"></select></div><div class="field"><div class="fieldLabel" data-i18n="双方人数">双方人数</div><div class="seg" id="teamPresets2" role="group" aria-label="下场双方人数预设" data-i18n="下场双方人数预设" data-i18n-attr="aria-label"><button data-team-size="4">4 v 4</button><button data-team-size="6">6 v 6</button><button data-team-size="8">8 v 8</button><button data-team-size="12">12 v 12</button></div></div><div class="teamInputs"><div class="field"><label for="defSize2" data-i18n="保卫者（含玩家）">保卫者（含玩家）</label><input type="number" id="defSize2" min="1" max="12" step="1" value="6"></div><div class="field"><label for="atkSize2" data-i18n="潜伏者">潜伏者</label><input type="number" id="atkSize2" min="1" max="12" step="1" value="6"></div></div><div><div class="rulePair"><div class="field"><label for="mode2" data-i18n="作战模式">作战模式</label><select id="mode2" aria-describedby="modeHint2"></select></div><div class="field"><label for="respawnMode2" data-i18n="重生规则">重生规则</label><select id="respawnMode2"><option value="all" data-i18n="全员重生 · 3 秒">全员重生 · 3 秒</option><option value="player" data-i18n="仅玩家重生 · 3 秒">仅玩家重生 · 3 秒</option><option value="off" data-i18n="关闭重生 · 等待下一回合">关闭重生 · 等待下一回合</option></select></div></div><p class="ruleHint" id="modeHint2"></p></div><div class="rulePair"><div class="field"><label for="weather2" data-i18n="天气">天气</label><select id="weather2"></select></div><div class="field"><label for="timeOfDay2" data-i18n="作战时段">作战时段</label><select id="timeOfDay2"></select></div></div><div class="field"><label for="botTactics2" data-i18n="AI 战术">AI 战术</label><select id="botTactics2" aria-describedby="botTacticsHint2"></select><p class="ruleHint" id="botTacticsHint2"></p></div></div>
           <div id="pendingRules" role="status"></div>
         </div>
       </div>
-      <footer class="dialogFooter"><p class="settingNote">操作、声音与界面设置立即生效。</p><button class="btn ghost" id="settingsHelp">操作说明</button></footer>
+      <footer class="dialogFooter"><p class="settingNote" data-i18n="操作、声音与界面设置立即生效。">操作、声音与界面设置立即生效。</p><button class="btn ghost" id="settingsHelp" data-i18n="操作说明">操作说明</button></footer>
     </section>
   </div>
 
   <section id="help" class="panel hidden" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
-    <header class="dialogHeader"><div><h2 id="helpTitle">操作说明</h2><p class="sub">点击游戏画面取得鼠标控制，Esc 暂停。</p></div><button class="btn ghost" id="helpClose">明白</button></header>
-    <div class="helpBody scrollArea"><div class="helpGrid"><div><span class="kbd">WASD</span><span>移动</span></div><div><span class="kbd">Shift</span><span>冲刺</span></div><div><span class="kbd">Ctrl</span><span>蹲伏</span></div><div><span class="kbd">Space</span><span>跳跃</span></div><div><span class="kbd">左键</span><span>射击 / 挥刀 / 投雷</span></div><div><span class="kbd">右键</span><span>瞄准 / 开镜</span></div><div><span class="kbd">R</span><span>换弹</span></div><div><span class="kbd">1–4</span><span>主武器 / 手枪 / 刀 / 手雷</span></div><div><span class="kbd">B</span><span id="helpBuy">采购（购买阶段）</span></div><div><span class="kbd">Tab</span><span>按住查看记分板</span></div><div id="helpDefuse"><span class="kbd">E</span><span>按住拆除炸弹</span></div><div><span class="kbd">F2</span><span>调试面板（需先开启）</span></div></div><div class="helpRules"><h3 id="helpRulesTitle">守住 A/B 点，阻止爆破</h3><p id="helpRulesBody">你是保卫者。C4 安放后，靠近炸弹并按住 E 拆除；先赢 6 回合的一方获胜。</p><p id="helpRulesTiming">购买阶段 12 秒 · 行动阶段 100 秒 · C4 倒计时 40 秒 · 拆除需要 5 秒。</p></div></div>
+    <header class="dialogHeader"><div><h2 id="helpTitle" data-i18n="操作说明">操作说明</h2><p class="sub" data-i18n="点击游戏画面取得鼠标控制，Esc 暂停。">点击游戏画面取得鼠标控制，Esc 暂停。</p></div><button class="btn ghost" id="helpClose" data-i18n="明白">明白</button></header>
+    <div class="helpBody scrollArea"><div class="helpGrid"><div><span class="kbd">WASD</span><span data-i18n="移动">移动</span></div><div><span class="kbd">Shift</span><span data-i18n="冲刺">冲刺</span></div><div><span class="kbd">Ctrl</span><span data-i18n="蹲伏">蹲伏</span></div><div><span class="kbd">Space</span><span data-i18n="跳跃">跳跃</span></div><div><span class="kbd" data-i18n="左键">左键</span><span data-i18n="射击 / 挥刀 / 投雷">射击 / 挥刀 / 投雷</span></div><div><span class="kbd" data-i18n="右键">右键</span><span data-i18n="瞄准 / 开镜">瞄准 / 开镜</span></div><div><span class="kbd">R</span><span data-i18n="换弹">换弹</span></div><div><span class="kbd">1–4</span><span data-i18n="主武器 / 手枪 / 刀 / 手雷">主武器 / 手枪 / 刀 / 手雷</span></div><div><span class="kbd">B</span><span id="helpBuy">采购（购买阶段）</span></div><div><span class="kbd">Tab</span><span data-i18n="按住查看记分板">按住查看记分板</span></div><div id="helpDefuse"><span class="kbd">E</span><span id="helpUse">按住拆除炸弹</span></div><div><span class="kbd">F2</span><span data-i18n="调试面板（需先开启）">调试面板（需先开启）</span></div></div><div class="helpRules"><h3 id="helpRulesTitle">守住 A/B 点，阻止爆破</h3><p id="helpRulesBody">你是保卫者。C4 安放后，靠近炸弹并按住 E 拆除；先赢 6 回合的一方获胜。</p><p id="helpRulesTiming">购买阶段 12 秒 · 行动阶段 100 秒 · C4 倒计时 40 秒 · 拆除需要 5 秒。</p></div></div>
   </section>
 
   <div id="debugOverlay" class="hidden">
     <section id="debugPanel" class="panel" role="dialog" aria-modal="true" aria-labelledby="debugTitle" aria-describedby="debugHint">
-      <header class="dialogHeader"><div><h2 id="debugTitle">调试控制台</h2><p class="sub">世界已暂停</p></div><button class="btn ghost" id="debugClose">关闭 · F2 / Esc</button></header>
-      <div class="debugBody scrollArea"><p class="settingNote" id="debugHint">装备与补给免费。关闭面板后恢复进入前的暂停状态。</p>
-        <fieldset><legend>装备与补给</legend><div id="debugEquipment" class="debugActions"></div><div class="debugActions"><button class="btn" data-debug-action="armor">补满护甲</button><button class="btn" data-debug-action="supply">补给（不复活）</button></div></fieldset>
-        <fieldset><legend>调试开关</legend><div class="debugSwitches"><label><input type="checkbox" data-debug-toggle="god">玩家无敌</label><label><input type="checkbox" data-debug-toggle="infiniteAmmo">无限备弹</label><label><input type="checkbox" data-debug-toggle="freezeBots">冻结人机</label><label><input type="checkbox" data-debug-toggle="freezeTimer">冻结回合 / C4 计时</label></div><p class="settingNote">无限备弹仍需换弹；冻结计时不影响重生倒计时和角色动作。</p></fieldset>
-        <fieldset><legend>回合与 C4</legend><div class="debugActions"><button class="btn" data-debug-action="respawn">复活玩家</button><button class="btn" data-debug-action="round">重开本回合</button><button class="btn" data-debug-action="live">跳过购买阶段</button><button class="btn" data-debug-action="plant" data-debug-value="A">A 点下包</button><button class="btn" data-debug-action="plant" data-debug-value="B">B 点下包</button><button class="btn" data-debug-action="defuse">立即拆弹</button><button class="btn" data-debug-action="explode">立即引爆</button></div></fieldset>
+      <header class="dialogHeader"><div><h2 id="debugTitle" data-i18n="调试控制台">调试控制台</h2><p class="sub" data-i18n="世界已暂停">世界已暂停</p></div><button class="btn ghost" id="debugClose" data-i18n="关闭 · F2 / Esc">关闭 · F2 / Esc</button></header>
+      <div class="debugBody scrollArea"><p class="settingNote" id="debugHint" data-i18n="装备与补给免费。关闭面板后恢复进入前的暂停状态。">装备与补给免费。关闭面板后恢复进入前的暂停状态。</p>
+        <fieldset><legend data-i18n="装备与补给">装备与补给</legend><div id="debugEquipment" class="debugActions"></div><div class="debugActions"><button class="btn" data-debug-action="armor" data-i18n="补满护甲">补满护甲</button><button class="btn" data-debug-action="supply" data-i18n="补给（不复活）">补给（不复活）</button></div></fieldset>
+        <fieldset><legend data-i18n="调试开关">调试开关</legend><div class="debugSwitches"><label><input type="checkbox" data-debug-toggle="god"><span data-i18n="玩家无敌">玩家无敌</span></label><label><input type="checkbox" data-debug-toggle="infiniteAmmo"><span data-i18n="无限备弹">无限备弹</span></label><label><input type="checkbox" data-debug-toggle="freezeBots"><span data-i18n="冻结人机">冻结人机</span></label><label><input type="checkbox" data-debug-toggle="freezeTimer"><span data-i18n="冻结回合 / C4 计时">冻结回合 / C4 计时</span></label></div><p class="settingNote" data-i18n="无限备弹仍需换弹；冻结计时不影响重生倒计时和角色动作。">无限备弹仍需换弹；冻结计时不影响重生倒计时和角色动作。</p></fieldset>
+        <fieldset><legend data-i18n="回合与 C4">回合与 C4</legend><div class="debugActions"><button class="btn" data-debug-action="respawn" data-i18n="复活玩家">复活玩家</button><button class="btn" data-debug-action="round" data-i18n="重开本回合">重开本回合</button><button class="btn" data-debug-action="live" data-i18n="跳过购买阶段">跳过购买阶段</button><button class="btn" data-debug-action="plant" data-debug-value="A" data-i18n="A 点下包">A 点下包</button><button class="btn" data-debug-action="plant" data-debug-value="B" data-i18n="B 点下包">B 点下包</button><button class="btn" data-debug-action="defuse" data-i18n="立即拆弹">立即拆弹</button><button class="btn" data-debug-action="explode" data-i18n="立即引爆">立即引爆</button></div></fieldset>
       </div><div id="debugMessage" role="status" aria-live="polite"></div>
     </section>
   </div>
 
-  <div id="boot"><div class="in"><h1>火线 · 灰港</h1><div class="sub">FIRELINE : GREY HARBOR</div><div class="bar"><i></i></div></div></div>
+  <div id="boot"><div class="in"><h1 data-i18n="火线 · 灰港">火线 · 灰港</h1><div class="sub">FIRELINE : GREY HARBOR</div><div class="bar"><i></i></div></div></div>
 </div></div>
 <div id="err"></div>
 <script type="text/plain" id="license-notices">/*__LICENSES__*/</script>

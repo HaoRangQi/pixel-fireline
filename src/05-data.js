@@ -8,7 +8,7 @@ const GAME = {
   subtitle: 'FIRELINE : GREY HARBOR',
   version: '0.1',
   maxPix: 1440000, maxIH: 900,
-  fov: 66, fovAds: 54, scopeFov: 20,
+  fov: 66, fovAds: 54,
   eye: 1.62, eyeCrouch: 1.14, radius: 0.32, stepUp: 0.42,
   walk: 4.15, sprint: 6.1, crouchSpeed: 2.2, adsSpeed: 2.6,
   jump: 4.9, gravity: 13.5,
@@ -16,7 +16,8 @@ const GAME = {
   playerHp: 100, playerArmor: 100,
   botHp: 100,
   buyTime: 12, roundTime: 100, bombTime: 40, plantTime: 3.2, defuseTime: 5.0,
-  sniperTarget: 30, sniperTime: 300, winRounds: 6, teamSize: 6, maxTeamSize: 12, respawnDelay: 3,
+  tdmTarget: 30, tdmTime: 300,
+  sniperTime: 480, winRounds: 6, teamSize: 6, maxTeamSize: 12, respawnDelay: 3,
   cashStart: 1200, cashKill: 300, cashWin: 3000, cashLoss: 1400, cashPlant: 300, cashDefuse: 300, cashCap: 9000,
 };
 
@@ -112,7 +113,12 @@ const DIFFICULTY = {
   elite: { name: '精英', aim: 0.62, react: 0.7, dmg: 1.12, burst: [4, 8], pause: [0.32, 0.7], sense: 0.12, memory: 6, reposition: 1.1, combatRange: 12 },
 };
 
-const MODE_LABELS = { bomb: '经典爆破', sniper: '狙击精英' };
+const MODE_LABELS = { tdm: '团队竞技', bomb: '经典爆破', sniper: '隐蔽狙击' };
+const MODE_DESCRIPTIONS = {
+  tdm: '限时团队击杀 · 全员重生 · 免费装备',
+  bomb: '经典战术爆破 · 采购、安放与拆除 C4',
+  sniper: '消灭指定指挥官并撤离 · 暴露会招来搜索',
+};
 const WEATHER_LABELS = { clear: '晴天', rain: '雨天', fog: '薄雾', snow: '飘雪' };
 const TIME_LABELS = { day: '日间', night: '夜战' };
 const BOT_TACTICS_LABELS = { balanced: '均衡协同', assault: '主动推进', flank: '分路包抄' };
@@ -127,9 +133,10 @@ const BOT_TITLES = {
 const SETTINGS_KEY = 'fireline.settings.v1';
 const SETTINGS_DEFAULT = {
   sens: 1.0, volume: 0.8, difficulty: 'veteran', quality: 1.0, crosshair: '#a8ff8a',
+  language: 'zh-CN', scopeZoom: 4,
   crosshairSize: 1, crosshairThickness: 2, crosshairGap: 6, crosshairOutline: true, crosshairGlow: true, crosshairDot: true, crosshairDynamic: false,
   mode: 'bomb', botTactics: 'balanced', weather: 'clear', timeOfDay: 'day',
-  defSize: 6, atkSize: 6, respawnMode: 'all', debugMode: false, mapId: 'harbor',
+  defSize: 6, atkSize: 6, respawnMode: 'off', debugMode: false, mapId: 'harbor',
   uiScale: 1, showHints: true,
 };
 const RESPAWN_LABELS = { all: '全员无限重生', player: '仅玩家无限重生', off: '阵亡等待下一回合' };
@@ -142,10 +149,11 @@ function normalizeSettings(raw) {
   };
   return {
     sens: n('sens', 0.3, 2.2), volume: n('volume', 0, 1), quality: n('quality', 0.55, 1),
+    language: r.language === 'en' ? 'en' : 'zh-CN', scopeZoom: Math.round(n('scopeZoom', 2, 12) * 2) / 2,
     difficulty: Object.hasOwn(DIFFICULTY, r.difficulty) ? r.difficulty : SETTINGS_DEFAULT.difficulty,
     crosshair: typeof r.crosshair === 'string' && /^#[0-9a-f]{6}$/i.test(r.crosshair) ? r.crosshair : SETTINGS_DEFAULT.crosshair,
     defSize: n('defSize', 1, GAME.maxTeamSize, true), atkSize: n('atkSize', 1, GAME.maxTeamSize, true),
-    respawnMode: Object.hasOwn(RESPAWN_LABELS, r.respawnMode) ? r.respawnMode : 'all',
+    respawnMode: Object.hasOwn(RESPAWN_LABELS, r.respawnMode) ? r.respawnMode : SETTINGS_DEFAULT.respawnMode,
     debugMode: r.debugMode === true,
     mode: Object.hasOwn(MODE_LABELS, r.mode) ? r.mode : 'bomb',
     weather: Object.hasOwn(WEATHER_LABELS, r.weather) ? r.weather : 'clear',

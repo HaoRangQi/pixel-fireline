@@ -1,6 +1,8 @@
 # FIRELINE 提交准备
 
-2026-11-26。交付范围：11 图、15 枪、爆破/狙击、准星和装备预览、操控/AI/声音/死亡复盘，以及四天气、日间/夜战、手电和每图双入口高台。最新证据见 [最终报告](verification/2026-11-26-environment/REPORT.md)。交付收口后，用户追加授权关闭相关进程并完成提交推送；本文件列明独立仓库的提交与分发边界。
+2026-11-27 更新：本次提交包含三模式任务、2–12×狙击镜倍率和中英文切换，证据见 [本轮报告](verification/2026-11-27-modes-i18n/REPORT.md)。用户已明确要求关闭相关进程及遗留，并提交到现有远程仓库。
+
+2026-11-26 首次交付范围：11 图、15 枪、爆破/狙击、准星和装备预览、操控/AI/声音/死亡复盘，以及四天气、日间/夜战、手电和每图双入口高台。最新证据见 [最终报告](verification/2026-11-26-environment/REPORT.md)。交付收口后，用户追加授权关闭相关进程并完成提交推送；本文件列明独立仓库的提交与分发边界。
 
 ## 提交范围以 FIRELINE 目录为根
 
@@ -38,7 +40,9 @@ node --test tools/*.test.cjs
 
 检查 `git status --short`、`git diff --cached --stat` 和 `git diff --cached --name-only`，确认源码、vendor、基线 JSON、正式单文件、许可和文档齐全，没有研究下载、QA 候选、私人存档或其他游戏文件。
 
-本轮已有与当前源码对应的 **335/335 全量通过**记录：[完整输出](verification/2026-11-26-environment/final-tests-green.txt)。正式构建另核对源码重建一致性、内嵌许可、8194 的 HTTP 实体与实际浏览器开局，结果见 [production-check.json](verification/2026-11-26-environment/production-check.json)。
+当前三模式版本的 [完整回归](verification/2026-11-27-modes-i18n/tests.txt) **350/350 通过**；最后布局修改后的 [UI 与构建检查](verification/2026-11-27-modes-i18n/layout-checks.txt) **51/51 通过**。提交前再次确认正式单文件与当前源码重建逐字一致，2,554,845 字节；本次关停与提交准备没有修改游戏源码，这些验证仍适用。
+
+2026-11-26 天气夜战版本已有 **335/335 全量通过**记录：[完整输出](verification/2026-11-26-environment/final-tests-green.txt)。正式构建另核对源码重建一致性、内嵌许可、8194 的 HTTP 实体与实际浏览器开局，结果见 [production-check.json](verification/2026-11-26-environment/production-check.json)。
 
 首次推送前重新运行完整检查，**335/335 通过**，见 [推送前回归](verification/2026-11-26-environment/prepush-tests.txt)。运行资源、许可证和测试基线均纳入独立仓库；厂商研究下载、临时构建和进程状态继续留在本机。
 

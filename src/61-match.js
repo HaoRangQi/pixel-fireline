@@ -7,7 +7,7 @@ const MATCH = {
   phase: 'menu', round: 0, defScore: 0, atkScore: 0,
   timer: 0, phaseT: 0, attackSite: 'A', winner: null, reason: '',
   banner: null, feed: [], playerDefuse: 0, beepT: 0, pendingOver: false,
-  roundT: 0, started: false, rules: null,
+  roundT: 0, started: false, rules: null, mission: null,
   lifeDamage: { damage: 0, absorbed: 0, hits: 0, headshots: 0, lastHit: null }, deathRecap: null,
 };
 const BOMB = { state: 'none', x: 0, z: 0, y: 0.1, carrier: null, timer: 0, mesh: null, site: null, defuser: null };
@@ -30,8 +30,11 @@ function initMatch() {
 }
 
 function announce(title, sub, dur = 3, color = '#d8cfae') {
-  MATCH.banner = { title, sub: sub || '', t: 0, dur, color };
+  MATCH.banner = { title: typeof title === 'string' ? msg(title) : title,
+    sub: !sub ? '' : typeof sub === 'string' ? msg(sub) : sub, t: 0, dur, color };
 }
+function modeIs(id) { return !!(MATCH.rules && MATCH.rules.mode === id); }
+function isTeamDeathmatch() { return modeIs('tdm'); }
 function killFeed(killer, victim, weapon, head) {
   MATCH.feed.unshift({ killer, victim, weapon, head: !!head, t: 0 });
   if (MATCH.feed.length > 5) MATCH.feed.length = 5;
@@ -44,11 +47,13 @@ function clearBombVisual() {
 
 function startMatch() {
   MATCH.rules = normalizeSettings(SETTINGS);
-  if (MATCH.rules.mode === 'sniper') MATCH.rules.respawnMode = 'all';
+  if (isTeamDeathmatch() || modeIs('sniper')) MATCH.rules.respawnMode = isTeamDeathmatch() ? 'all' : 'off';
   if (MAP.id !== MATCH.rules.mapId) initWorld(MATCH.rules.mapId);
   applyBattleEnvironment(MATCH.rules);
-  MATCH.defScore = 0; MATCH.atkScore = 0; MATCH.round = 0; MATCH.winner = null;
+  MATCH.defScore = 0; MATCH.atkScore = 0; MATCH.round = 0; MATCH.winner = null; MATCH.reason = '';
   MATCH.feed.length = 0; MATCH.started = true; MATCH.pendingOver = false;
+  MATCH.mission = null;
+  for (const b of BOTS) b.isMissionTarget = false;
   PLAYER.cash = GAME.cashStart; PLAYER.kills = 0; PLAYER.deaths = 0; PLAYER.damageDealt = 0;
   PLAYER.armor = 0; PLAYER.lostLoadout = false; PLAYER.respawnT = 0;
   PLAYER.slots = { 1: null, 2: 'pistol', 3: 'knife', 4: null };
@@ -79,7 +84,8 @@ function startRound() {
   if (PLAYER.curSlot === 4) PLAYER.cur = PLAYER.slots[1] || 'pistol', PLAYER.curSlot = WEAPONS[PLAYER.cur].slot;
   resetPlayerForRound(false);
   resetBots();
-  if (MATCH.rules.mode === 'sniper') { startSniperRound(); return; }
+  if (isTeamDeathmatch()) { startTeamDeathmatch(); return; }
+  if (modeIs('sniper')) { startSniperRound(); return; }
   BOTS.attackSite = BOTS.attackSite || 'A';
   MATCH.attackSite = BOTS.attackSite;
   BOMB.state = 'carried'; BOMB.timer = 0; BOMB.site = null; BOMB.defuser = null;
@@ -90,13 +96,36 @@ function startRound() {
   }
   clearBombVisual(); if (BOMB.mesh) BOMB.mesh.visible = true;
   MATCH.phase = 'buy'; MATCH.phaseT = GAME.buyTime; MATCH.timer = GAME.roundTime; MATCH.beepT = 0;
-  announce('第 ' + MATCH.round + ' 回合', '购买阶段 · B 打开购买菜单', 2.6, '#d8cfae');
+  announce(msg('第 {round} 回合', { round: MATCH.round }), msg('购买阶段 · B 打开购买菜单'), 2.6, '#d8cfae');
+  showcaseWeapon(PLAYER.cur);
+  if (typeof syncHUD === 'function') syncHUD();
+}
+
+function startTeamDeathmatch() {
+  MATCH.round = 1;
+  MATCH.mission = null;
+  for (const b of BOTS) { b.isMissionTarget = false; b.bombCarrier = false; }
+  PLAYER.slots = { 1: 'm4', 2: 'pistol', 3: 'knife', 4: null };
+  PLAYER.cur = 'm4'; PLAYER.curSlot = 1; PLAYER.nades = 0; PLAYER.armor = 0;
+  PLAYER.mag = { m4: WEAPONS.m4.mag, pistol: WEAPONS.pistol.mag };
+  PLAYER.res = { m4: WEAPONS.m4.reserve, pistol: WEAPONS.pistol.reserve };
+  PLAYER.cash = GAME.cashStart; PLAYER.lostLoadout = false;
+  giveWeapon('m4'); PLAYER.switchT = 0; WEAPON.switchK = 0;
+  BOMB.state = 'none'; BOMB.carrier = null; BOMB.site = null; BOMB.timer = 0; BOMB.defuser = null;
+  clearBombVisual(); publishBombState();
+  MATCH.phase = 'live'; MATCH.phaseT = 0; MATCH.timer = GAME.tdmTime; MATCH.beepT = 0;
+  announce(msg('团队竞技'), msg('率先达到 {target} 击杀，或时间结束时领先', { target: GAME.tdmTarget }), 3, '#a8ff8a');
   showcaseWeapon(PLAYER.cur);
   if (typeof syncHUD === 'function') syncHUD();
 }
 
 function startSniperRound() {
-  PLAYER.slots = { 1: SNIPER_WEAPONS.includes(PLAYER.slots[1]) ? PLAYER.slots[1] : 'scout', 2: null, 3: null, 4: null };
+  const target = BOTS.find(b => b.team !== PLAYER.team);
+  for (const b of BOTS) b.isMissionTarget = b === target;
+  MATCH.mission = { stage: 'target', targetId: target?.id || null, targetName: target?.name || '',
+    intel: {x: target.x, z: target.z},
+    extract: { x: MAP.playerSpawn.x, y: groundHeightAt(MAP.playerSpawn.x, MAP.playerSpawn.z), z: MAP.playerSpawn.z, r: 2.5 }, extractT: 0 };
+  PLAYER.slots = { 1: 'scout', 2: null, 3: null, 4: null };
   PLAYER.last = null; PLAYER.nades = 0; PLAYER.armor = 0;
   giveWeapon(PLAYER.slots[1]);
   PLAYER.switchT = 0; WEAPON.switchK = 0;
@@ -104,39 +133,55 @@ function startSniperRound() {
   BOMB.state = 'none'; BOMB.carrier = null; BOMB.site = null; BOMB.timer = 0;
   clearBombVisual(); publishBombState();
   MATCH.phase = 'live'; MATCH.phaseT = 0; MATCH.timer = GAME.sniperTime;
-  announce('狙击精英', '先到 ' + GAME.sniperTarget + ' 击杀 · B 免费换狙击枪', 3, '#a8ff8a');
+  announce(msg('狙击精英：清除指挥官 {targetName}', { targetName: MATCH.mission.targetName }), msg('清除目标后返回起点并撤离'), 4, '#a8ff8a');
   showcaseWeapon(PLAYER.cur);
   if (typeof syncHUD === 'function') syncHUD();
 }
 function recordMatchKill(attacker, victim) {
-  if (MATCH.rules?.mode !== 'sniper' || MATCH.phase !== 'live' || !attacker || attacker.team === victim.team) return;
-  if (attacker.team === 'def') MATCH.defScore++;
-  else if (attacker.team === 'atk') MATCH.atkScore++;
-  checkRoundEnd();
+  if (MATCH.phase !== 'live' || !attacker || !victim || attacker.team === victim.team) return;
+  if (isTeamDeathmatch()) {
+    if (attacker.team === 'def') MATCH.defScore++;
+    else if (attacker.team === 'atk') MATCH.atkScore++;
+    checkRoundEnd();
+    return;
+  }
+  if (!modeIs('sniper') || !MATCH.mission || MATCH.mission.stage !== 'target' || victim.id !== MATCH.mission.targetId) return;
+  MATCH.mission.stage = 'extract'; MATCH.mission.extractT = 0;
+  announce(msg('目标已清除'), msg('返回撤离点并按住 E'), 4, '#a8ff8a');
+  if (typeof syncHUD === 'function') syncHUD();
 }
-function endSniperMatch(reason) {
+function endSniperMatch(winner, reason, stage) {
   cancelReload(); PLAYER.firing = PLAYER.ads = PLAYER.scoped = false;
   PLAYER.respawnT = 0; for (const b of BOTS) b.respawnT = 0;
-  MATCH.reason = reason; endMatch();
+  if (MATCH.mission) MATCH.mission.stage = stage;
+  MATCH.reason = typeof reason === 'string' ? msg(reason) : reason; endMatch(winner, MATCH.reason);
+  announce(msg(stage === 'done' ? '撤离完成' : '任务失败'), MATCH.reason, 30,
+    stage === 'done' ? TEAMS.def.color : TEAMS.atk.color);
+}
+function endTeamDeathmatch(winner, reason) {
+  PLAYER.respawnT = 0; for (const b of BOTS) b.respawnT = 0;
+  MATCH.reason = typeof reason === 'string' ? msg(reason) : reason; endMatch(winner, MATCH.reason);
 }
 function endRound(winner, reason) {
   cancelReload();
   if (MATCH.phase === 'ended' || MATCH.phase === 'matchover') return;
-  MATCH.phase = 'ended'; MATCH.phaseT = 4.8; MATCH.winner = winner; MATCH.reason = reason;
+  MATCH.phase = 'ended'; MATCH.phaseT = 4.8; MATCH.winner = winner; MATCH.reason = typeof reason === 'string' ? msg(reason) : reason;
   PLAYER.respawnT = 0;
   for (const b of BOTS) b.respawnT = 0;
   if (winner === 'def') MATCH.defScore++; else MATCH.atkScore++;
   const win = winner === PLAYER.team;
   PLAYER.cash = Math.min(GAME.cashCap, PLAYER.cash + (win ? GAME.cashWin : GAME.cashLoss));
   MATCH.pendingOver = MATCH.defScore >= GAME.winRounds || MATCH.atkScore >= GAME.winRounds;
-  announce(winner === 'def' ? '保卫者胜利' : '潜伏者胜利', reason, 4.2, winner === 'def' ? TEAMS.def.color : TEAMS.atk.color);
+  announce(msg(winner === 'def' ? '保卫者胜利' : '潜伏者胜利'), MATCH.reason, 4.2, winner === 'def' ? TEAMS.def.color : TEAMS.atk.color);
   if (typeof sfx === 'function') sfx(win ? 'win' : 'lose', PLAYER.x, PLAYER.y, PLAYER.z, { vol: 0.9 });
   if (typeof syncHUD === 'function') syncHUD();
 }
-function endMatch() {
+function endMatch(winner = undefined, reason = undefined) {
   MATCH.phase = 'matchover';
-  MATCH.winner = MATCH.defScore === MATCH.atkScore ? null : MATCH.defScore > MATCH.atkScore ? 'def' : 'atk';
-  announce(!MATCH.winner ? '平局' : MATCH.winner === 'def' ? '保卫者赢得比赛' : '潜伏者赢得比赛', MATCH.defScore + ' : ' + MATCH.atkScore, 30, '#d8cfae');
+  MATCH.winner = winner === undefined ? MATCH.defScore === MATCH.atkScore ? null : MATCH.defScore > MATCH.atkScore ? 'def' : 'atk' : winner;
+  if (reason !== undefined) MATCH.reason = reason;
+  announce(msg(!MATCH.winner ? '平局' : MATCH.winner === 'def' ? '保卫者赢得比赛' : '潜伏者赢得比赛'),
+    msg('{defScore} : {atkScore}', { defScore: MATCH.defScore, atkScore: MATCH.atkScore }), 30, '#d8cfae');
   if (typeof syncHUD === 'function') syncHUD();
 }
 function restartMatch() {
@@ -148,9 +193,19 @@ function restartMatch() {
 
 function checkRoundEnd() {
   if (MATCH.phase !== 'live' && MATCH.phase !== 'planted') return;
-  if (MATCH.rules?.mode === 'sniper') {
-    if (MATCH.defScore >= GAME.sniperTarget || MATCH.atkScore >= GAME.sniperTarget) endSniperMatch('率先达到 ' + GAME.sniperTarget + ' 击杀');
-    else if (MATCH.timer <= 0) endSniperMatch(MATCH.defScore === MATCH.atkScore ? '时间结束 · 平局' : '时间结束 · 击杀数领先');
+  if (isTeamDeathmatch()) {
+    if (MATCH.defScore >= GAME.tdmTarget || MATCH.atkScore >= GAME.tdmTarget) {
+      endTeamDeathmatch(MATCH.defScore > MATCH.atkScore ? 'def' : 'atk', msg('击杀目标已达成'));
+    } else if (MATCH.timer <= 0) {
+      const winner = MATCH.defScore === MATCH.atkScore ? null : MATCH.defScore > MATCH.atkScore ? 'def' : 'atk';
+      endTeamDeathmatch(winner, msg(MATCH.defScore === MATCH.atkScore ? '时间结束 · 平局' : '时间结束 · 击杀数领先'));
+    }
+    return;
+  }
+  if (modeIs('sniper')) {
+    if (MATCH.timer <= 0 && MATCH.mission && !['done', 'failed'].includes(MATCH.mission.stage)) {
+      endSniperMatch('atk', msg('任务超时'), 'failed');
+    }
     return;
   }
   const atkAlive = BOTS.filter(b => b.team === 'atk' && (b.alive || b.respawnT > 0)).length;
@@ -169,19 +224,24 @@ function checkRoundEnd() {
 }
 
 function respawnsFor(who) {
+  if (modeIs('sniper')) return false;
+  if (isTeamDeathmatch()) return true;
   const mode = MATCH.rules && MATCH.rules.respawnMode || 'all';
   return mode === 'all' || mode === 'player' && who === PLAYER;
 }
 function respawnPlayer() {
+  if (modeIs('sniper')) return false;
   const p = safeSpawn('def', [MAP.playerSpawn.x, MAP.playerSpawn.z], PLAYER);
   if (!p) return false;
   resetLifeDamage();
   const ammo = { mag: { ...PLAYER.mag }, res: { ...PLAYER.res }, nades: PLAYER.nades };
   resetPlayerForRound(false);
   PLAYER.mag = ammo.mag; PLAYER.res = ammo.res; PLAYER.nades = ammo.nades;
-  if (MATCH.rules?.mode === 'sniper') {
-    const id = SNIPER_WEAPONS.includes(PLAYER.cur) ? PLAYER.cur : 'scout';
-    giveWeapon(id); PLAYER.switchT = 0; WEAPON.switchK = 0;
+  if (isTeamDeathmatch()) {
+    for (const slot of [1,2]) {
+      const id = PLAYER.slots[slot];
+      if (id) { PLAYER.mag[id] = WEAPONS[id].mag; PLAYER.res[id] = WEAPONS[id].reserve; }
+    }
   }
   PLAYER.x = p[0]; PLAYER.z = p[1]; PLAYER.lostLoadout = false;
   if (typeof syncHUD === 'function') syncHUD();
@@ -213,46 +273,51 @@ function updateRespawns(dt) {
 
 // ── 炸弹 ─────────────────────────────────────────────────────
 function bombDropAt(x, z, by) {
+  if (isTeamDeathmatch() || modeIs('sniper')) return;
   if (BOMB.state !== 'carried' && BOMB.state !== 'dropped') return;
   BOMB.state = 'dropped'; BOMB.carrier = null; BOMB.x = clamp(x, -MAP.wallIn, MAP.wallIn); BOMB.z = clamp(z, -MAP.wallIn, MAP.wallIn);
   BOMB.y = groundHeightAt(BOMB.x, BOMB.z) + 0.02;
   for (const b of BOTS) b.bombCarrier = false;
-  announce('炸弹掉落', '潜伏者需要拾取 C4', 2, '#e8a24a');
+  announce(msg('炸弹掉落'), msg('潜伏者需要拾取 C4'), 2, '#e8a24a');
   if (typeof sfx === 'function') sfx('bombdrop', BOMB.x, 0.4, BOMB.z, { vol: 0.8 });
   if (typeof syncHUD === 'function') syncHUD();
 }
 function bombPickupBy(b) {
+  if (isTeamDeathmatch() || modeIs('sniper')) return;
   if (BOMB.state !== 'dropped' || !b || !b.alive) return;
   BOMB.state = 'carried'; BOMB.carrier = b; b.bombCarrier = true;
   // 捡包已完成重新集结，直接推进包点，不重走开局入口（包括重生后捡包）。
   b.routeI = MAP.tactics.attackLanes[b.lane + 1].length;
-  announce(b.name + ' 拾取了炸弹', '', 1.6, '#e8a24a');
+  announce(msg('{name} 拾取了炸弹', { name: b.name }), '', 1.6, '#e8a24a');
   if (typeof syncHUD === 'function') syncHUD();
 }
 function bombPlantedBy(b, site) {
+  if (isTeamDeathmatch() || modeIs('sniper')) return;
   if (BOMB.state !== 'carried') return;
   BOMB.state = 'planted'; BOMB.carrier = null; BOMB.site = site || b.site;
   BOMB.x = b.x; BOMB.z = b.z; BOMB.y = b.y + 0.02; BOMB.timer = GAME.bombTime; BOMB.defuser = null;
   b.bombCarrier = false;
   MATCH.phase = 'planted'; MATCH.timer = GAME.bombTime; MATCH.beepT = 0;
-  announce('炸弹已安放', 'C4 将在 ' + GAME.bombTime + ' 秒后爆炸', 3, '#ff7a4a');
+  announce(msg('炸弹已安放'), msg('C4 将在 {time} 秒后爆炸', { time: GAME.bombTime }), 3, '#ff7a4a');
   killFeed(b.name, 'A/B 点', 'C4', false);
   if (typeof sfx === 'function') sfx('plant', BOMB.x, 0.4, BOMB.z, { vol: 1 });
   if (typeof checkRoundEnd === 'function') checkRoundEnd();
   if (typeof syncHUD === 'function') syncHUD();
 }
 function bombDefusedBy(who) {
+  if (isTeamDeathmatch() || modeIs('sniper')) return;
   if (BOMB.state !== 'planted') return;
   BOMB.state = 'defused'; BOMB.defuser = who;
   if (who === PLAYER) {
     PLAYER.cash = Math.min(GAME.cashCap, PLAYER.cash + GAME.cashDefuse);
     killFeed('玩家', '炸弹', '拆弹', false);
   } else if (who && who.name) killFeed(who.name, '炸弹', '拆弹', false);
-  announce('炸弹已拆除', who === PLAYER ? '干得漂亮' : (who && who.name ? who.name + ' 拆除了炸弹' : ''), 3, TEAMS.def.color);
+  announce(msg('炸弹已拆除'), who === PLAYER ? msg('干得漂亮') : (who && who.name ? msg('{name} 拆除了炸弹', { name: who.name }) : ''), 3, TEAMS.def.color);
   if (typeof sfx === 'function') sfx('defuse', BOMB.x, 0.3, BOMB.z, { vol: 1 });
   endRound('def', '炸弹已拆除');
 }
 function bombExploded() {
+  if (isTeamDeathmatch() || modeIs('sniper')) return;
   if (BOMB.state !== 'planted') return;
   BOMB.state = 'exploded';
   // 先锁定结算，爆炸伤害回调不能新建重生队列或抢先结束回合。
@@ -304,32 +369,46 @@ function updateBomb(dt, t) {
 
 // ── 购买 ─────────────────────────────────────────────────────
 function buyItem(id) {
-  const sniper = MATCH.rules?.mode === 'sniper';
-  if (sniper) {
-    if (MATCH.phase !== 'live' || !PLAYER.alive) return { ok: false, msg: '存活时可更换狙击枪' };
-    if (!SNIPER_WEAPONS.includes(id)) return { ok: false, msg: '狙击精英仅使用狙击装备' };
-  } else if (MATCH.phase !== 'buy') return { ok: false, msg: '现在不能购买' };
-  const item = SHOP.find(s => s.id === id); if (!item) return { ok: false, msg: '无此商品' };
-  const free = SETTINGS.debugMode || sniper;
-  if (!free && PLAYER.cash < item.price) return { ok: false, msg: '资金不足' };
+  const sniper = modeIs('sniper'), tdm = isTeamDeathmatch();
+  if (sniper) return { ok: false, msg: msg('任务中不可换装；按 R 装填现有弹药') };
+  if (tdm && (MATCH.phase !== 'live' || !PLAYER.alive)) return { ok: false, msg: msg('存活时可更换装备') };
+  if (!tdm && MATCH.phase !== 'buy') return { ok: false, msg: msg('现在不能购买') };
+  const item = SHOP.find(s => s.id === id); if (!item) return { ok: false, msg: msg('无此商品') };
+  const free = SETTINGS.debugMode || tdm;
+  if (!free && PLAYER.cash < item.price) return { ok: false, msg: msg('资金不足') };
   if (item.kind === 'weapon') {
-    if (PLAYER.slots[1] === id || PLAYER.slots[2] === id) return { ok: false, msg: '已拥有该武器' };
+    if (PLAYER.slots[1] === id || PLAYER.slots[2] === id) return { ok: false, msg: msg('已拥有该武器') };
     if (!free) PLAYER.cash -= item.price;
     giveWeapon(id);
     if (typeof sfx === 'function') sfx('buy', PLAYER.x, PLAYER.y + 1, PLAYER.z);
   } else if (item.kind === 'armor') {
-    if (PLAYER.armor >= GAME.playerArmor) return { ok: false, msg: '护甲已满' };
+    if (PLAYER.armor >= GAME.playerArmor) return { ok: false, msg: msg('护甲已满') };
     if (!free) PLAYER.cash -= item.price; PLAYER.armor = GAME.playerArmor;
     if (typeof sfx === 'function') sfx('buy', PLAYER.x, PLAYER.y + 1, PLAYER.z);
   } else if (item.kind === 'nade') {
-    if (PLAYER.nades > 0) return { ok: false, msg: '本回合已有手雷' };
+    if (PLAYER.nades > 0) return { ok: false, msg: msg('本回合已有手雷') };
     if (!free) PLAYER.cash -= item.price; PLAYER.nades = 1; PLAYER.slots[4] = 'frag';
     if (typeof sfx === 'function') sfx('buy', PLAYER.x, PLAYER.y + 1, PLAYER.z);
   }
   if (typeof syncHUD === 'function') syncHUD();
   if (typeof syncShop === 'function') syncShop();
-  return { ok: true, msg: free ? '已领取 ' + item.name + (sniper ? ' · 狙击补给' : ' · 调试免费')
-    : '已购买 ' + item.name + ' · 花费 $' + item.price + ' · 余额 $' + PLAYER.cash };
+  return { ok: true, msg: free ? msg(tdm ? '免费领取：{item}' : '调试免费：{item}', { item: item.name })
+    : msg('已购买 {item} · 花费 ${price} · 余额 ${cash}', { item: item.name, price: item.price, cash: PLAYER.cash }) };
+}
+
+function updateMissionObjective(dt) {
+  const mission = MATCH.mission;
+  if (UI.paused || UI.shopOpen || UI.debugOpen) return;
+  if (!modeIs('sniper') || MATCH.phase !== 'live' || !mission || mission.stage !== 'extract' || !PLAYER.alive) return;
+  const e = mission.extract;
+  const near = Math.hypot(PLAYER.x - e.x, PLAYER.z - e.z) <= e.r && Math.abs(PLAYER.y - e.y) < .65;
+  const holding = typeof INPUT !== 'undefined' && INPUT.use && Math.hypot(PLAYER.vx, PLAYER.vz) < .6;
+  if (!near || !holding) { mission.extractT = 0; return; }
+  mission.extractT += dt;
+  if (mission.extractT >= 2) {
+    endSniperMatch('def', msg('任务完成'), 'done');
+    if (typeof syncHUD === 'function') syncHUD();
+  }
 }
 
 // ── 玩家死亡回调 ─────────────────────────────────────────────
@@ -354,6 +433,9 @@ function onPlayerDied(attacker, head) {
   PLAYER.armor = 0;
   const tag = WEAPONS[MATCH.deathRecap?.weaponId]?.tag || (attacker && attacker.team ? 'AK47' : 'C4');
   killFeed(attacker ? attacker.name : MAP.name, '玩家', attacker ? tag : '爆炸', head);
+  if (modeIs('sniper') && MATCH.phase === 'live' && MATCH.mission && !['done', 'failed'].includes(MATCH.mission.stage)) {
+    endSniperMatch('atk', msg('你已阵亡'), 'failed');
+  }
   recordMatchKill(attacker, PLAYER);
   if (typeof syncHUD === 'function') syncHUD();
   checkRoundEnd();
@@ -361,6 +443,7 @@ function onPlayerDied(attacker, head) {
 
 // ── 主更新 ───────────────────────────────────────────────────
 function updateMatch(dt) {
+  if (UI.paused || UI.shopOpen || UI.debugOpen) return;
   const t = SH.uTime.value;
   if (MATCH.banner) { MATCH.banner.t += dt; if (MATCH.banner.t > MATCH.banner.dur) MATCH.banner = null; }
   for (const f of MATCH.feed) f.t += dt;
@@ -369,13 +452,20 @@ function updateMatch(dt) {
   const frozen = typeof DEBUG !== 'undefined' && DEBUG.freezeTimer;
   if (MATCH.rules?.mode === 'sniper') {
     if (MATCH.phase === 'live' && !frozen) MATCH.timer = Math.max(0, MATCH.timer - dt);
-    checkRoundEnd(); return;
+    checkRoundEnd();
+    if (MATCH.phase === 'live') updateMissionObjective(dt);
+    return;
+  }
+  if (isTeamDeathmatch()) {
+    if (!frozen) MATCH.timer = Math.max(0, MATCH.timer - dt);
+    checkRoundEnd();
+    return;
   }
   if (MATCH.phase === 'buy') {
     if (!frozen) MATCH.phaseT -= dt;
     if (MATCH.phaseT <= 0) {
       MATCH.phase = 'live'; MATCH.timer = GAME.roundTime;
-      announce('行动开始', '守住 A/B 点，阻止爆破', 2.2, '#d8cfae');
+      announce(msg('行动开始'), msg('守住 A/B 点，阻止爆破'), 2.2, '#d8cfae');
       if (typeof sfx === 'function') sfx('go', PLAYER.x, PLAYER.y + 1, PLAYER.z);
       if (typeof syncHUD === 'function') syncHUD();
     }

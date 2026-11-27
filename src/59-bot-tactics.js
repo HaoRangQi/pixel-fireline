@@ -7,6 +7,34 @@ const BOT_TACTICS = {
 };
 function botTactics() { return BOT_TACTICS[MATCH.rules?.botTactics] || BOT_TACTICS.balanced; }
 function botSniperMode() { return MATCH.rules?.mode === 'sniper'; }
+function botTdmMode() { return MATCH.rules?.mode === 'tdm'; }
+function botIsMissionTarget(ref) {
+  return !!ref && (ref.isMissionTarget === true || MATCH.mission?.targetId === ref.id);
+}
+
+function tdmPatrolRoute(b) {
+  const lanes = MAP.tactics.attackLanes;
+  if (!lanes?.length) return [];
+  const lane = ((b.lane || 0) + 1 + (b.tdmLaneStep || 0)) % lanes.length;
+  const route = lanes[(lane + lanes.length) % lanes.length] || [];
+  const midfield = route.length > 2 ? route.slice(1, -1) : route;
+  return b.team === 'atk' ? midfield : midfield.slice().reverse();
+}
+
+function tdmPatrolGoal(b) {
+  const route = tdmPatrolRoute(b);
+  return route[b.tdmGoalI % Math.max(1, route.length)] || b.spawn;
+}
+
+function advanceTdmPatrol(b) {
+  const route = tdmPatrolRoute(b);
+  b.tdmGoalI = (b.tdmGoalI || 0) + 1;
+  if (b.tdmGoalI >= route.length) {
+    b.tdmGoalI = 0;
+    b.tdmLaneStep = ((b.tdmLaneStep || 0) + (b.teamI % 2 ? 2 : 1)) % MAP.tactics.attackLanes.length;
+  }
+  b.tdmHoldT = 1.1 + (b.teamI % 3) * .25;
+}
 
 function botPositionFor(b, x, z, key, radius = 1.8, minRadius = 0) {
   if (b.slot?.key === key) return b.slot.point;
@@ -79,6 +107,7 @@ function findTargetFor(b) {
     if (!botCanSee(b, c.x, eye, c.z)) continue;
     const d = Math.hypot(c.x - b.x, c.z - b.z);
     let s = d;
+    if (botSniperMode() && botIsMissionTarget(c.ref)) s *= .35;
     if (b.target && b.target.ref === c.ref) s *= 0.85;
     // 近距离先自卫，远距离适度分散火力，不偏向玩家。
     if (d > 6) {
@@ -96,7 +125,7 @@ function alertBots(x, z, radius, byTeam) {
       b.alertT = Math.max(b.alertT, 3.2);
       // 声音提供大致方向；不会创建可射击目标或持续跟踪声源。
       b.heard = { x: Math.round(x / 3) * 3, z: Math.round(z / 3) * 3 };
-      b.heardT = 2.5;
+      b.heardT = botSniperMode() ? 8 : 2.5;
     }
   }
 }
@@ -111,7 +140,7 @@ function resetBotAwareness(b) {
 }
 function rememberTarget(b, target) {
   b.lastSeen = { x: target.x, y: target.y, z: target.z, ref: target.ref };
-  b.memoryT = b.diff.memory;
+  b.memoryT = botSniperMode() ? Math.max(8, b.diff.memory) : b.diff.memory;
 }
 function observeBots(b, dt) {
   b.memoryT = Math.max(0, b.memoryT - dt);
@@ -176,7 +205,7 @@ function bombDefender() {
 }
 
 function bombRetriever() {
-  if (botSniperMode() || BOMB.state !== 'dropped' || BOMB.carrier) { BOTS.retrieval = null; return null; }
+  if (botSniperMode() || botTdmMode() || BOMB.state !== 'dropped' || BOMB.carrier) { BOTS.retrieval = null; return null; }
   const current = BOTS.retrieval;
   if (current?.bot.alive && current.x === BOMB.x && current.z === BOMB.z) return current.bot;
   let best = null, distance = Infinity;
@@ -236,49 +265,85 @@ function chooseBotCover(b, threat) {
 }
 
 function chooseSniperRelocation(b, threat) {
-  const angle = threat ? Math.atan2(threat.x - b.x, threat.z - b.z) : b.yaw;
-  const side = (b.teamI || 0) % 2 ? 1 : -1;
-  let best = null, bestScore = -Infinity;
-  for (const r of [3.8, 2.4, 5.5]) for (const turn of [side * HPI, -side * HPI, PI, side * 2.2, -side * 2.2]) {
-    const x = b.x + Math.sin(angle + turn) * r, z = b.z + Math.cos(angle + turn) * r;
-    if (botBlocked(x, z, .35) || !botTravelClear(b.x, b.z, x, z)) continue;
-    const cover = threat && !losClear(threat.x, (threat.y || 0) + 1.35, threat.z, x, groundHeightAt(x, z) + botEye(b) - b.y, z);
-    const occupied = BOTS.some(o => o !== b && o.alive && o.team === b.team && (dist2(x, z, o.x, o.z) < 2.25 || o.relocatePos && dist2(x, z, ...o.relocatePos) < 2.25));
-    const score = (cover ? 8 : 0) - (occupied ? 10 : 0) - Math.abs(r - 3.8) - Math.abs(turn - side * HPI) * .1;
-    if (score > bestScore) { bestScore = score; best = [x, z]; }
+  if (!threat) return;
+  const candidates = MAP.navNodes.map(n => [n.x, n.z])
+    .concat(MAP.tactics.attackCover[b.site] || [], MAP.tactics.defendPosts[b.site] || []);
+  let best = null, bestScore = Infinity;
+  for (const p of candidates) {
+    const d = Math.hypot(p[0] - b.x, p[1] - b.z);
+    if (d < 1.5 || d > 12 || botBlocked(p[0], p[1], .35) || !botTravelClear(b.x, b.z, p[0], p[1])) continue;
+    const y = groundHeightAt(...p) + botEye(b) - b.y;
+    if (losClear(threat.x, (threat.y || 0) + 1.35, threat.z, p[0], y, p[1])) continue;
+    const occupied = BOTS.some(o => o !== b && o.alive && o.team === b.team &&
+      (dist2(p[0], p[1], o.x, o.z) < 2.25 || o.relocatePos && dist2(p[0], p[1], ...o.relocatePos) < 2.25));
+    const returning = b.sniperPos && dist2(p[0], p[1], ...b.sniperPos) < 2.25;
+    const score = d + (occupied ? 7 : 0) + (returning ? 5 : 0);
+    if (score < bestScore) { best = p; bestScore = score; }
   }
-  b.relocatePos = best; b.relocateT = 1.6; b.sniperPos = null;
+  b.relocatePos = best;
+  b.relocateT = best ? Math.max(2, Math.hypot(best[0] - b.x, best[1] - b.z) / 3.6 + 1) : 0;
 }
 
 function relocateSniper(b, dt) {
   const p = b.relocatePos;
   b.relocateT = Math.max(0, b.relocateT - dt);
-  if (!p || !b.relocateT || dist2(b.x, b.z, ...p) < .5 * .5) { b.relocateT = 0; b.relocatePos = null; return false; }
+  if (!p || !b.relocateT || dist2(b.x, b.z, ...p) < .5 * .5) {
+    b.sniperPos = [b.x, b.z]; b.relocateT = 0; b.relocatePos = null; return false;
+  }
   botGo(b, ...p, dt, 3.6);
-  if (b.lastSeen) botAimAt(b, b.lastSeen.x, b.lastSeen.y + 1.35, b.lastSeen.z, dt);
+  b.crouch = damp(b.crouch, 0, 6, dt);
+  return true;
+}
+
+function chooseSniperPost(b) {
+  const routes = MAP.tactics.attackLanes;
+  const lane = routes[((b.lane || 0) + 1 + routes.length) % routes.length] || [];
+  const anchor = b.team === 'def' ? b.post : lane[Math.floor(lane.length / 2)];
+  if (!anchor) return [b.x, b.z];
+  const opposing = MAP.spawns[b.team === 'def' ? 'atk' : 'def'] || [];
+  let best = null, score = Infinity;
+  for (const n of MAP.navNodes) {
+    const p = [n.x, n.z], d = Math.hypot(p[0] - anchor[0], p[1] - anchor[1]);
+    if (d < 2.5 || d > 14 || botBlocked(...p, .35) || !botTravelClear(b.x, b.z, ...p)) continue;
+    const hidden = opposing.reduce((count, s) => count + !losClear(s[0], groundHeightAt(...s) + 1.4, s[1], p[0], groundHeightAt(...p) + 1.15, p[1]), 0);
+    const occupied = BOTS.some(o => o !== b && o.alive && o.team === b.team &&
+      (o.sniperPos && dist2(...p, ...o.sniperPos) < 2.5 * 2.5 || dist2(...p, o.x, o.z) < 1.5 * 1.5));
+    const value = d - hidden * 2 + (occupied ? 8 : 0);
+    if (value < score) { score = value; best = p; }
+  }
+  return best || anchor.slice();
+}
+
+function sniperNoiseGoal(b) {
+  const clue = b.lastSeen || b.heard;
+  const side = (b.teamI || 0) % 2 ? 1 : -1;
+  return [clue.x + side * 1.1, clue.z + (((b.teamI || 0) % 3) - 1) * .8];
+}
+
+function botSniperInvestigateNoise(b, dt) {
+  const clue = b.lastSeen || (b.heardT > 0 ? b.heard : null);
+  if (!clue) return false;
+  const nearer = BOTS.some(o => o !== b && o.alive && o.team === b.team && o.heardT > 0 && o.heard &&
+    dist2(o.x, o.z, clue.x, clue.z) < dist2(b.x, b.z, clue.x, clue.z));
+  if (nearer) return false;
+  const [x, z] = sniperNoiseGoal(b), d = Math.hypot(x - b.x, z - b.z);
+  if (d > 1.4) {
+    botGo(b, x, z, dt, 2.2);
+    b.crouch = damp(b.crouch, 1, 5, dt);
+  } else {
+    botStop(b, dt); b.crouch = damp(b.crouch, 1, 5, dt);
+    botAimAt(b, clue.x, groundHeightAt(clue.x, clue.z) + 1.1, clue.z, dt);
+  }
   return true;
 }
 
 function botSniperSearch(b, dt) {
-  if (!b.sniperPos) {
-    const lane = b.lane || 0;
-    const z = (b.team === 'atk' ? 1 : -1) * [2, -7, 12, -12][b.patrolI % 4];
-    const x = lane * (MATCH.rules?.botTactics === 'flank' ? 21 : 16);
-    let score = Infinity;
-    for (const n of MAP.navNodes) {
-      const d = Math.hypot(n.x - b.x, n.z - b.z);
-      if (d < 4 || Math.abs(n.z) > 18 || botBlocked(n.x, n.z, .35)) continue;
-      const occupied = BOTS.some(o => o !== b && o.alive && o.team === b.team && o.sniperPos && dist2(n.x, n.z, ...o.sniperPos) < 3 * 3);
-      const value = Math.hypot(n.x - x, n.z - z) + d * .12 + (occupied ? 15 : 0);
-      if (value < score) { score = value; b.sniperPos = [n.x, n.z]; }
-    }
-    b.sniperT = 0;
-  }
+  if (!b.sniperPos) b.sniperPos = chooseSniperPost(b);
   const p = b.sniperPos;
-  if (p && dist2(b.x, b.z, ...p) > .7 * .7) botGo(b, ...p, dt, 3.8);
+  if (p && dist2(b.x, b.z, ...p) > .7 * .7) { botGo(b, ...p, dt, 2.8); b.crouch = damp(b.crouch, 1, 4, dt); }
   else {
-    botStop(b, dt); botWatchApproach(b, dt, b.team === 'atk'); b.sniperT += dt;
-    if (b.sniperT > botTactics().hold + 1.5) { b.sniperPos = null; b.patrolI++; }
+    botStop(b, dt); b.crouch = 1;
+    botWatchApproach(b, dt, b.team === 'atk'); b.sniperT += dt;
   }
 }
 

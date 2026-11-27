@@ -30,12 +30,12 @@ function game() {
     const R={scene:new THREE.Scene(),cam:new THREE.PerspectiveCamera(),renderer:{setClearColor(){}},
       mats:{comp:{uniforms:{uGrade:vectorUniform(),uLift:vectorUniform(),uBloom:vectorUniform()}},
         atmo:{uniforms:{uMistAmb:vectorUniform(),uMist:vectorUniform()}}}};`);
-  for (const f of ['00-util.js', '05-data.js', '06-arsenal.js', '07-modern-arsenal.js', '10-gfx.js', '25-theme.js', '26-map-data.js', '28-expansion-maps.js', '28-outdoor-maps.js', '29-environment.js', '30-world.js', '31-props.js', '32-build.js', '32-expansion-props.js', '33-snowline.js', '34-redcurtain.js', '35-greenhouse.js', '36-hydrodam.js', '37-market.js', '38-a-outdoor-props.js', '38-forest.js', '38-quarry.js', '38-coast.js', '39-vertical-routes.js', '49-modern-models.js', '49-viewmodels.js', '50-soldier.js', '51-weapon.js', '52-viewmodel-motion.js', '59-bot-tactics.js', '60-bots.js', '61-match.js', '62-debug.js']) {
+  for (const f of ['00-util.js','01-i18n.js', '05-data.js', '06-arsenal.js', '07-modern-arsenal.js', '10-gfx.js', '25-theme.js', '26-map-data.js', '28-expansion-maps.js', '28-outdoor-maps.js', '29-environment.js', '30-world.js', '31-props.js', '32-build.js', '32-expansion-props.js', '33-snowline.js', '34-redcurtain.js', '35-greenhouse.js', '36-hydrodam.js', '37-market.js', '38-a-outdoor-props.js', '38-forest.js', '38-quarry.js', '38-coast.js', '39-vertical-routes.js', '49-modern-models.js', '49-viewmodels.js', '50-soldier.js', '51-weapon.js', '52-viewmodel-motion.js', '59-bot-tactics.js', '60-bots.js', '61-match.js', '62-debug.js']) {
     const source = path.join(ROOT, 'src', f);
     if (fs.existsSync(source)) vm.runInContext(fs.readFileSync(source, 'utf8'), c, { filename: f });
   }
   run(`MAT.world=new THREE.MeshBasicMaterial();MAT.water=new THREE.MeshBasicMaterial();MAT.backdrop=new THREE.MeshBasicMaterial();MAT.viewmodel=new THREE.MeshBasicMaterial({vertexColors:true});
-    shatterSoldier=()=>{};initLights();`);
+    SETTINGS.respawnMode="all";shatterSoldier=()=>{};initLights();`);
   return run;
 }
 

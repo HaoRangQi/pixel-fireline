@@ -32,7 +32,7 @@ function makeGame() {
   const run = expression => vm.runInContext(expression, context);
   run('var R={cam:new THREE.PerspectiveCamera(66,1,0.03,400),scene:new THREE.Scene()}; R.cam.position.set(0,1.3,0); var MAT={world:new THREE.MeshBasicMaterial({vertexColors:true}),viewmodel:new THREE.MeshBasicMaterial({vertexColors:true})};');
   const load = file => vm.runInContext(fs.readFileSync(path.join(ROOT, 'src', file), 'utf8'), context, { filename: file });
-  load('00-util.js'); load('05-data.js');
+  load('00-util.js'); load('01-i18n.js'); load('05-data.js');
   const originalWeapons = JSON.parse(run('JSON.stringify(WEAPONS)'));
   const originalShop = JSON.parse(run('JSON.stringify(SHOP)'));
   for (const file of ['06-arsenal.js', '07-modern-arsenal.js', '10-gfx.js', '26-map-data.js', '49-modern-models.js', '49-viewmodels.js', '51-weapon.js', '52-viewmodel-motion.js', '61-match.js', '62-debug.js']) load(file);
@@ -50,12 +50,12 @@ function equip(game, id) {
 test('purchase feedback distinguishes real payment from free debug acquisition without a combat banner', () => {
   const { run } = makeGame();
   run("MATCH.phase='buy';PLAYER.cash=3000;MATCH.banner=null;SETTINGS.debugMode=false;");
-  const paid = run("buyItem('mp5')");
+  const paid = run("(()=>{const r=buyItem('mp5');return {...r,msg:text(r.msg)}})()");
   assert.equal(paid.ok, true); assert.match(paid.msg || '', /花费.*1500.*余额.*1500/);
   assert.equal(run('MATCH.banner'), null);
   run('SETTINGS.debugMode=true;');
-  const free = run("buyItem('famas')");
-  assert.equal(free.ok, true); assert.match(free.msg || '', /领取.*FAMAS.*免费/);
+  const free = run("(()=>{const r=buyItem('famas');return {...r,msg:text(r.msg)}})()");
+  assert.equal(free.ok, true); assert.match(free.msg || '', /调试免费.*FAMAS/);
   assert.equal(run('PLAYER.cash'), 1500); assert.equal(run('MATCH.banner'), null);
 });
 
@@ -189,7 +189,7 @@ for (const id of [...NEW_GUNS, ...MODERN_GUNS.filter(id=>id!=='beretta1301')]) {
     run('setAds(true);updateWeapon(1);');
     assert.equal(run('PLAYER.ads'), true);
     assert.equal(run('PLAYER.scoped'), run(`Boolean(WEAPONS.${id}.scope)`));
-    assert.ok(Math.abs(run('R.cam.fov') - run(`WEAPONS.${id}.scope || GAME.fovAds`)) < 0.03);
+    assert.ok(Math.abs(run('R.cam.fov') - run(`SNIPER_WEAPONS.includes('${id}') ? scopeFieldOfView(SETTINGS.scopeZoom) : WEAPONS.${id}.scope || GAME.fovAds`)) < 0.03);
     assert.equal(run(`WEAPON.models.${id}.visible`), !run(`Boolean(WEAPONS.${id}.scope)`));
     run('setAds(false);updateWeapon(1);');
     assert.equal(run('PLAYER.scoped'), false);

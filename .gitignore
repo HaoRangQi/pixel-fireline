@@ -89,3 +89,17 @@ __pycache__/
 !/verification/2026-11-26-environment/browser/tidal-stairs-deck.png
 !/verification/2026-11-26-environment/browser/tidal-stairs-descended.png
 !/verification/2026-11-26-environment/browser/tidal-high-shot-hit.png
+
+# Selected evidence for modes, scope zoom, and localization.
+!/verification/2026-11-27-modes-i18n/menu-en.png
+!/verification/2026-11-27-modes-i18n/settings-en.png
+!/verification/2026-11-27-modes-i18n/tdm-loadout.png
+!/verification/2026-11-27-modes-i18n/scope-4x.png
+!/verification/2026-11-27-modes-i18n/scope-12x.png
+!/verification/2026-11-27-modes-i18n/sniper-target.png
+!/verification/2026-11-27-modes-i18n/sniper-extract.png
+!/verification/2026-11-27-modes-i18n/sniper-complete.png
+!/verification/2026-11-27-modes-i18n/sniper-help-en.png
+!/verification/2026-11-27-modes-i18n/bomb-purchase.png
+!/verification/2026-11-27-modes-i18n/menu-1280-130.png
+!/verification/2026-11-27-modes-i18n/launch-1280-130.png

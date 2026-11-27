@@ -23,6 +23,7 @@ function game(map = 'harbor', options = {}) {
   });
   threeScript.runInContext(c);
   const run = code => vm.runInContext(code, c);
+  run(`function msg(key,params={}){return {key,params};}function t(key){return key;}function text(v){return v?.key||v;}`);
   run(`const vectorUniform=()=>({value:new THREE.Vector4()});
     const R={scene:new THREE.Scene(),cam:new THREE.PerspectiveCamera(),renderer:{setClearColor(){}},
       mats:{comp:{uniforms:{uGrade:vectorUniform(),uLift:vectorUniform(),uBloom:vectorUniform()}},

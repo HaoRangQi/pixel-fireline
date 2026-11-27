@@ -14,6 +14,7 @@ function showErr(msg) {
 function bootGame() {
   try {
     loadSettings();
+    setLocale(SETTINGS.language, false);
     initRenderer();
     initMaterials();
     initLights();
@@ -125,7 +126,7 @@ function onKeyDown(e) {
   if (c === 'Digit3') { if (PLAYER.slots[3]) switchWeapon(PLAYER.slots[3]); return; }
   if (c === 'Digit4') {
     if (PLAYER.nades > 0) { PLAYER.slots[4] = 'frag'; switchWeapon('frag'); }
-    else announce('没有手雷', '在购买阶段按 B 采购', 1.2, '#e0553a');
+    else announce('没有手雷', MATCH.rules?.mode === 'tdm' ? '按 B 免费领取装备' : '在购买阶段按 B 采购', 1.2, '#e0553a');
     return;
   }
   if (c === 'KeyQ') { if (PLAYER.last) switchWeapon(PLAYER.last); return; }
@@ -347,6 +348,7 @@ function debugState() {
     settings: normalizeSettings(SETTINGS), rules: MATCH.rules ? { ...MATCH.rules } : null,
     debug: typeof DEBUG !== 'undefined' ? { ...DEBUG } : null, debugOpen: UI.debugOpen,
     ui: { settingsOpen: UI.settingsOpen, helpOpen: UI.helpOpen, lockFailed: UI.lockFailed, menuOpen: UI.menuOpen, paused: UI.paused, shopOpen: UI.shopOpen, scoreOpen: UI.scoreOpen, debugOpen: UI.debugOpen },
+    mission: MATCH.mission ? JSON.parse(JSON.stringify(MATCH.mission)) : null,
     phase: MATCH.phase, round: MATCH.round, def: MATCH.defScore, atk: MATCH.atkScore,
     timer: Math.round(MATCH.timer * 10) / 10, buy: Math.round(MATCH.phaseT * 10) / 10,
     player: {
@@ -354,11 +356,12 @@ function debugState() {
       hp: Math.round(PLAYER.hp), armor: Math.round(PLAYER.armor), alive: PLAYER.alive,
       respawnT: +(PLAYER.respawnT || 0).toFixed(2),
       cur: PLAYER.cur, mag: PLAYER.mag[PLAYER.cur], res: PLAYER.res[PLAYER.cur],
+      fov: R.cam.fov, scopeZoom: SETTINGS.scopeZoom,
       scoped: PLAYER.scoped, ads: +WEAPON.adsK.toFixed(2), cash: PLAYER.cash, kills: PLAYER.kills, deaths: PLAYER.deaths,
       defuse: +MATCH.playerDefuse.toFixed(2), yaw: +PLAYER.yaw.toFixed(2), pitch: +PLAYER.pitch.toFixed(2),
     },
     bomb: { state: BOMB.state, x: +BOMB.x.toFixed(1), z: +BOMB.z.toFixed(1), timer: +BOMB.timer.toFixed(1) },
-    bots: BOTS.map(b => ({ name: b.name, team: b.team, alive: b.alive, hp: Math.round(b.hp), respawnT: +(b.respawnT || 0).toFixed(2), x: +b.x.toFixed(1), z: +b.z.toFixed(1), carrier: b.bombCarrier, role: b.role })),
+    bots: BOTS.map(b => ({ id: b.id, missionTarget: !!b.isMissionTarget, crouch: +b.crouch.toFixed(2), name: b.name, team: b.team, alive: b.alive, hp: Math.round(b.hp), respawnT: +(b.respawnT || 0).toFixed(2), x: +b.x.toFixed(1), z: +b.z.toFixed(1), carrier: b.bombCarrier, role: b.role })),
     navOrphans: MAP.navOrphans, colliders: MAP.colliders.length,
     feed: MATCH.feed.length,
   };
